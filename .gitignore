@@ -1,0 +1,6 @@
+Build/
+Packages/
+.vs/
+.vscode/
+*.civ5suo
+.DS_Store

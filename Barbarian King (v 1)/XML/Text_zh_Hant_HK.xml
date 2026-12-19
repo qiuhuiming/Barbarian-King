@@ -1,0 +1,44 @@
+<?xml version="1.0" encoding="utf-8"?>
+<GameData>
+	<Language_zh_Hant_HK>
+		<Row Tag="TXT_KEY_UNITCLASS_BARBARIAN_KING">
+			<Text>蠻族之王</Text>
+		</Row>
+		<Row Tag="TXT_KEY_UNIT_BARBARIAN_KING_STRATEGY">
+			<Text>蠻族之王無法訓練。從第10回合起（標準速度），他會隨蠻族城市一同出現，每位蠻王每局最多出現一次。他的城市只訓練軍事單位。由蠻族控制時，他守在城市附近，戰鬥力會提升至蠻族已掌握的同類最強單位。擊敗他或攻占他的城市，二者都將歸你所有。歸降或升級後，他的晉升均可繼承。</Text>
+		</Row>
+		<Row Tag="TXT_KEY_UNIT_BARBARIAN_KING_FRITIGERN">
+			<Text>弗里迪蓋倫</Text>
+		</Row>
+		<Row Tag="TXT_KEY_UNIT_BARBARIAN_KING_FRITIGERN_TEXT">
+			<Text>公元376年，匈人將哥特人逼至多瑙河畔，弗里迪蓋倫率領族人渡河進入羅馬帝國。羅馬官員的盤剝與饑荒很快激起了哥特人的反抗。378年8月9日，東羅馬皇帝瓦倫斯不等援軍到達，便在阿德里安堡附近進攻哥特人的營地。激戰之中，哥特騎兵及時趕回，猛擊羅馬軍側翼，一舉決定了戰局。瓦倫斯與三分之二的羅馬軍隊一同戰死。</Text>
+		</Row>
+		<Row Tag="TXT_KEY_PROMOTION_BARBARIAN_KING">
+			<Text>蠻族之王</Text>
+		</Row>
+		<Row Tag="TXT_KEY_PROMOTION_BARBARIAN_KING_HELP">
+			<Text>+50%[ICON_STRENGTH]戰鬥力。</Text>
+		</Row>
+		<Row Tag="TXT_KEY_PROMOTION_KING_FRITIGERN">
+			<Text>阿德里安堡鐵騎</Text>
+		</Row>
+		<Row Tag="TXT_KEY_PROMOTION_KING_FRITIGERN_HELP">
+			<Text>[ICON_BULLET]+1[ICON_MOVES]移動力。[NEWLINE][ICON_BULLET]每回合可額外攻擊一次，且可攻擊後移動。[NEWLINE][ICON_BULLET]劫掠不消耗[ICON_MOVES]移動力。[NEWLINE][ICON_BULLET]攻擊城市不會失去所有[ICON_MOVES]移動力。</Text>
+		</Row>
+		<Row Tag="TXT_KEY_NOTIFICATION_BARBARIAN_KING">
+			<Text>{1_King:textkey}統一了蠻族各部，並在{2_City:textkey}城稱王。擊敗他或攻占他的城市，二者都將歸你所有。</Text>
+		</Row>
+		<Row Tag="TXT_KEY_NOTIFICATION_SUMMARY_BARBARIAN_KING">
+			<Text>蠻族之王崛起！</Text>
+		</Row>
+		<Row Tag="TXT_KEY_NOTIFICATION_BARBARIAN_KING_SURRENDERED">
+			<Text>你擊敗了{1_King:textkey}！他從此為你而戰，他的城市{2_City:textkey}也歸你所有。</Text>
+		</Row>
+		<Row Tag="TXT_KEY_NOTIFICATION_BARBARIAN_KING_CAPTURED">
+			<Text>你攻占了{1_King:textkey}的城市，他從此為你而戰。</Text>
+		</Row>
+		<Row Tag="TXT_KEY_NOTIFICATION_SUMMARY_BARBARIAN_KING_CAPTURED">
+			<Text>蠻族之王歸降！</Text>
+		</Row>
+	</Language_zh_Hant_HK>
+</GameData>

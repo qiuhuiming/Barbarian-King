@@ -1,0 +1,23 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 11.00
+# ModBuddy Solution File, Format Version 11.00
+Project("{F5FC21B5-7CC2-458A-ABBA-992F515BBA20}") = "Barbarian King (v 1)", "Barbarian King (v 1)\Barbarian King (v 1).civ5proj", "{8A8CB873-9F13-4FBC-8882-75C18F0B2E17}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Default|x86 = Default|x86
+		Deploy Only|x86 = Deploy Only|x86
+		Package Only|x86 = Package Only|x86
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{8A8CB873-9F13-4FBC-8882-75C18F0B2E17}.Default|x86.ActiveCfg = Default|x86
+		{8A8CB873-9F13-4FBC-8882-75C18F0B2E17}.Default|x86.Build.0 = Default|x86
+		{8A8CB873-9F13-4FBC-8882-75C18F0B2E17}.Deploy Only|x86.ActiveCfg = Deploy Only|x86
+		{8A8CB873-9F13-4FBC-8882-75C18F0B2E17}.Deploy Only|x86.Build.0 = Deploy Only|x86
+		{8A8CB873-9F13-4FBC-8882-75C18F0B2E17}.Package Only|x86.ActiveCfg = Package Only|x86
+		{8A8CB873-9F13-4FBC-8882-75C18F0B2E17}.Package Only|x86.Build.0 = Package Only|x86
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+EndGlobal

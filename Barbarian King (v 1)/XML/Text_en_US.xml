@@ -1,0 +1,44 @@
+<?xml version="1.0" encoding="utf-8"?>
+<GameData>
+	<Language_en_US>
+		<Row Tag="TXT_KEY_UNITCLASS_BARBARIAN_KING">
+			<Text>Barbarian King</Text>
+		</Row>
+		<Row Tag="TXT_KEY_UNIT_BARBARIAN_KING_STRATEGY">
+			<Text>A Barbarian King cannot be trained. He appears together with a Barbarian City, from turn 10 on at Standard speed, and each King at most once per game. His city trains only military units. While the Barbarians own him he stays close to it and grows as strong as the best unit of his kind that they know. Defeat him or take his city, and both are yours. He keeps his promotions when he joins you and when he is upgraded.</Text>
+		</Row>
+		<Row Tag="TXT_KEY_UNIT_BARBARIAN_KING_FRITIGERN">
+			<Text>Fritigern</Text>
+		</Row>
+		<Row Tag="TXT_KEY_UNIT_BARBARIAN_KING_FRITIGERN_TEXT">
+			<Text>In 376 the Huns drove the Goths to the Danube, and Fritigern led his people across the river into the Roman Empire. Starved and cheated by Roman officials, they soon rose in revolt. On 9 August 378 the eastern emperor Valens attacked their camp near Adrianople without waiting for reinforcements. The Gothic cavalry returned in the middle of the battle, struck the Roman flank and decided the day. Valens fell with two thirds of his army.</Text>
+		</Row>
+		<Row Tag="TXT_KEY_PROMOTION_BARBARIAN_KING">
+			<Text>Barbarian King</Text>
+		</Row>
+		<Row Tag="TXT_KEY_PROMOTION_BARBARIAN_KING_HELP">
+			<Text>+50% [ICON_STRENGTH] Combat Strength.</Text>
+		</Row>
+		<Row Tag="TXT_KEY_PROMOTION_KING_FRITIGERN">
+			<Text>Riders of Adrianople</Text>
+		</Row>
+		<Row Tag="TXT_KEY_PROMOTION_KING_FRITIGERN_HELP">
+			<Text>[ICON_BULLET]+1 [ICON_MOVES] Movement.[NEWLINE][ICON_BULLET]1 additional attack per turn, and can move after attacking.[NEWLINE][ICON_BULLET]Pillaging costs no [ICON_MOVES] Movement.[NEWLINE][ICON_BULLET]Does not lose all its [ICON_MOVES] Movement when attacking cities.</Text>
+		</Row>
+		<Row Tag="TXT_KEY_NOTIFICATION_BARBARIAN_KING">
+			<Text>{1_King:textkey} has united the Barbarian tribes and rules them from the city of {2_City:textkey}. Defeat him or take his city, and both are yours.</Text>
+		</Row>
+		<Row Tag="TXT_KEY_NOTIFICATION_SUMMARY_BARBARIAN_KING">
+			<Text>A Barbarian King has risen!</Text>
+		</Row>
+		<Row Tag="TXT_KEY_NOTIFICATION_BARBARIAN_KING_SURRENDERED">
+			<Text>You have defeated {1_King:textkey}! He now fights for you, and his city of {2_City:textkey} is yours.</Text>
+		</Row>
+		<Row Tag="TXT_KEY_NOTIFICATION_BARBARIAN_KING_CAPTURED">
+			<Text>You have taken the city of {1_King:textkey}, and he now fights for you.</Text>
+		</Row>
+		<Row Tag="TXT_KEY_NOTIFICATION_SUMMARY_BARBARIAN_KING_CAPTURED">
+			<Text>A Barbarian King has joined you!</Text>
+		</Row>
+	</Language_en_US>
+</GameData>
