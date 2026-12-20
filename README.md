@@ -11,7 +11,7 @@ Update CIV5MPDLL together with this mod. The kings' abilities are rules in the D
 
 ## The kings
 
-All of them have the promotion *Barbarian King*: +50% Combat Strength and +50 HP. Each king appears at most once per game, the two with ships only by the sea. While he is wild he guards his city, leaves it only for raids that look safe, and grows as strong as the best unit of his kind that barbarians know.
+All of them have the promotion *Barbarian King*: +50% Combat Strength and +50 HP. They also have Super Power's *Quick Study*, which doubles the experience they gain. Barbarians gain none, so it starts to count when you win a king over. Each king appears at most once per game, the two with ships only by the sea. While he is wild he guards his city, leaves it only for raids that look safe, and grows as strong as the best unit of his kind that barbarians know.
 
 | King | Fights as | Ability |
 |---|---|---|
@@ -59,7 +59,7 @@ python -m civ5_mod_builder --from "Barbarian King (v 1)/Barbarian King (v 1).civ
 
 ### 八位蛮王
 
-所有蛮王都拥有晋升“蛮族之王”：+50%战斗力，+50最大生命值。每位蛮王每局最多出现一次，两位海军蛮王只出现在海边。由蛮族控制时，他守卫自己的城市，只参加有把握的劫掠，战斗力会提升至蛮族已掌握的同类最强单位。
+所有蛮王都拥有晋升“蛮族之王”：+50%战斗力，+50最大生命值；以及超级强权的“快速学习”：获取经验速度加倍。蛮族单位无法获得经验，因此归降后才会生效。每位蛮王每局最多出现一次，两位海军蛮王只出现在海边。由蛮族控制时，他守卫自己的城市，只参加有把握的劫掠，战斗力会提升至蛮族已掌握的同类最强单位。
 
 | 蛮王 | 兵种 | 特色晋升 |
 |---|---|---|

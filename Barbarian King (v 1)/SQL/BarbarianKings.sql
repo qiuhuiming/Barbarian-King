@@ -31,7 +31,7 @@ INSERT INTO IconTextureAtlases(Atlas, IconSize, Filename, IconsPerRow, IconsPerC
 ('SP_BARBARIAN_KING_ABILITY_ATLAS',  16, 'SPBarbarianKingAbilities16.dds',  8, 2);
 
 -- ==================== Promotions ====================
--- Every king has the first one and his own ability. He keeps both when he is captured and when he is upgraded.
+-- Every king has the first one, his own ability and Super Power's Quick Study (see Unit_FreePromotions below). He keeps them when he is captured and when he is upgraded.
 INSERT INTO UnitPromotions(Type, PortraitIndex, IconAtlas, LostWithUpgrade) VALUES
 ('PROMOTION_BARBARIAN_KING',       0, 'SP_BARBARIAN_KING_PROMOTION_ATLAS', 0),
 ('PROMOTION_KING_VERCINGETORIX',   0, 'SP_BARBARIAN_KING_ABILITY_ATLAS',   0),
@@ -120,6 +120,8 @@ INSERT INTO Unit_ClassUpgrades(UnitType, UnitClassType) SELECT 'UNIT_BARBARIAN_K
 INSERT INTO Unit_FreePromotions(UnitType, PromotionType) SELECT 'UNIT_BARBARIAN_KING_' || k.King, t.PromotionType       FROM BarbarianKingSetup k JOIN Unit_FreePromotions t ON t.UnitType = k.BaseUnit;
 INSERT INTO Unit_FreePromotions(UnitType, PromotionType) SELECT 'UNIT_BARBARIAN_KING_' || King, 'PROMOTION_BARBARIAN_KING' FROM BarbarianKingSetup;
 INSERT INTO Unit_FreePromotions(UnitType, PromotionType) SELECT 'UNIT_BARBARIAN_KING_' || King, 'PROMOTION_KING_' || King  FROM BarbarianKingSetup;
+-- Quick Study doubles the experience he gains. Barbarians never gain any, so it helps him only after his capture.
+INSERT INTO Unit_FreePromotions(UnitType, PromotionType) SELECT 'UNIT_BARBARIAN_KING_' || King, 'PROMOTION_GAIN_EXPERIENCE' FROM BarbarianKingSetup;
 INSERT INTO UnitGameplay2DScripts(UnitType, SelectionSound, FirstSelectionSound)
 SELECT 'UNIT_BARBARIAN_KING_' || k.King, t.SelectionSound, t.FirstSelectionSound FROM BarbarianKingSetup k JOIN UnitGameplay2DScripts t ON t.UnitType = k.SoundsLike;
 
