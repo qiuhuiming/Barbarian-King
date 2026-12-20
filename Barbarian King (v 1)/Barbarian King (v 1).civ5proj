@@ -8,7 +8,7 @@
     <ModVersion>1</ModVersion>
     <Stability>Beta</Stability>
     <Teaser>More barbarians, and kings who rule their cities. For Super Power.</Teaser>
-    <Description>Adds more barbarian camps that send out troops far more often, and Barbarian Kings. From turn 5 on at Standard speed, a camp can turn into a city ruled by a king. Defeat him or take his city, and both are yours. Needs (1) CIV5MPDLL and (2) Super Power.[NEWLINE][NEWLINE]蛮族营地更多，出兵更频繁。从第5回合起（标准速度），蛮族营地可能变为由蛮族之王统治的城市。击败蛮王或攻占他的城市，二者都将归你所有。需要 (1) CIV5MPDLL 和 (2) Super Power。</Description>
+    <Description>Adds more barbarian camps that send out troops far more often, and eight Barbarian Kings, each with an ability of his own. From turn 5 on at Standard speed, a camp can turn into a city ruled by one of them. Defeat him or take his city, and both are yours. Needs (1) CIV5MPDLL and (2) Super Power.[NEWLINE][NEWLINE]蛮族营地更多，出兵更频繁。从第5回合起（标准速度），蛮族营地可能变为由蛮族之王统治的城市。共有八位蛮王，各有特色晋升。击败蛮王或攻占他的城市，二者都将归你所有。需要 (1) CIV5MPDLL 和 (2) Super Power。</Description>
     <Authors>Catgrep</Authors>
     <AffectsSavedGames>true</AffectsSavedGames>
     <MinCompatibleSaveVersion>0</MinCompatibleSaveVersion>
@@ -109,6 +109,26 @@
       <ImportIntoVFS>True</ImportIntoVFS>
     </Content>
     <Content Include="Art/SPBarbarianKingPromotions16.dds">
+      <SubType>Lua</SubType>
+      <ImportIntoVFS>True</ImportIntoVFS>
+    </Content>
+    <Content Include="Art/SPBarbarianKingAbilities256.dds">
+      <SubType>Lua</SubType>
+      <ImportIntoVFS>True</ImportIntoVFS>
+    </Content>
+    <Content Include="Art/SPBarbarianKingAbilities64.dds">
+      <SubType>Lua</SubType>
+      <ImportIntoVFS>True</ImportIntoVFS>
+    </Content>
+    <Content Include="Art/SPBarbarianKingAbilities45.dds">
+      <SubType>Lua</SubType>
+      <ImportIntoVFS>True</ImportIntoVFS>
+    </Content>
+    <Content Include="Art/SPBarbarianKingAbilities32.dds">
+      <SubType>Lua</SubType>
+      <ImportIntoVFS>True</ImportIntoVFS>
+    </Content>
+    <Content Include="Art/SPBarbarianKingAbilities16.dds">
       <SubType>Lua</SubType>
       <ImportIntoVFS>True</ImportIntoVFS>
     </Content>

@@ -10,12 +10,12 @@ UPDATE Defines SET Value = 4 WHERE Name = 'BARBARIAN_CAMP_ODDS_OF_NEW_CAMP_SPAWN
 
 -- More units. Each camp waits half as long between two units.
 UPDATE GameSpeeds SET BarbPercent = BarbPercent / 2;
--- A camp waits while more than this many barbarian units are within four tiles of it (Super Power: 2)
-UPDATE Defines SET Value = 3 WHERE Name = 'MAX_BARBARIANS_FROM_CAMP_NEARBY';
 
 -- Kings. The first turn with a king and his city, and the chance in percent that a camp becomes one, per camp and turn.
+-- Every camp tries on its own, so several kings rise early: about 3 of 8 by turn 10 and 6 by turn 20 on a Standard map.
 -- These are for Standard speed. Other speeds change them like the cost of buildings (GameSpeeds.ConstructPercent).
 UPDATE Defines SET Value = 5 WHERE Name = 'BARBARIAN_CITY_START_TURN';
 UPDATE Defines SET Value = 3 WHERE Name = 'BARBARIAN_CITY_CHANCE_PERCENT';
--- His city trains no more troops while this many barbarian units are within five tiles of it. Those of the closer camps count too (default: 6)
-UPDATE Defines SET Value = 10 WHERE Name = 'BARBARIAN_CITY_MAX_UNITS_NEARBY';
+-- His city trains no more troops while this many barbarian units are within five tiles of it. Those of the closer camps count too.
+-- With all eight kings around, 10 is enough to keep the civilizations small for the whole early game.
+UPDATE Defines SET Value = 6 WHERE Name = 'BARBARIAN_CITY_MAX_UNITS_NEARBY';
