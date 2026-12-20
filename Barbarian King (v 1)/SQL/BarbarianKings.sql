@@ -25,8 +25,8 @@ INSERT INTO IconTextureAtlases(Atlas, IconSize, Filename, IconsPerRow, IconsPerC
 ('SP_BARBARIAN_KING_PROMOTION_ATLAS',  16, 'SPBarbarianKingPromotions16.dds',  2, 1);
 
 -- Every king has this one. He keeps it when he is captured and when he is upgraded.
-INSERT INTO UnitPromotions(Type, Description, Help, Sound, CannotBeChosen, LostWithUpgrade, CombatPercent, PortraitIndex, IconAtlas, PediaType, PediaEntry)
-SELECT 'PROMOTION_BARBARIAN_KING', 'TXT_KEY_PROMOTION_BARBARIAN_KING', 'TXT_KEY_PROMOTION_BARBARIAN_KING_HELP', 'AS2D_IF_LEVELUP', 1, 0, 50, 0, 'SP_BARBARIAN_KING_PROMOTION_ATLAS', 'PEDIA_ATTRIBUTES', 'TXT_KEY_PROMOTION_BARBARIAN_KING';
+INSERT INTO UnitPromotions(Type, Description, Help, Sound, CannotBeChosen, LostWithUpgrade, CombatPercent, MaxHitPointsChange, PortraitIndex, IconAtlas, PediaType, PediaEntry)
+SELECT 'PROMOTION_BARBARIAN_KING', 'TXT_KEY_PROMOTION_BARBARIAN_KING', 'TXT_KEY_PROMOTION_BARBARIAN_KING_HELP', 'AS2D_IF_LEVELUP', 1, 0, 50, 50, 0, 'SP_BARBARIAN_KING_PROMOTION_ATLAS', 'PEDIA_ATTRIBUTES', 'TXT_KEY_PROMOTION_BARBARIAN_KING';
 
 -- All kings share one class. It cannot be trained. Super Power has told barbarians which classes are not for them before
 -- this mod loads, so the kings add themselves to that list.

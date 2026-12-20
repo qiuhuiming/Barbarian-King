@@ -17,7 +17,7 @@
 			<Text>蠻族之王</Text>
 		</Row>
 		<Row Tag="TXT_KEY_PROMOTION_BARBARIAN_KING_HELP">
-			<Text>+50%[ICON_STRENGTH]戰鬥力。</Text>
+			<Text>[ICON_BULLET]+50%[ICON_STRENGTH]戰鬥力。[NEWLINE][ICON_BULLET]+50最大生命值。</Text>
 		</Row>
 		<Row Tag="TXT_KEY_PROMOTION_KING_FRITIGERN">
 			<Text>阿德里安堡鐵騎</Text>

@@ -17,7 +17,7 @@
 			<Text>Barbarian King</Text>
 		</Row>
 		<Row Tag="TXT_KEY_PROMOTION_BARBARIAN_KING_HELP">
-			<Text>+50% [ICON_STRENGTH] Combat Strength.</Text>
+			<Text>[ICON_BULLET]+50% [ICON_STRENGTH] Combat Strength.[NEWLINE][ICON_BULLET]+50 maximum HP.</Text>
 		</Row>
 		<Row Tag="TXT_KEY_PROMOTION_KING_FRITIGERN">
 			<Text>Riders of Adrianople</Text>
