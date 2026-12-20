@@ -15,7 +15,7 @@ UPDATE Defines SET Value = 3 WHERE Name = 'MAX_BARBARIANS_FROM_CAMP_NEARBY';
 
 -- Kings. The first turn with a king and his city, and the chance in percent that a camp becomes one, per camp and turn.
 -- These are for Standard speed. Other speeds change them like the cost of buildings (GameSpeeds.ConstructPercent).
-UPDATE Defines SET Value = 10 WHERE Name = 'BARBARIAN_CITY_START_TURN';
-UPDATE Defines SET Value = 1 WHERE Name = 'BARBARIAN_CITY_CHANCE_PERCENT';
+UPDATE Defines SET Value = 5 WHERE Name = 'BARBARIAN_CITY_START_TURN';
+UPDATE Defines SET Value = 3 WHERE Name = 'BARBARIAN_CITY_CHANCE_PERCENT';
 -- His city trains no more troops while this many barbarian units are within five tiles of it. Those of the closer camps count too (default: 6)
 UPDATE Defines SET Value = 10 WHERE Name = 'BARBARIAN_CITY_MAX_UNITS_NEARBY';

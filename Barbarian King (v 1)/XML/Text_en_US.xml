@@ -5,7 +5,7 @@
 			<Text>Barbarian King</Text>
 		</Row>
 		<Row Tag="TXT_KEY_UNIT_BARBARIAN_KING_STRATEGY">
-			<Text>A Barbarian King cannot be trained. He appears together with a Barbarian City, from turn 10 on at Standard speed, and each King at most once per game. His city trains only military units. While the Barbarians own him he stays close to it and grows as strong as the best unit of his kind that they know. Defeat him or take his city, and both are yours. He keeps his promotions when he joins you and when he is upgraded.</Text>
+			<Text>A Barbarian King cannot be trained. He appears together with a Barbarian City, from turn 5 on at Standard speed, and each King at most once per game. His city trains only military units. While the Barbarians own him he stays close to it and grows as strong as the best unit of his kind that they know. Defeat him or take his city, and both are yours. He keeps his promotions when he joins you and when he is upgraded.</Text>
 		</Row>
 		<Row Tag="TXT_KEY_UNIT_BARBARIAN_KING_FRITIGERN">
 			<Text>Fritigern</Text>
