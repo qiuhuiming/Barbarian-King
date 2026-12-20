@@ -4,13 +4,14 @@ An add-on for Super Power. It needs `(1) CIV5MPDLL` and `(2) Super Power`. Enabl
 
 Update CIV5MPDLL together with this mod. The kings' abilities are rules in the DLL, and with an older one the mod cannot set them up.
 
-- **More barbarians.** There are more camps, they return faster, and each one sends out troops about twice as often. In test games there were about two and a half times as many barbarian units around on turn 20.
-- **Barbarian Kings.** From turn 5 on at Standard speed, a camp can turn into a city ruled by a king. Every camp tries on its own, so several kings rise early: in test games on a Standard map about 3 by turn 10, 6 by turn 20 and all 8 by turn 60. The first turn and the chance follow the game speed like the cost of buildings. The city trains only military units.
+- **More barbarians.** There are more camps, they return faster, and each one sends out troops about twice as often. In test games on Standard maps with city-states there were more than twice as many barbarian units around on turn 20, and about three times as many on turn 40.
+- **Barbarian Kings.** From turn 5 on at Standard speed, a camp can turn into a city ruled by a king. Every camp tries on its own, so several kings rise early: in test games on Standard maps with city-states there was about 1 by turn 10, 3 by turn 20, 6 by turn 40 and 7 by turn 60. The first turn and the chance follow the game speed like the cost of buildings. The city trains only military units.
+- **Raids.** A king gathers the barbarians around his city and sends them against a civilization in reach, human or AI.
 - **Win him over.** Defeat the king or take his city, and both are yours. He keeps his promotions, also when you upgrade him, and he is never disbanded for lack of gold.
 
 ## The kings
 
-All of them have the promotion *Barbarian King*: +50% Combat Strength and +50 HP. Each king appears at most once per game, the two with ships only by the sea. While he is wild he guards his city and grows as strong as the best unit of his kind that barbarians know.
+All of them have the promotion *Barbarian King*: +50% Combat Strength and +50 HP. Each king appears at most once per game, the two with ships only by the sea. While he is wild he guards his city, leaves it only for raids that look safe, and grows as strong as the best unit of his kind that barbarians know.
 
 | King | Fights as | Ability |
 |---|---|---|
@@ -23,7 +24,19 @@ All of them have the promotion *Barbarian King*: +50% Combat Strength and +50 HP
 | Genseric of the Vandals | Trireme | *Sack of Rome*: +100 HP, +75% against cities, steals Gold with every attack on a city. Half of the population of a city that he captures moves to your Capital. |
 | Modu Chanyu of the Xiongnu | Chariot Archer | *Whistling Arrows*: after every tile he moves, a random enemy next to him takes 33% of the damage of his ranged attack. |
 
-Wild kings do not plan around their abilities yet. They stay close to their cities and strike what comes near.
+## Raids
+
+A king's troops are the barbarians within 5 tiles of his city. Two of them stay as guards. With at least three others he sends a raid:
+
+- **Target:** the city of a civilization within 12 tiles that they outmatch most. City-states are safe, and no two kings raid the same civilization at once.
+- **Storm or pillage:** with 1.5 times its defense (the city and its owner's units within 3 tiles) they storm the city. If they are still too weak after 10 turns, they pillage the improvements around it and capture workers instead. Ships only help to storm.
+- **Attack:** they meet 4 tiles from the city and attack together. A beaten city pays a ransom. Barbarians never keep it.
+- **Way home:** they leave after 10 turns of fighting, after a ransom, or when half of their strength is gone. Next to the king's city they heal 10 HP per turn. His next raid comes at least 8 turns later.
+- **The king** comes along if they have twice the defense. He stays behind the front line and goes home when he is down to half his HP.
+
+You get a warning when raiders set out for one of your cities. Turns are for Standard speed. `BARBARIAN_RAID_RANGE` = 0 turns raids off, and `BARBARIAN_RAID_KING_PERCENT` = 0 keeps the kings at home.
+
+All kings raid alike so far. None of them plans around his own ability yet.
 
 All numbers are in `SQL/Settings.sql` and `SQL/BarbarianKings.sql`.
 
@@ -39,13 +52,14 @@ python -m civ5_mod_builder --from "Barbarian King (v 1)/Barbarian King (v 1).civ
 
 请与 CIV5MPDLL 一同更新：蛮王的特色能力由 DLL 实现，旧版 DLL 无法加载这些内容。
 
-- **更多蛮族**：营地更多，重生更快，每个营地的出兵频率约为原来的两倍。在测试对局的第20回合，地图上的蛮族单位约为原来的2.5倍。
-- **蛮族之王**：从第5回合起（标准速度），蛮族营地可能变为由蛮族之王统治的城市。每个营地独立判定，因此前期就会出现多位蛮王：在标准地图的测试对局中，第10回合前约有3位，第20回合前约有6位，第60回合前8位全部登场。起始回合与概率像建筑花费一样随游戏速度变化。蛮族城市只训练军事单位。
+- **更多蛮族**：营地更多，重生更快，每个营地的出兵频率约为原来的两倍。在有城邦的标准地图测试对局中，第20回合的蛮族单位是原来的两倍多，第40回合约为原来的三倍。
+- **蛮族之王**：从第5回合起（标准速度），蛮族营地可能变为由蛮族之王统治的城市。每个营地独立判定，因此前期就会出现多位蛮王：在有城邦的标准地图测试对局中，第10回合前约有1位，第20回合前约有3位，第40回合前约有6位，第60回合前约有7位。起始回合与概率像建筑花费一样随游戏速度变化。蛮族城市只训练军事单位。
+- **劫掠**：蛮王会召集城市周围的蛮族，向附近的文明发动劫掠，玩家与AI一视同仁。
 - **收服蛮王**：击败蛮王或攻占他的城市，二者都将归你所有。归降或升级后，他的晋升均可继承，也不会因缺少金钱而被解散。
 
 ### 八位蛮王
 
-所有蛮王都拥有晋升“蛮族之王”：+50%战斗力，+50最大生命值。每位蛮王每局最多出现一次，两位海军蛮王只出现在海边。由蛮族控制时，他守卫自己的城市，战斗力会提升至蛮族已掌握的同类最强单位。
+所有蛮王都拥有晋升“蛮族之王”：+50%战斗力，+50最大生命值。每位蛮王每局最多出现一次，两位海军蛮王只出现在海边。由蛮族控制时，他守卫自己的城市，只参加有把握的劫掠，战斗力会提升至蛮族已掌握的同类最强单位。
 
 | 蛮王 | 兵种 | 特色晋升 |
 |---|---|---|
@@ -58,6 +72,18 @@ python -m civ5_mod_builder --from "Barbarian King (v 1)/Barbarian King (v 1).civ
 | 汪达尔 · 盖萨里克 | 三列桨战船 | **洗劫罗马**：+100最大生命值，攻城+75%战斗力，攻城劫掠大量金钱；由他攻占的城市，损失人口的一半迁往首都。 |
 | 匈奴 · 冒顿单于 | 战车射手 | **鸣镝**：每移动一格，相邻的一个随机敌方单位受到其远程攻击伤害的33%。 |
 
-目前蛮族控制的蛮王还不会针对自身能力制定战术，只会守在城市附近，攻击靠近的敌人。
+### 劫掠
+
+蛮王的部队是他城市周围5格内的蛮族单位，其中两个留守。其余单位达到三个时，他就会派兵出征：
+
+- **目标**：12格内优势最大的文明城市。城邦不会成为目标，两位蛮王也不会同时劫掠同一个文明。
+- **强攻或劫掠**：战斗力达到城防（城市及其3格内的守军）的1.5倍时，强攻城市；等待10回合后仍达不到，则改为劫掠城市周围的设施并俘虏工人。船只只参与强攻。
+- **进攻**：部队在距城市4格处会合，再一同进攻。被击败的城市需支付赎金，蛮族不会占领城市。
+- **撤退**：作战满10回合、获得赎金或损失一半战斗力后撤退。在蛮王城市旁，部队每回合恢复10点生命值。下一次出征至少在8回合之后。
+- **蛮王**：部队战斗力达到城防的2倍时，蛮王会随军出征。他留在前线后方，生命值降至一半时返回。
+
+敌军向你的城市出发时，你会收到警告。以上回合数以标准速度为准。将 `BARBARIAN_RAID_RANGE` 设为0可关闭劫掠；将 `BARBARIAN_RAID_KING_PERCENT` 设为0，蛮王便不会离开城市。
+
+目前八位蛮王的劫掠方式相同，还不会针对自身能力制定战术。
 
 所有数值都在 `SQL/Settings.sql` 和 `SQL/BarbarianKings.sql` 中。

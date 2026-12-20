@@ -148,6 +148,12 @@
 		<Row Tag="TXT_KEY_NOTIFICATION_SUMMARY_BARBARIAN_KING">
 			<Text>蛮族之王崛起！</Text>
 		</Row>
+		<Row Tag="TXT_KEY_NOTIFICATION_BARBARIAN_RAID">
+			<Text>{1_King:textkey}派出劫掠者，正向{2_City:textkey}进发！他们会强攻城市，或劫掠周边的土地。</Text>
+		</Row>
+		<Row Tag="TXT_KEY_NOTIFICATION_SUMMARY_BARBARIAN_RAID">
+			<Text>蛮族来袭！</Text>
+		</Row>
 		<Row Tag="TXT_KEY_NOTIFICATION_BARBARIAN_KING_SURRENDERED">
 			<Text>你击败了{1_King:textkey}！他从此为你而战，他的城市{2_City:textkey}也归你所有。</Text>
 		</Row>

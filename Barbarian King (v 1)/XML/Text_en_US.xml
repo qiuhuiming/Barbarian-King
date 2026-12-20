@@ -148,6 +148,12 @@
 		<Row Tag="TXT_KEY_NOTIFICATION_SUMMARY_BARBARIAN_KING">
 			<Text>A Barbarian King has risen!</Text>
 		</Row>
+		<Row Tag="TXT_KEY_NOTIFICATION_BARBARIAN_RAID">
+			<Text>{1_King:textkey} has sent raiders against {2_City:textkey}! They will storm the city or pillage the land around it.</Text>
+		</Row>
+		<Row Tag="TXT_KEY_NOTIFICATION_SUMMARY_BARBARIAN_RAID">
+			<Text>Barbarian raiders are coming!</Text>
+		</Row>
 		<Row Tag="TXT_KEY_NOTIFICATION_BARBARIAN_KING_SURRENDERED">
 			<Text>You have defeated {1_King:textkey}! He now fights for you, and his city of {2_City:textkey} is yours.</Text>
 		</Row>
