@@ -4,8 +4,8 @@ An add-on for Super Power. It needs `(1) CIV5MPDLL` and `(2) Super Power`. Enabl
 
 Update CIV5MPDLL together with this mod. The kings' abilities are rules in the DLL, and with an older one the mod cannot set them up.
 
-- **More barbarians.** There are more camps, they return faster, and each one sends out troops about twice as often. In test games on Standard maps with city-states there were more than twice as many barbarian units around on turn 20, and about three times as many on turn 40.
-- **Barbarian Kings.** From turn 5 on at Standard speed, a camp can turn into a city ruled by a king. Every camp tries on its own, so several kings rise early: in test games on Standard maps with city-states there was about 1 by turn 10, 3 by turn 20, 6 by turn 40 and 7 by turn 60. The first turn and the chance follow the game speed like the cost of buildings. The city trains only military units.
+- **More barbarians.** There are more camps, they return faster, and each one sends out troops about twice as often. In test games on Standard maps with city-states there were almost four times as many barbarian units around on turn 20, and about nine times as many on turn 40.
+- **Barbarian Kings.** From turn 5 on at Standard speed, a camp can turn into a city ruled by a king. Every camp tries on its own, so several kings rise early: in test games on Standard maps with city-states there was about 1 by turn 10, 3 by turn 20, 6 by turn 40 and 7 by turn 60. The first turn and the chance follow the game speed like the cost of buildings. The city trains only military units, 11 times as fast as normal (+1000%), and stops while 20 barbarian units are within 5 tiles.
 - **Raids.** A king gathers the barbarians around his city and sends them against a civilization in reach, human or AI.
 - **Win him over.** Defeat the king or take his city, and both are yours. He keeps his promotions, also when you upgrade him, and he is never disbanded for lack of gold.
 
@@ -52,8 +52,8 @@ python -m civ5_mod_builder --from "Barbarian King (v 1)/Barbarian King (v 1).civ
 
 请与 CIV5MPDLL 一同更新：蛮王的特色能力由 DLL 实现，旧版 DLL 无法加载这些内容。
 
-- **更多蛮族**：营地更多，重生更快，每个营地的出兵频率约为原来的两倍。在有城邦的标准地图测试对局中，第20回合的蛮族单位是原来的两倍多，第40回合约为原来的三倍。
-- **蛮族之王**：从第5回合起（标准速度），蛮族营地可能变为由蛮族之王统治的城市。每个营地独立判定，因此前期就会出现多位蛮王：在有城邦的标准地图测试对局中，第10回合前约有1位，第20回合前约有3位，第40回合前约有6位，第60回合前约有7位。起始回合与概率像建筑花费一样随游戏速度变化。蛮族城市只训练军事单位。
+- **更多蛮族**：营地更多，重生更快，每个营地的出兵频率约为原来的两倍。在有城邦的标准地图测试对局中，第20回合的蛮族单位接近原来的四倍，第40回合约为原来的九倍。
+- **蛮族之王**：从第5回合起（标准速度），蛮族营地可能变为由蛮族之王统治的城市。每个营地独立判定，因此前期就会出现多位蛮王：在有城邦的标准地图测试对局中，第10回合前约有1位，第20回合前约有3位，第40回合前约有6位，第60回合前约有7位。起始回合与概率像建筑花费一样随游戏速度变化。蛮族城市只训练军事单位，训练速度+1000%；周围5格内的蛮族单位达到20个时暂停训练。
 - **劫掠**：蛮王会召集城市周围的蛮族，向附近的文明发动劫掠，玩家与AI一视同仁。
 - **收服蛮王**：击败蛮王或攻占他的城市，二者都将归你所有。归降或升级后，他的晋升均可继承，也不会因缺少金钱而被解散。
 

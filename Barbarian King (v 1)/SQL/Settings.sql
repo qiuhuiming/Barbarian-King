@@ -16,9 +16,12 @@ UPDATE GameSpeeds SET BarbPercent = BarbPercent / 2;
 -- These are for Standard speed. Other speeds change them like the cost of buildings (GameSpeeds.ConstructPercent).
 UPDATE Defines SET Value = 5 WHERE Name = 'BARBARIAN_CITY_START_TURN';
 UPDATE Defines SET Value = 3 WHERE Name = 'BARBARIAN_CITY_CHANCE_PERCENT';
--- His city trains no more troops while this many barbarian units are within five tiles of it. Those of the closer camps count too.
--- With all eight kings around, 10 is enough to keep the civilizations small for the whole early game.
-UPDATE Defines SET Value = 6 WHERE Name = 'BARBARIAN_CITY_MAX_UNITS_NEARBY';
+-- His city trains troops this much faster, in percent: 1000 = 11 times as fast. The DLL's own number is 200.
+UPDATE Defines SET Value = 1000 WHERE Name = 'BARBARIAN_CITY_UNIT_PRODUCTION_MODIFIER';
+-- It stops while this many barbarian units are within five tiles of it. Those of the closer camps count too.
+-- With a low number the faster training is wasted: at 6 the city stood idle in 82% of the turns, at 12 in 52% and at 20 in 23%.
+-- Higher numbers mean bigger and more frequent raids, and smaller civilizations.
+UPDATE Defines SET Value = 20 WHERE Name = 'BARBARIAN_CITY_MAX_UNITS_NEARBY';
 
 -- Raids. The barbarians near a king's city are his troops. They gather around it, raid the cities of civilizations and come back.
 -- Turns are for Standard speed, as above. The strength of a unit is its Combat or Ranged Strength, whichever is higher, and less
