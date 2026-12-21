@@ -16,8 +16,8 @@ UPDATE GameSpeeds SET BarbPercent = BarbPercent / 2;
 -- These are for Standard speed. Other speeds change them like the cost of buildings (GameSpeeds.ConstructPercent).
 UPDATE Defines SET Value = 5 WHERE Name = 'BARBARIAN_CITY_START_TURN';
 UPDATE Defines SET Value = 3 WHERE Name = 'BARBARIAN_CITY_CHANCE_PERCENT';
--- His city trains troops this much faster, in percent: 1000 = 11 times as fast. The DLL's own number is 200.
-UPDATE Defines SET Value = 1000 WHERE Name = 'BARBARIAN_CITY_UNIT_PRODUCTION_MODIFIER';
+-- His city trains troops this much faster, in percent: 200 = 3 times as fast, the DLL's own number.
+UPDATE Defines SET Value = 200 WHERE Name = 'BARBARIAN_CITY_UNIT_PRODUCTION_MODIFIER';
 -- It stops while his tribe has this many units, wherever they are. A low number wastes the faster training.
 UPDATE Defines SET Value = 20 WHERE Name = 'BARBARIAN_TRIBE_MAX_UNITS';
 

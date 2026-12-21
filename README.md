@@ -6,7 +6,7 @@ Update CIV5MPDLL together with this mod. The kings, their tribes and their abili
 
 - **More barbarians.** There are more camps, they return faster, and each one sends out troops about twice as often. Computer players no longer have a bonus against barbarians (+60% in Super Power). Human players keep theirs on the two lowest levels.
 - **Barbarian Kings.** From turn 5 on at Standard speed, a camp can turn into a city ruled by a king, if a civilization or a city-state is in his reach. Every camp tries on its own, so several kings rise early: in test games on Standard maps with city-states there were on average 1 king by turn 10, 4 by turn 20, 6 by turn 30 and 7 by turn 40. The first turn and the chance follow the game speed like the cost of buildings.
-- **Tribes.** The city trains only military units, 11 times as fast as normal (+1000%). They belong to the king's tribe, which has up to 20 units, and follow nobody but him. Barbarians from camps live as before.
+- **Tribes.** The city trains only military units, 3 times as fast as normal (+200%). They belong to the king's tribe, which has up to 20 units, and follow nobody but him. Barbarians from camps live as before.
 - **Invasions.** The king leads his tribe against the cities of civilizations, human or AI, and of city-states, and burns them down one after the other.
 - **Win him over.** Defeat the king or take his city, and both are yours. He keeps his promotions, also when you upgrade him, and he is never disbanded for lack of gold. His tribe falls apart, and its units become ordinary barbarians.
 
@@ -67,7 +67,7 @@ python -m civ5_mod_builder --from "Barbarian King (v 1)/Barbarian King (v 1).civ
 
 - **更多蛮族**：营地更多，重生更快，每个营地的出兵频率约为原来的两倍。AI 不再拥有对蛮族的战斗加成（超级强权中为 +60%）；玩家在最低两档难度下的加成保留。
 - **蛮族之王**：从第5回合起（标准速度），若附近有文明或城邦，蛮族营地可能变为由蛮族之王统治的城市。每个营地独立判定，因此前期就会出现多位蛮王：在有城邦的标准地图测试对局中，平均第10回合前约有1位，第20回合前约有4位，第30回合前约有6位，第40回合前约有7位。起始回合与概率像建筑花费一样随游戏速度变化。
-- **部族**：蛮族城市只训练军事单位，训练速度+1000%。这些单位属于蛮王的部族，只听从他的号令，每个部族最多20个单位。营地的蛮族与部族无关，行为照旧。
+- **部族**：蛮族城市只训练军事单位，训练速度+200%。这些单位属于蛮王的部族，只听从他的号令，每个部族最多20个单位。营地的蛮族与部族无关，行为照旧。
 - **入侵**：蛮王会亲率部族攻打文明和城邦的城市，并逐一焚毁，玩家与AI一视同仁。
 - **收服蛮王**：击败蛮王或攻占他的城市，二者都将归你所有。归降或升级后，他的晋升均可继承，也不会因缺少金钱而被解散。他的部族随之瓦解，残部变为普通蛮族。
 
