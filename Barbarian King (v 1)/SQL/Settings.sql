@@ -12,48 +12,88 @@ UPDATE Defines SET Value = 4 WHERE Name = 'BARBARIAN_CAMP_ODDS_OF_NEW_CAMP_SPAWN
 UPDATE GameSpeeds SET BarbPercent = BarbPercent / 2;
 
 -- Kings. The first turn with a king and his city, and the chance in percent that a camp becomes one, per camp and turn.
--- Every camp tries on its own, so several kings rise early: about 3 of 8 by turn 20 and 6 by turn 40 on a Standard map with city-states.
+-- Every camp tries on its own, so several kings rise early: about 4 of 8 by turn 20 and 6 by turn 40 on a Standard map with city-states.
 -- These are for Standard speed. Other speeds change them like the cost of buildings (GameSpeeds.ConstructPercent).
 UPDATE Defines SET Value = 5 WHERE Name = 'BARBARIAN_CITY_START_TURN';
 UPDATE Defines SET Value = 3 WHERE Name = 'BARBARIAN_CITY_CHANCE_PERCENT';
 -- His city trains troops this much faster, in percent: 1000 = 11 times as fast. The DLL's own number is 200.
 UPDATE Defines SET Value = 1000 WHERE Name = 'BARBARIAN_CITY_UNIT_PRODUCTION_MODIFIER';
--- It stops while this many barbarian units are within five tiles of it. Those of the closer camps count too.
--- With a low number the faster training is wasted: at 6 the city stood idle in 82% of the turns, at 12 in 52% and at 20 in 23%.
--- Higher numbers mean bigger and more frequent raids, and smaller civilizations.
-UPDATE Defines SET Value = 20 WHERE Name = 'BARBARIAN_CITY_MAX_UNITS_NEARBY';
+-- It stops while his tribe has this many units, wherever they are. A low number wastes the faster training.
+UPDATE Defines SET Value = 20 WHERE Name = 'BARBARIAN_TRIBE_MAX_UNITS';
 
--- Raids. The barbarians near a king's city are his troops. They gather around it, raid the cities of civilizations and come back.
--- Turns are for Standard speed, as above. The strength of a unit is its Combat or Ranged Strength, whichever is higher, and less
--- if it is wounded.
+-- The fight against barbarians. Computer players have +60% against them in Super Power, on every difficulty, which makes even kings
+-- harmless. They have no bonus here. Human players keep theirs on the two lowest levels (HandicapInfos.BarbarianBonus).
+UPDATE HandicapInfos SET AIBarbarianBonus = 0;
 
--- His troops are the barbarian units within this distance of his city.
-UPDATE Defines SET Value = 5 WHERE Name = 'BARBARIAN_KING_MUSTER_RANGE';
--- HP that barbarian units regain each turn in or next to his city. They heal nowhere else.
+-- ==================== Tribes ====================
+-- The units that a king's city trains are his tribe, and follow nobody but him. Camps and their units have no part in it.
+-- Turns are for Standard speed, as above. Distances are in tiles.
+
+-- Strength. Combat Strength in percent when the tribe attacks a city. Unlike other barbarians it can take one.
+UPDATE Defines SET Value = 200 WHERE Name = 'BARBARIAN_TRIBE_CITY_ATTACK_MODIFIER';
+-- It burns the cities that it takes. Each makes all its units stronger for good, also those that it trains later: Combat Strength in
+-- percent and HP. After so many cities there is no more to gain.
+UPDATE Defines SET Value = 20 WHERE Name = 'BARBARIAN_TRIBE_BURN_STRENGTH';
+UPDATE Defines SET Value = 20 WHERE Name = 'BARBARIAN_TRIBE_BURN_HIT_POINTS';
+UPDATE Defines SET Value = 5 WHERE Name = 'BARBARIAN_TRIBE_BURN_MAX_LEVEL';
+-- It holds the original capital of a civilization and trains troops there as well. Combat Strength in percent against its founder meanwhile.
+UPDATE Defines SET Value = 50 WHERE Name = 'BARBARIAN_TRIBE_CAPITAL_MODIFIER';
+-- Free units for each city that it takes, and for the first improvement or trade route that it pillages in a turn.
+UPDATE Defines SET Value = 1 WHERE Name = 'BARBARIAN_TRIBE_CITY_UNITS';
+UPDATE Defines SET Value = 1 WHERE Name = 'BARBARIAN_TRIBE_PILLAGE_UNITS';
+
+-- Ships. So many percent of the troops are ships if the king's city is on the coast: kings on land, and the two kings at sea.
+-- At sea only the ships go on campaigns, and the land units stay at home as guards.
+UPDATE Defines SET Value = 25 WHERE Name = 'BARBARIAN_TRIBE_SHIP_PERCENT_LAND';
+UPDATE Defines SET Value = 75 WHERE Name = 'BARBARIAN_TRIBE_SHIP_PERCENT_SEA';
+
+-- Home. So many units always stay by each city of the tribe, and fight enemies within the second distance of it.
+UPDATE Defines SET Value = 2 WHERE Name = 'BARBARIAN_TRIBE_GUARDS';
+UPDATE Defines SET Value = 5 WHERE Name = 'BARBARIAN_TRIBE_GUARD_RANGE';
+-- While the king is at home he fights enemies this close to his city.
+UPDATE Defines SET Value = 3 WHERE Name = 'BARBARIAN_KING_LEASH';
+
+-- Healing. HP that the tribe's units regain each turn in or next to one of its cities, and next to the king. They heal nowhere else.
 UPDATE Defines SET Value = 10 WHERE Name = 'BARBARIAN_KING_CITY_HEAL';
--- He raids cities within this distance of his own. 0 = no raids, and his troops roam like other barbarians.
+UPDATE Defines SET Value = 10 WHERE Name = 'BARBARIAN_KING_TROOP_HEAL';
+-- Wounded units leave the front at this percentage of their HP, and return to it at the second one.
+UPDATE Defines SET Value = 35 WHERE Name = 'BARBARIAN_TRIBE_RETREAT_PERCENT';
+UPDATE Defines SET Value = 70 WHERE Name = 'BARBARIAN_TRIBE_RETURN_PERCENT';
+-- The king leaves it at the first percentage, and needs the second one to return to it or to begin a campaign.
+UPDATE Defines SET Value = 50 WHERE Name = 'BARBARIAN_KING_RETREAT_PERCENT';
+UPDATE Defines SET Value = 75 WHERE Name = 'BARBARIAN_KING_HEALTH_PERCENT';
+
+-- ==================== Campaigns ====================
+-- The king leads his troops against the cities of civilizations, never of city-states. They meet this far from a city, and once half of
+-- them or the king himself are there, they wait at most so many turns for the rest.
+UPDATE Defines SET Value = 4 WHERE Name = 'BARBARIAN_TRIBE_MEETING_DISTANCE';
+UPDATE Defines SET Value = 3 WHERE Name = 'BARBARIAN_TRIBE_MEETING_TURNS';
+-- Turns between two campaigns. A tribe that holds the original capital of a civilization does not wait.
+UPDATE Defines SET Value = 5 WHERE Name = 'BARBARIAN_TRIBE_PAUSE_TURNS';
+
+-- Invasions. At least so many units, the guards not included, go from city to city. They begin with one that they expect to take in so many turns.
+UPDATE Defines SET Value = 8 WHERE Name = 'BARBARIAN_INVASION_MIN_UNITS';
+UPDATE Defines SET Value = 8 WHERE Name = 'BARBARIAN_INVASION_SIEGE_TURNS';
+-- The cities are within this distance of one of the tribe's own, or of its king while he is out.
+UPDATE Defines SET Value = 20 WHERE Name = 'BARBARIAN_INVASION_RANGE';
+-- If no civilization is that close any more, the tribe goes this far. 0 = it stays at home.
+UPDATE Defines SET Value = 40 WHERE Name = 'BARBARIAN_INVASION_FAR_RANGE';
+-- They keep it up for at least so many turns, counted again from each city that they take. Only with fewer than so many units left do
+-- they go home earlier.
+UPDATE Defines SET Value = 20 WHERE Name = 'BARBARIAN_INVASION_COMMIT_TURNS';
+UPDATE Defines SET Value = 3 WHERE Name = 'BARBARIAN_INVASION_RETREAT_UNITS';
+-- New troops follow them as soon as there are so many.
+UPDATE Defines SET Value = 3 WHERE Name = 'BARBARIAN_INVASION_REINFORCEMENTS';
+-- Every tribe first looks for a city that no other one is after. If there is none, so many of them go for the same: 1 = the others wait.
+-- Tribes on land and tribes at sea count separately.
+UPDATE Defines SET Value = 2 WHERE Name = 'BARBARIAN_INVASION_TRIBES_PER_CITY';
+
+-- Raids. A tribe that cannot take a city yet sends at least so many units, the guards not included, to pillage the land around one
+-- within this distance. Ships raid as far as they invade.
+UPDATE Defines SET Value = 5 WHERE Name = 'BARBARIAN_RAID_MIN_UNITS';
 UPDATE Defines SET Value = 12 WHERE Name = 'BARBARIAN_RAID_RANGE';
-
--- So many units stay at home as guards, and a raid needs at least so many others.
-UPDATE Defines SET Value = 2 WHERE Name = 'BARBARIAN_RAID_GUARDS';
-UPDATE Defines SET Value = 3 WHERE Name = 'BARBARIAN_RAID_MIN_UNITS';
--- The defense is the strength of the city and of its owner's units within this distance. Raiders also pillage only this close to the city.
-UPDATE Defines SET Value = 3 WHERE Name = 'BARBARIAN_RAID_DEFENSE_RANGE';
--- With this percentage of the defense they storm the city. If they are not that strong after so many turns, they go to pillage.
-UPDATE Defines SET Value = 150 WHERE Name = 'BARBARIAN_RAID_ASSAULT_PERCENT';
-UPDATE Defines SET Value = 10 WHERE Name = 'BARBARIAN_RAID_WAIT_TURNS';
-
--- They meet this far from the city. Once half of them are there, they wait at most so many turns for the rest.
-UPDATE Defines SET Value = 4 WHERE Name = 'BARBARIAN_RAID_MEETING_DISTANCE';
-UPDATE Defines SET Value = 3 WHERE Name = 'BARBARIAN_RAID_MEETING_TURNS';
--- They go home after so many turns of fighting, when they have lost this percentage of their strength, or when the city has paid a
--- ransom. The next raid starts at least so many turns later.
+-- They go home after so many turns, or when they have lost this percentage of their strength.
 UPDATE Defines SET Value = 10 WHERE Name = 'BARBARIAN_RAID_TURNS';
 UPDATE Defines SET Value = 50 WHERE Name = 'BARBARIAN_RAID_LOSS_PERCENT';
-UPDATE Defines SET Value = 8 WHERE Name = 'BARBARIAN_RAID_PAUSE_TURNS';
-
--- The king comes along if the raiders have this percentage of the defense. 0 = kings always stay at home.
-UPDATE Defines SET Value = 200 WHERE Name = 'BARBARIAN_RAID_KING_PERCENT';
--- He needs this percentage of his HP for it, and goes home when he is down to the second one.
-UPDATE Defines SET Value = 75 WHERE Name = 'BARBARIAN_RAID_KING_HEALTH_PERCENT';
-UPDATE Defines SET Value = 50 WHERE Name = 'BARBARIAN_RAID_KING_RETREAT_PERCENT';
+-- The land around a city reaches this far. Defenders within it count, too.
+UPDATE Defines SET Value = 3 WHERE Name = 'BARBARIAN_RAID_DEFENSE_RANGE';

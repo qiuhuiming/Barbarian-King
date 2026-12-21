@@ -5,7 +5,7 @@
 			<Text>蛮族之王</Text>
 		</Row>
 		<Row Tag="TXT_KEY_UNIT_BARBARIAN_KING_STRATEGY">
-			<Text>蛮族之王无法训练。从第5回合起（标准速度），他会随蛮族城市一同出现，每位蛮王每局最多出现一次。他的城市只训练军事单位。由蛮族控制时，他守在城市附近，战斗力会提升至蛮族已掌握的同类最强单位。击败他或攻占他的城市，二者都将归你所有。归降或升级后，他的晋升均可继承。</Text>
+			<Text>蛮族之王无法训练。从第5回合起（标准速度），他会随蛮族城市一同出现，每位蛮王每局最多出现一次。他的城市训练出的部队组成他的部族，由他率领进攻周边的文明。部族会烧毁攻占的城市，每烧毁一座便永久变强。由蛮族控制时，他的战斗力会提升至蛮族已掌握的同类最强单位。击败他或攻占他的城市，二者都将归你所有。归降或升级后，他的晋升均可继承。</Text>
 		</Row>
 		<Row Tag="TXT_KEY_UNIT_BARBARIAN_KING_VERCINGETORIX">
 			<Text>维瑟盖塔里克斯</Text>
@@ -149,10 +149,28 @@
 			<Text>蛮族之王崛起！</Text>
 		</Row>
 		<Row Tag="TXT_KEY_NOTIFICATION_BARBARIAN_RAID">
-			<Text>{1_King:textkey}派出劫掠者，正向{2_City:textkey}进发！他们会强攻城市，或劫掠周边的土地。</Text>
+			<Text>{1_King:textkey}率领劫掠者，正向{2_City:textkey}进发！他们会劫掠城市周边的土地。</Text>
 		</Row>
 		<Row Tag="TXT_KEY_NOTIFICATION_SUMMARY_BARBARIAN_RAID">
 			<Text>蛮族来袭！</Text>
+		</Row>
+		<Row Tag="TXT_KEY_NOTIFICATION_BARBARIAN_INVASION">
+			<Text>{1_King:textkey}率领整个部族向{2_City:textkey}进军！一旦破城，他们会将其烧毁，再进攻下一座城市。</Text>
+		</Row>
+		<Row Tag="TXT_KEY_NOTIFICATION_SUMMARY_BARBARIAN_INVASION">
+			<Text>蛮族之王大举入侵！</Text>
+		</Row>
+		<Row Tag="TXT_KEY_NOTIFICATION_BARBARIAN_CITY_BURNED">
+			<Text>{1_King:textkey}将{2_City:textkey}夷为平地。每烧毁一座城市，他的部族便永久变强。</Text>
+		</Row>
+		<Row Tag="TXT_KEY_NOTIFICATION_SUMMARY_BARBARIAN_CITY_BURNED">
+			<Text>蛮族烧毁了一座城市！</Text>
+		</Row>
+		<Row Tag="TXT_KEY_NOTIFICATION_BARBARIAN_CITY_HELD">
+			<Text>{1_King:textkey}占领了{2_City:textkey}，并在城中训练部队。在这座城市收复之前，他的部族对其建立者的攻势会更加凶猛。</Text>
+		</Row>
+		<Row Tag="TXT_KEY_NOTIFICATION_SUMMARY_BARBARIAN_CITY_HELD">
+			<Text>蛮族占领了一座城市！</Text>
 		</Row>
 		<Row Tag="TXT_KEY_NOTIFICATION_BARBARIAN_KING_SURRENDERED">
 			<Text>你击败了{1_King:textkey}！他从此为你而战，他的城市{2_City:textkey}也归你所有。</Text>

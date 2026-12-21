@@ -5,7 +5,7 @@
 			<Text>Barbarian King</Text>
 		</Row>
 		<Row Tag="TXT_KEY_UNIT_BARBARIAN_KING_STRATEGY">
-			<Text>A Barbarian King cannot be trained. He appears together with a Barbarian City, from turn 5 on at Standard speed, and each King at most once per game. His city trains only military units. While the Barbarians own him he stays close to it and grows as strong as the best unit of his kind that they know. Defeat him or take his city, and both are yours. He keeps his promotions when he joins you and when he is upgraded.</Text>
+			<Text>A Barbarian King cannot be trained. He appears together with a Barbarian City, from turn 5 on at Standard speed, and each King at most once per game. The troops that his city trains are his tribe, and he leads them against the civilizations around him. They burn the cities that they take, and grow stronger with each. While the Barbarians own him he grows as strong as the best unit of his kind that they know. Defeat him or take his city, and both are yours. He keeps his promotions when he joins you and when he is upgraded.</Text>
 		</Row>
 		<Row Tag="TXT_KEY_UNIT_BARBARIAN_KING_VERCINGETORIX">
 			<Text>Vercingetorix</Text>
@@ -149,10 +149,28 @@
 			<Text>A Barbarian King has risen!</Text>
 		</Row>
 		<Row Tag="TXT_KEY_NOTIFICATION_BARBARIAN_RAID">
-			<Text>{1_King:textkey} has sent raiders against {2_City:textkey}! They will storm the city or pillage the land around it.</Text>
+			<Text>{1_King:textkey} is leading raiders against {2_City:textkey}! They will pillage the land around the city.</Text>
 		</Row>
 		<Row Tag="TXT_KEY_NOTIFICATION_SUMMARY_BARBARIAN_RAID">
 			<Text>Barbarian raiders are coming!</Text>
+		</Row>
+		<Row Tag="TXT_KEY_NOTIFICATION_BARBARIAN_INVASION">
+			<Text>{1_King:textkey} is marching on {2_City:textkey} with his whole tribe! They will burn the city if they take it, and then move on to the next one.</Text>
+		</Row>
+		<Row Tag="TXT_KEY_NOTIFICATION_SUMMARY_BARBARIAN_INVASION">
+			<Text>A Barbarian King is invading your lands!</Text>
+		</Row>
+		<Row Tag="TXT_KEY_NOTIFICATION_BARBARIAN_CITY_BURNED">
+			<Text>{1_King:textkey} has burned {2_City:textkey} to the ground. Every city that burns makes his tribe stronger for good.</Text>
+		</Row>
+		<Row Tag="TXT_KEY_NOTIFICATION_SUMMARY_BARBARIAN_CITY_BURNED">
+			<Text>Barbarians have burned a city!</Text>
+		</Row>
+		<Row Tag="TXT_KEY_NOTIFICATION_BARBARIAN_CITY_HELD">
+			<Text>{1_King:textkey} has taken {2_City:textkey} and now trains his troops there. Until the city is freed, his tribe fights its founder with even greater fury.</Text>
+		</Row>
+		<Row Tag="TXT_KEY_NOTIFICATION_SUMMARY_BARBARIAN_CITY_HELD">
+			<Text>Barbarians have occupied a city!</Text>
 		</Row>
 		<Row Tag="TXT_KEY_NOTIFICATION_BARBARIAN_KING_SURRENDERED">
 			<Text>You have defeated {1_King:textkey}! He now fights for you, and his city of {2_City:textkey} is yours.</Text>

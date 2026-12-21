@@ -2,16 +2,17 @@
 
 An add-on for Super Power. It needs `(1) CIV5MPDLL` and `(2) Super Power`. Enable it to switch everything below on.
 
-Update CIV5MPDLL together with this mod. The kings' abilities are rules in the DLL, and with an older one the mod cannot set them up.
+Update CIV5MPDLL together with this mod. The kings, their tribes and their abilities are rules in the DLL, and with an older one the mod cannot set them up.
 
-- **More barbarians.** There are more camps, they return faster, and each one sends out troops about twice as often. In test games on Standard maps with city-states there were almost four times as many barbarian units around on turn 20, and about nine times as many on turn 40.
-- **Barbarian Kings.** From turn 5 on at Standard speed, a camp can turn into a city ruled by a king. Every camp tries on its own, so several kings rise early: in test games on Standard maps with city-states there was about 1 by turn 10, 3 by turn 20, 6 by turn 40 and 7 by turn 60. The first turn and the chance follow the game speed like the cost of buildings. The city trains only military units, 11 times as fast as normal (+1000%), and stops while 20 barbarian units are within 5 tiles.
-- **Raids.** A king gathers the barbarians around his city and sends them against a civilization in reach, human or AI.
-- **Win him over.** Defeat the king or take his city, and both are yours. He keeps his promotions, also when you upgrade him, and he is never disbanded for lack of gold.
+- **More barbarians.** There are more camps, they return faster, and each one sends out troops about twice as often. Computer players no longer have a bonus against barbarians (+60% in Super Power). Human players keep theirs on the two lowest levels.
+- **Barbarian Kings.** From turn 5 on at Standard speed, a camp can turn into a city ruled by a king, if a civilization is in his reach. Every camp tries on its own, so several kings rise early: in test games on Standard maps with city-states there were on average 1 king by turn 10, 4 by turn 20, 6 by turn 40 and 7 by turn 60. The first turn and the chance follow the game speed like the cost of buildings.
+- **Tribes.** The city trains only military units, 11 times as fast as normal (+1000%). They belong to the king's tribe, which has up to 20 units, and follow nobody but him. Barbarians from camps live as before.
+- **Invasions.** The king leads his tribe against the cities of a civilization, human or AI, and burns them down one after the other.
+- **Win him over.** Defeat the king or take his city, and both are yours. He keeps his promotions, also when you upgrade him, and he is never disbanded for lack of gold. His tribe falls apart, and its units become ordinary barbarians.
 
 ## The kings
 
-All of them have the promotion *Barbarian King*: +50% Combat Strength and +50 HP. They also have Super Power's *Quick Study*, which doubles the experience they gain. Barbarians gain none, so it starts to count when you win a king over. Each king appears at most once per game, the two with ships only by the sea. While he is wild he guards his city, leaves it only for raids that look safe, and grows as strong as the best unit of his kind that barbarians know.
+All of them have the promotion *Barbarian King*: +50% Combat Strength and +50 HP. They also have Super Power's *Quick Study*, which doubles the experience they gain. Barbarians gain none, so it starts to count when you win a king over. Each king appears at most once per game, the two with ships only by the sea. While he is wild he grows as strong as the best unit of his kind that barbarians know.
 
 | King | Fights as | Ability |
 |---|---|---|
@@ -24,19 +25,28 @@ All of them have the promotion *Barbarian King*: +50% Combat Strength and +50 HP
 | Genseric of the Vandals | Trireme | *Sack of Rome*: +100 HP, +75% against cities, steals Gold with every attack on a city. Half of the population of a city that he captures moves to your Capital. |
 | Modu Chanyu of the Xiongnu | Chariot Archer | *Whistling Arrows*: after every tile he moves, a random enemy next to him takes 33% of the damage of his ranged attack. |
 
-## Raids
+## Tribes at war
 
-A king's troops are the barbarians within 5 tiles of his city. Two of them stay as guards. With at least three others he sends a raid:
+Once per turn a king decides what his tribe does. Turns are for Standard speed.
 
-- **Target:** the city of a civilization within 12 tiles that they outmatch most. City-states are safe, and no two kings raid the same civilization at once.
-- **Storm or pillage:** with 1.5 times its defense (the city and its owner's units within 3 tiles) they storm the city. If they are still too weak after 10 turns, they pillage the improvements around it and capture workers instead. Ships only help to storm.
-- **Attack:** they meet 4 tiles from the city and attack together. A beaten city pays a ransom. Barbarians never keep it.
-- **Way home:** they leave after 10 turns of fighting, after a ransom, or when half of their strength is gone. Next to the king's city they heal 10 HP per turn. His next raid comes at least 8 turns later.
-- **The king** comes along if they have twice the defense. He stays behind the front line and goes home when he is down to half his HP.
+- **Gather.** New troops stay around his city. Two of them always guard it.
+- **Invade.** With at least 8 units besides these guards he goes for a city within 20 tiles that they can expect to take within 8 turns. He picks one that no other king is after, unless that king is further away from it. If there is none, two tribes go for the same city. If no civilization is that close any more, he looks as far as 40 tiles, at a civilization that no other tribe is after. City-states are safe.
+- **Raid.** With at least 5 units besides the guards, but none of that in sight, he pillages the land around a city within 12 tiles for 10 turns.
 
-You get a warning when raiders set out for one of your cities. Turns are for Standard speed. `BARBARIAN_RAID_RANGE` = 0 turns raids off, and `BARBARIAN_RAID_KING_PERCENT` = 0 keeps the kings at home.
+**An invasion does not stop halfway.** It lasts at least 20 turns, counted again from each city that falls, and goes on with the next city of the same civilization. Losses or an attack on their home do not call the army back. New troops follow it in groups of 3. It ends early only when fewer than 3 units are left, or when the king is beaten.
 
-All kings raid alike so far. None of them plans around his own ability yet.
+**Sieges.** Tribes have +200% Combat Strength against cities. They meet 4 tiles away and wait at most 3 turns for latecomers once half of them or the king are there. Then they clear the way to the city and storm it together once their blows are enough. Wounded units fall back to the king, next to whom they regain 10 HP per turn, also abroad. He fights in the front line until he is down to half his HP.
+
+**What becomes of the cities:**
+
+- They burn. Each one gives the whole tribe +20% Combat Strength and +20 HP for good, also the units that it trains later, up to 5 times. A king who changes sides loses this.
+- The original capital of a civilization cannot burn. The tribe holds it as a second base and trains troops there, too. Meanwhile it has +50% Combat Strength against that civilization and does not rest between two campaigns. Take the capital back, and the bonus is gone. Holy cities are held as well.
+
+**Spoils.** Each city that falls brings the tribe a free military unit, and so does pillaging, once per turn.
+
+**Kings at sea.** Rollo and Genseric train three ships for each land unit. They lead their fleets against cities on the coast, pillage fishing boats and plunder trade routes at sea, while their land units guard the base. The other kings train one ship in four if they live by the sea.
+
+You get a warning when a tribe sets out for one of your cities, and everybody hears of the cities that barbarians burn or hold.
 
 All numbers are in `SQL/Settings.sql` and `SQL/BarbarianKings.sql`.
 
@@ -50,16 +60,17 @@ python -m civ5_mod_builder --from "Barbarian King (v 1)/Barbarian King (v 1).civ
 
 超级强权（Super Power）的附属模组，需要 `(1) CIV5MPDLL` 和 `(2) Super Power`。启用模组即可生效。
 
-请与 CIV5MPDLL 一同更新：蛮王的特色能力由 DLL 实现，旧版 DLL 无法加载这些内容。
+请与 CIV5MPDLL 一同更新：蛮王、部族和特色能力都由 DLL 实现，旧版 DLL 无法加载这些内容。
 
-- **更多蛮族**：营地更多，重生更快，每个营地的出兵频率约为原来的两倍。在有城邦的标准地图测试对局中，第20回合的蛮族单位接近原来的四倍，第40回合约为原来的九倍。
-- **蛮族之王**：从第5回合起（标准速度），蛮族营地可能变为由蛮族之王统治的城市。每个营地独立判定，因此前期就会出现多位蛮王：在有城邦的标准地图测试对局中，第10回合前约有1位，第20回合前约有3位，第40回合前约有6位，第60回合前约有7位。起始回合与概率像建筑花费一样随游戏速度变化。蛮族城市只训练军事单位，训练速度+1000%；周围5格内的蛮族单位达到20个时暂停训练。
-- **劫掠**：蛮王会召集城市周围的蛮族，向附近的文明发动劫掠，玩家与AI一视同仁。
-- **收服蛮王**：击败蛮王或攻占他的城市，二者都将归你所有。归降或升级后，他的晋升均可继承，也不会因缺少金钱而被解散。
+- **更多蛮族**：营地更多，重生更快，每个营地的出兵频率约为原来的两倍。AI 不再拥有对蛮族的战斗加成（超级强权中为 +60%）；玩家在最低两档难度下的加成保留。
+- **蛮族之王**：从第5回合起（标准速度），若附近有文明，蛮族营地可能变为由蛮族之王统治的城市。每个营地独立判定，因此前期就会出现多位蛮王：在有城邦的标准地图测试对局中，平均第10回合前约有1位，第20回合前约有4位，第40回合前约有6位，第60回合前约有7位。起始回合与概率像建筑花费一样随游戏速度变化。
+- **部族**：蛮族城市只训练军事单位，训练速度+1000%。这些单位属于蛮王的部族，只听从他的号令，每个部族最多20个单位。营地的蛮族与部族无关，行为照旧。
+- **入侵**：蛮王会亲率部族攻打文明的城市，并逐一焚毁，玩家与AI一视同仁。
+- **收服蛮王**：击败蛮王或攻占他的城市，二者都将归你所有。归降或升级后，他的晋升均可继承，也不会因缺少金钱而被解散。他的部族随之瓦解，残部变为普通蛮族。
 
 ### 八位蛮王
 
-所有蛮王都拥有晋升“蛮族之王”：+50%战斗力，+50最大生命值；以及超级强权的“快速学习”：获取经验速度加倍。蛮族单位无法获得经验，因此归降后才会生效。每位蛮王每局最多出现一次，两位海军蛮王只出现在海边。由蛮族控制时，他守卫自己的城市，只参加有把握的劫掠，战斗力会提升至蛮族已掌握的同类最强单位。
+所有蛮王都拥有晋升“蛮族之王”：+50%战斗力，+50最大生命值；以及超级强权的“快速学习”：获取经验速度加倍。蛮族单位无法获得经验，因此归降后才会生效。每位蛮王每局最多出现一次，两位海军蛮王只出现在海边。由蛮族控制时，他的战斗力会提升至蛮族已掌握的同类最强单位。
 
 | 蛮王 | 兵种 | 特色晋升 |
 |---|---|---|
@@ -72,18 +83,27 @@ python -m civ5_mod_builder --from "Barbarian King (v 1)/Barbarian King (v 1).civ
 | 汪达尔 · 盖萨里克 | 三列桨战船 | **洗劫罗马**：+100最大生命值，攻城+75%战斗力，攻城劫掠大量金钱；由他攻占的城市，损失人口的一半迁往首都。 |
 | 匈奴 · 冒顿单于 | 战车射手 | **鸣镝**：每移动一格，相邻的一个随机敌方单位受到其远程攻击伤害的33%。 |
 
-### 劫掠
+### 部族的战争
 
-蛮王的部队是他城市周围5格内的蛮族单位，其中两个留守。其余单位达到三个时，他就会派兵出征：
+蛮王每回合决定一次部族的战略。以下回合数以标准速度为准。
 
-- **目标**：12格内优势最大的文明城市。城邦不会成为目标，两位蛮王也不会同时劫掠同一个文明。
-- **强攻或劫掠**：战斗力达到城防（城市及其3格内的守军）的1.5倍时，强攻城市；等待10回合后仍达不到，则改为劫掠城市周围的设施并俘虏工人。船只只参与强攻。
-- **进攻**：部队在距城市4格处会合，再一同进攻。被击败的城市需支付赎金，蛮族不会占领城市。
-- **撤退**：作战满10回合、获得赎金或损失一半战斗力后撤退。在蛮王城市旁，部队每回合恢复10点生命值。下一次出征至少在8回合之后。
-- **蛮王**：部队战斗力达到城防的2倍时，蛮王会随军出征。他留在前线后方，生命值降至一半时返回。
+- **集结**：新兵留在蛮王城市周围，其中两个始终留守。
+- **入侵**：除守军外的部队达到8个，且20格内有预计8回合内能攻下的城市时，发动入侵。优先选择没有其他蛮王在攻打的城市；若另一位蛮王离那座城更远，则不必让给他。实在没有其他目标时，两个部族会一同攻打同一座城市。若20格内已没有文明，则扩大到40格，只选其他部族都没在攻打的文明。城邦不会成为目标。
+- **劫掠**：除守军外的部队达到5个、但还攻不下任何城市时，前往12格内的文明领土劫掠10回合。
 
-敌军向你的城市出发时，你会收到警告。以上回合数以标准速度为准。将 `BARBARIAN_RAID_RANGE` 设为0可关闭劫掠；将 `BARBARIAN_RAID_KING_PERCENT` 设为0，蛮王便不会离开城市。
+**入侵不会半途而废**：每次入侵至少持续20回合，每攻下一座城市便重新计算，并继续攻打同一文明的下一座城市。损失兵力或老家遇袭都不会让大军撤回，新兵每满3个便前往增援。只有剩余不足3个单位，或蛮王战败，入侵才会提前结束。
 
-目前八位蛮王的劫掠方式相同，还不会针对自身能力制定战术。
+**攻城**：部族攻城时战斗力+200%。部队在距城市4格处会合，半数部队或蛮王到达后最多再等3回合，随后清除挡路的守军，兵力足够后一同攻城。受伤的单位退到蛮王身边休整，每回合恢复10点生命值，在境外也有效。蛮王亲自上阵，生命值降至一半才退下。
+
+**被攻下的城市**：
+
+- 焚毁。每烧毁一座城市，全族永久获得+20%战斗力和+20最大生命值，之后训练的单位同样享有，最多5层。蛮王归降后不保留这一加成。
+- 文明的原始首都无法焚毁，由部族占领，作为第二座基地继续出兵。占领期间，该族对这个文明的战斗力+50%，并且不再休整，连续出征。夺回首都即可解除。圣城同样由部族占领。
+
+**战利品**：每攻下一座城市，部族获得一个免费的军事单位；劫掠地块也能获得，每回合最多一个。
+
+**海军蛮王**：罗洛和盖萨里克的部队约四分之三是战船。他们率领舰队攻打沿海城市，劫掠渔船和海上商路，陆军则留守基地。其余蛮王若临海，战船约占四分之一。
+
+部族向你的城市出发时，你会收到警告；城市被蛮族焚毁或占领时，所有玩家都会收到消息。
 
 所有数值都在 `SQL/Settings.sql` 和 `SQL/BarbarianKings.sql` 中。
