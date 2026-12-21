@@ -160,6 +160,12 @@
 		<Row Tag="TXT_KEY_NOTIFICATION_SUMMARY_BARBARIAN_INVASION">
 			<Text>蠻族之王大舉入侵！</Text>
 		</Row>
+		<Row Tag="TXT_KEY_NOTIFICATION_BARBARIAN_INVASION_ALLY">
+			<Text>{1_King:textkey}率領整個部族向你的盟友城邦{2_City:textkey}進軍！</Text>
+		</Row>
+		<Row Tag="TXT_KEY_NOTIFICATION_SUMMARY_BARBARIAN_INVASION_ALLY">
+			<Text>蠻族之王正向你的盟友進軍！</Text>
+		</Row>
 		<Row Tag="TXT_KEY_NOTIFICATION_BARBARIAN_CITY_BURNED">
 			<Text>{1_King:textkey}將{2_City:textkey}夷為平地。每燒毀一座城市，他的部族便永久變強。</Text>
 		</Row>
@@ -171,6 +177,9 @@
 		</Row>
 		<Row Tag="TXT_KEY_NOTIFICATION_SUMMARY_BARBARIAN_CITY_HELD">
 			<Text>蠻族占領了一座城市！</Text>
+		</Row>
+		<Row Tag="TXT_KEY_NOTIFICATION_BARBARIAN_CITY_STATE_HELD">
+			<Text>{1_King:textkey}佔領了{2_City:textkey}，並在城中訓練部隊。收復這座城市的文明可以將它歸還給建立它的城邦。</Text>
 		</Row>
 		<Row Tag="TXT_KEY_NOTIFICATION_BARBARIAN_KING_SURRENDERED">
 			<Text>你擊敗了{1_King:textkey}！他從此為你而戰，他的城市{2_City:textkey}也歸你所有。</Text>

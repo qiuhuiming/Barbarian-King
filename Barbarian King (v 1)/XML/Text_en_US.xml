@@ -160,6 +160,12 @@
 		<Row Tag="TXT_KEY_NOTIFICATION_SUMMARY_BARBARIAN_INVASION">
 			<Text>A Barbarian King is invading your lands!</Text>
 		</Row>
+		<Row Tag="TXT_KEY_NOTIFICATION_BARBARIAN_INVASION_ALLY">
+			<Text>{1_King:textkey} is marching with his whole tribe on {2_City:textkey}, a city-state allied with you!</Text>
+		</Row>
+		<Row Tag="TXT_KEY_NOTIFICATION_SUMMARY_BARBARIAN_INVASION_ALLY">
+			<Text>A Barbarian King is marching on your ally!</Text>
+		</Row>
 		<Row Tag="TXT_KEY_NOTIFICATION_BARBARIAN_CITY_BURNED">
 			<Text>{1_King:textkey} has burned {2_City:textkey} to the ground. Every city that burns makes his tribe stronger for good.</Text>
 		</Row>
@@ -171,6 +177,9 @@
 		</Row>
 		<Row Tag="TXT_KEY_NOTIFICATION_SUMMARY_BARBARIAN_CITY_HELD">
 			<Text>Barbarians have occupied a city!</Text>
+		</Row>
+		<Row Tag="TXT_KEY_NOTIFICATION_BARBARIAN_CITY_STATE_HELD">
+			<Text>{1_King:textkey} has taken {2_City:textkey} and now trains his troops there. Whoever frees the city can give it back to the city-state that founded it.</Text>
 		</Row>
 		<Row Tag="TXT_KEY_NOTIFICATION_BARBARIAN_KING_SURRENDERED">
 			<Text>You have defeated {1_King:textkey}! He now fights for you, and his city of {2_City:textkey} is yours.</Text>

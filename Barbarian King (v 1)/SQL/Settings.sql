@@ -47,6 +47,22 @@ UPDATE Defines SET Value = 1 WHERE Name = 'BARBARIAN_TRIBE_PILLAGE_UNITS';
 UPDATE Defines SET Value = 25 WHERE Name = 'BARBARIAN_TRIBE_SHIP_PERCENT_LAND';
 UPDATE Defines SET Value = 75 WHERE Name = 'BARBARIAN_TRIBE_SHIP_PERCENT_SEA';
 
+-- Their kind. A king's cities train units of his own kind twice as often: so many percent of the usual chance for each unit class
+-- (100 = as usual, 0 = never). Strong units are likelier anyway, so every tribe still has much heavy cavalry. The choice between
+-- ships and land units comes first, so this only changes which land units they are, and the kings at sea need nothing.
+-- Heavy infantry: Vercingetorix, Theodoric and Alfred
+INSERT INTO BarbarianKing_UnitClassWeights(KingType, UnitClassType, Percent)
+SELECT 'BARBARIAN_KING_' || k.King, c.Type, 200 FROM UnitClasses c, (SELECT 'VERCINGETORIX' AS King UNION SELECT 'THEODORIC' UNION SELECT 'ALFRED') k
+WHERE c.Type IN ('UNITCLASS_SWORDSMAN', 'UNITCLASS_LONGSWORDSMAN', 'UNITCLASS_MUSKETMAN', 'UNITCLASS_RIFLEMAN', 'UNITCLASS_GREAT_WAR_INFANTRY', 'UNITCLASS_INFANTRY');
+-- Heavy cavalry: Fritigern and Arminius
+INSERT INTO BarbarianKing_UnitClassWeights(KingType, UnitClassType, Percent)
+SELECT 'BARBARIAN_KING_' || k.King, c.Type, 200 FROM UnitClasses c, (SELECT 'FRITIGERN' AS King UNION SELECT 'ARMINIUS') k
+WHERE c.Type IN ('UNITCLASS_HORSEMAN', 'UNITCLASS_KNIGHT', 'UNITCLASS_LANCER');
+-- Light cavalry, from the chariot archers on: Modu. Barbarians have their axman in the first class of this line.
+INSERT INTO BarbarianKing_UnitClassWeights(KingType, UnitClassType, Percent)
+SELECT 'BARBARIAN_KING_MODU', c.Type, 200 FROM UnitClasses c
+WHERE c.Type IN ('UNITCLASS_CHARIOT_ARCHER', 'UNITCLASS_MEDIEVAL_CHARIOT', 'UNITCLASS_BOMBARD', 'UNITCLASS_CAVALRY');
+
 -- Home. So many units always stay by each city of the tribe, and fight enemies within the second distance of it.
 UPDATE Defines SET Value = 2 WHERE Name = 'BARBARIAN_TRIBE_GUARDS';
 UPDATE Defines SET Value = 5 WHERE Name = 'BARBARIAN_TRIBE_GUARD_RANGE';
@@ -64,7 +80,7 @@ UPDATE Defines SET Value = 50 WHERE Name = 'BARBARIAN_KING_RETREAT_PERCENT';
 UPDATE Defines SET Value = 75 WHERE Name = 'BARBARIAN_KING_HEALTH_PERCENT';
 
 -- ==================== Campaigns ====================
--- The king leads his troops against the cities of civilizations, never of city-states. They meet this far from a city, and once half of
+-- The king leads his troops against the cities of civilizations and city-states. They meet this far from a city, and once half of
 -- them or the king himself are there, they wait at most so many turns for the rest.
 UPDATE Defines SET Value = 4 WHERE Name = 'BARBARIAN_TRIBE_MEETING_DISTANCE';
 UPDATE Defines SET Value = 3 WHERE Name = 'BARBARIAN_TRIBE_MEETING_TURNS';
@@ -87,6 +103,10 @@ UPDATE Defines SET Value = 3 WHERE Name = 'BARBARIAN_INVASION_REINFORCEMENTS';
 -- Every tribe first looks for a city that no other one is after. If there is none, so many of them go for the same: 1 = the others wait.
 -- Tribes on land and tribes at sea count separately.
 UPDATE Defines SET Value = 2 WHERE Name = 'BARBARIAN_INVASION_TRIBES_PER_CITY';
+-- City-states are worth more to a tribe than civilizations, in percent: what it costs to take or raid one of their cities, in turns and
+-- the like, counts this much less. At 150 a city-state's city that would fall in 9 turns counts as a civilization's that falls in 6.
+-- 100 = no difference. The tribe holds the capital of a city-state, and whoever frees it can give it back.
+UPDATE Defines SET Value = 150 WHERE Name = 'BARBARIAN_INVASION_MINOR_PERCENT';
 
 -- Raids. A tribe that cannot take a city yet sends at least so many units, the guards not included, to pillage the land around one
 -- within this distance. Ships raid as far as they invade.
