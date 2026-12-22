@@ -87,7 +87,7 @@ WHERE PediaType IN ('PEDIA_NEGATIVE_PROMOTIONS', 'PEDIA_UNIT_CATEGORY', 'PEDIA_A
 -- ==================== The kings ====================
 -- One row per king. Icon is his column in the sheets above. BaseUnit gives him his strength, movement, promotions and upgrades, and SoundsLike
 -- his sounds and gait. LandWeight and SeaWeight say how likely he is, compared with the others, at an inland and at a coastal camp.
--- He uses the model of the unit Art, enlarged by Size, and leads that many of its men as Guards. The table is dropped at the end of this file.
+-- Art supplies the formation, guards and strategic icon. Size scales the king relative to his animation rig.
 CREATE TABLE BarbarianKingSetup(Icon INTEGER, King TEXT, BaseUnit TEXT, SoundsLike TEXT, LandWeight INTEGER, SeaWeight INTEGER, CityName TEXT, Art TEXT, Size REAL, Guards INTEGER);
 INSERT INTO BarbarianKingSetup(Icon, King, BaseUnit, SoundsLike, LandWeight, SeaWeight, CityName, Art, Size, Guards) VALUES
 (0, 'VERCINGETORIX', 'UNIT_SWORDSMAN',      'UNIT_SWORDSMAN',        100,  50, 'TXT_KEY_CITY_NAME_GAUL',      'ART_DEF_UNIT_U_CELT_PICTISH_WARRIOR',   1.33,  9),
@@ -156,9 +156,21 @@ INSERT INTO BuildFeatures(BuildType, FeatureType, PrereqTech, Remove) SELECT 'BU
 INSERT INTO Promotion_Builds(PromotionType, BuildType) VALUES ('PROMOTION_KING_ALFRED', 'BUILD_KING_BURH');
 
 -- ==================== Models ====================
--- The king stands at the head of his guards and falls last
+-- The king stands at the head of his guards and falls last. His model has a single damage state.
+-- Use the combat actions and weapons of the matching animation rig even when his guards fight differently.
+CREATE TABLE BarbarianKingModels(King TEXT PRIMARY KEY, Model TEXT NOT NULL, Rig TEXT NOT NULL);
+INSERT INTO BarbarianKingModels(King, Model, Rig) VALUES
+('VERCINGETORIX', 'BK_Vercingetorix.fxsxml', 'ART_DEF_UNIT_MEMBER_U_ROMAN_LEGION'),
+('FRITIGERN',     'BK_Fritigern.fxsxml',     'ART_DEF_UNIT_MEMBER_HORSEMAN'),
+('THEODORIC',     'BK_Theodoric.fxsxml',     'ART_DEF_UNIT_MEMBER_U_ROMAN_LEGION'),
+('ARMINIUS',      'BK_Arminius.fxsxml',      'ART_DEF_UNIT_MEMBER_HORSEMAN'),
+('ROLLO',         'BK_Rollo.fxsxml',         'ART_DEF_UNIT_MEMBER_BARBARIAN_GALLEY'),
+('ALFRED',        'BK_Alfred.fxsxml',        'ART_DEF_UNIT_MEMBER_U_ROMAN_LEGION'),
+('GENSERIC',      'BK_Genseric.fxsxml',      'ART_DEF_UNIT_MEMBER_BARBARIAN_GALLEY'),
+('MODU',          'BK_Modu.fxsxml',          'ART_DEF_UNIT_MEMBER_U_MONGOLIAN_KESHIK');
+
 INSERT INTO ArtDefine_UnitInfos(Type, DamageStates, Formation)
-SELECT 'ART_DEF_UNIT_BARBARIAN_KING_' || k.King, a.DamageStates, a.Formation FROM BarbarianKingSetup k JOIN ArtDefine_UnitInfos a ON a.Type = k.Art;
+SELECT 'ART_DEF_UNIT_BARBARIAN_KING_' || k.King, 1, a.Formation FROM BarbarianKingSetup k JOIN ArtDefine_UnitInfos a ON a.Type = k.Art;
 INSERT INTO ArtDefine_UnitInfoMemberInfos(UnitInfoType, UnitMemberInfoType, NumMembers)
 SELECT 'ART_DEF_UNIT_BARBARIAN_KING_' || King, 'ART_DEF_UNIT_MEMBER_BARBARIAN_KING_' || King, 1 FROM BarbarianKingSetup;
 INSERT INTO ArtDefine_UnitInfoMemberInfos(UnitInfoType, UnitMemberInfoType, NumMembers)
@@ -167,8 +179,8 @@ SELECT 'ART_DEF_UNIT_BARBARIAN_KING_' || k.King, a.UnitMemberInfoType, k.Guards 
 INSERT INTO ArtDefine_UnitInfoMemberInfos(UnitInfoType, UnitMemberInfoType, NumMembers) VALUES
 ('ART_DEF_UNIT_BARBARIAN_KING_ALFRED', 'ART_DEF_UNIT_MEMBER_U_ENGLISH_LONGBOWMAN', 4);
 INSERT INTO ArtDefine_UnitMemberInfos(Type, Scale, ZOffset, Domain, Model, MaterialTypeTag, MaterialTypeSoundOverrideTag)
-SELECT 'ART_DEF_UNIT_MEMBER_BARBARIAN_KING_' || k.King, m.Scale * k.Size, m.ZOffset, m.Domain, m.Model, m.MaterialTypeTag, m.MaterialTypeSoundOverrideTag
-FROM BarbarianKingSetup k JOIN ArtDefine_UnitInfoMemberInfos a ON a.UnitInfoType = k.Art JOIN ArtDefine_UnitMemberInfos m ON m.Type = a.UnitMemberInfoType;
+SELECT 'ART_DEF_UNIT_MEMBER_BARBARIAN_KING_' || k.King, m.Scale * k.Size, m.ZOffset, m.Domain, r.Model, m.MaterialTypeTag, m.MaterialTypeSoundOverrideTag
+FROM BarbarianKingSetup k JOIN BarbarianKingModels r ON r.King = k.King JOIN ArtDefine_UnitMemberInfos m ON m.Type = r.Rig;
 INSERT INTO ArtDefine_UnitMemberCombats(UnitMemberType, EnableActions, DisableActions, MoveRadius, ShortMoveRadius, ChargeRadius, AttackRadius, RangedAttackRadius, MoveRate, ShortMoveRate, TurnRateMin, TurnRateMax,
     TurnFacingRateMin, TurnFacingRateMax, RollRateMin, RollRateMax, PitchRateMin, PitchRateMax, LOSRadiusScale, TargetRadius, TargetHeight, HasShortRangedAttack, HasLongRangedAttack, HasLeftRightAttack,
     HasStationaryMelee, HasStationaryRangedAttack, HasRefaceAfterCombat, ReformBeforeCombat, HasIndependentWeaponFacing, HasOpponentTracking, HasCollisionAttack, AttackAltitude, AltitudeDecelerationDistance,
@@ -177,13 +189,14 @@ SELECT 'ART_DEF_UNIT_MEMBER_BARBARIAN_KING_' || k.King, m.EnableActions, m.Disab
     m.TurnFacingRateMin, m.TurnFacingRateMax, m.RollRateMin, m.RollRateMax, m.PitchRateMin, m.PitchRateMax, m.LOSRadiusScale, m.TargetRadius, m.TargetHeight, m.HasShortRangedAttack, m.HasLongRangedAttack, m.HasLeftRightAttack,
     m.HasStationaryMelee, m.HasStationaryRangedAttack, m.HasRefaceAfterCombat, m.ReformBeforeCombat, m.HasIndependentWeaponFacing, m.HasOpponentTracking, m.HasCollisionAttack, m.AttackAltitude, m.AltitudeDecelerationDistance,
     m.OnlyTurnInMovementActions, m.RushAttackFormation, 1
-FROM BarbarianKingSetup k JOIN ArtDefine_UnitInfoMemberInfos a ON a.UnitInfoType = k.Art JOIN ArtDefine_UnitMemberCombats m ON m.UnitMemberType = a.UnitMemberInfoType;
+FROM BarbarianKingModels k JOIN ArtDefine_UnitMemberCombats m ON m.UnitMemberType = k.Rig;
 INSERT INTO ArtDefine_UnitMemberCombatWeapons(UnitMemberType, "Index", SubIndex, ID, VisKillStrengthMin, VisKillStrengthMax, ProjectileSpeed, ProjectileTurnRateMin, ProjectileTurnRateMax, HitEffect, HitEffectScale,
     HitRadius, ProjectileChildEffectScale, AreaDamageDelay, ContinuousFire, WaitForEffectCompletion, TargetGround, IsDropped, WeaponTypeTag, WeaponTypeSoundOverrideTag, MissTargetSlopRadius)
 SELECT 'ART_DEF_UNIT_MEMBER_BARBARIAN_KING_' || k.King, m."Index", m.SubIndex, m.ID, m.VisKillStrengthMin, m.VisKillStrengthMax, m.ProjectileSpeed, m.ProjectileTurnRateMin, m.ProjectileTurnRateMax, m.HitEffect, m.HitEffectScale,
     m.HitRadius, m.ProjectileChildEffectScale, m.AreaDamageDelay, m.ContinuousFire, m.WaitForEffectCompletion, m.TargetGround, m.IsDropped, m.WeaponTypeTag, m.WeaponTypeSoundOverrideTag, m.MissTargetSlopRadius
-FROM BarbarianKingSetup k JOIN ArtDefine_UnitInfoMemberInfos a ON a.UnitInfoType = k.Art JOIN ArtDefine_UnitMemberCombatWeapons m ON m.UnitMemberType = a.UnitMemberInfoType;
+FROM BarbarianKingModels k JOIN ArtDefine_UnitMemberCombatWeapons m ON m.UnitMemberType = k.Rig;
 INSERT INTO ArtDefine_StrategicView(StrategicViewType, TileType, Asset)
 SELECT 'ART_DEF_UNIT_BARBARIAN_KING_' || k.King, v.TileType, v.Asset FROM BarbarianKingSetup k JOIN ArtDefine_StrategicView v ON v.StrategicViewType = k.Art;
 
+DROP TABLE BarbarianKingModels;
 DROP TABLE BarbarianKingSetup;
