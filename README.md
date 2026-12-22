@@ -2,13 +2,13 @@
 
 An add-on for Super Power. It needs `(1) CIV5MPDLL` and `(2) Super Power`. Enable it to switch everything below on.
 
-Update CIV5MPDLL together with this mod. The kings, their tribes and their abilities are rules in the DLL, and with an older one the mod cannot set them up.
+Use this version with a CIV5MPDLL build that includes the promotion rework and its updated database schema. The DLL supplies the rules. This mod selects the abilities, costs and rewards in SQL. This version requires both the UnitPromotions_KillRewards table and the KeepBaseCombatOnUpgrade promotion field.
 
 - **More barbarians.** There are more camps, they return faster, and each one sends out troops about twice as often. Computer players no longer have a bonus against barbarians (+60% in Super Power). Human players keep theirs on the two lowest levels.
 - **Barbarian Kings.** From turn 5 on at Standard speed, a camp can turn into a city ruled by a king, if a civilization or a city-state is in his reach. Every camp tries on its own, so several kings rise early: in test games on Standard maps with city-states there were on average 1 king by turn 10, 4 by turn 20, 6 by turn 30 and 7 by turn 40. The first turn and the chance follow the game speed like the cost of buildings.
-- **Tribes.** The city trains only military units, 3 times as fast as normal (+200%). They belong to the king's tribe, which has up to 20 units, and follow nobody but him. Barbarians from camps live as before.
+- **Tribes.** The city trains only military units, 3 times as fast as normal (+200%). They follow their king alone. At 20 troops, excluding the king, the tribe stops ordering new units and receiving pillage reinforcements. Barbarians from camps live as before.
 - **Invasions.** The king leads his tribe against the cities of civilizations, human or AI, and of city-states, and burns them down one after the other.
-- **Win him over.** Defeat the king or take his city, and both are yours. He keeps his promotions, also when you upgrade him, and he is never disbanded for lack of gold. His tribe falls apart, and its units become ordinary barbarians.
+- **Win him over.** Defeat the king or take his city, and both are yours. He keeps his learned promotions and never loses base Combat Strength on upgrade. He cannot be disbanded for lack of gold. His tribe falls apart, and its units become ordinary barbarians.
 
 ## The kings
 
@@ -17,13 +17,27 @@ All of them have the promotion *Barbarian King*: +50% Combat Strength and +50 HP
 | King | Fights as | Ability |
 |---|---|---|
 | Vercingetorix of the Gauls | Swordsman | *Rise to the Challenge*: gains 10% of the base Combat Strength of all visible enemies within 2 tiles. |
-| Fritigern of the Visigoths | Horseman | *Riders of Adrianople*: +1 Movement and +1 attack per turn. Can move after attacking, pillages for free, and keeps his Movement when attacking cities. |
-| Theodoric the Great of the Ostrogoths | Swordsman | *Heir of Rome*: receives the useful promotions of every unit he kills. |
-| Arminius of the Cherusci | Horseman | *Ambush of Teutoburg*: forest and jungle cost only 0.34 Movement. +20 damage on his first attack if he starts the turn in a forest. |
-| Rollo of the Vikings | Trireme | *Raiders of the Seine*: +100 HP, +75% against cities. Each attack on a city pillages 2 improvements around it. |
+| Fritigern of the Visigoths | Horseman | *Riders of Adrianople* +1 Movement and one extra attack per turn. Can move after attacking, keeps remaining Movement when attacking cities and pillages for free. Pillaging an improvement grants +100% Gold and heals 20 extra HP. |
+| Theodoric the Great of the Ostrogoths | Swordsman | *Heir of Rome* Learns one permanent tactic per defeated unit line, including kills on defense. See the table below. |
+| Arminius of the Cherusci | Horseman | *Ambush of Teutoburg* Concealed in forests and jungles and ignores their extra movement cost. The first attack of the turn deals 25 extra damage if launched from either. |
+| Rollo of the Vikings | Trireme | *Raiders of the Seine* +100 HP and +75% against cities. Pillaging an improvement or attacking a city raids up to 2 more improvements of that city. Each grants Gold and healing. |
 | Alfred the Great of the Saxons | Swordsman | *Burhs of Wessex*: ranged attacks at 1 tile. Builds a fort with a garrison at once, even outside your borders, every 5 turns. |
-| Genseric of the Vandals | Trireme | *Sack of Rome*: +100 HP, +75% against cities, steals Gold with every attack on a city. Half of the population of a city that he captures moves to your Capital. |
-| Modu Chanyu of the Xiongnu | Chariot Archer | *Whistling Arrows*: after every tile he moves, a random enemy next to him takes 33% of the damage of his ranged attack. |
+| Genseric of the Vandals | Trireme | *Sack of Rome* +100 HP and +75% against cities. Damaging a city forces 2 turns of Resistance and prevents healing. Further hits reset the timer. If his side captures it during the siege, all military units of the former owner within 5 tiles take 30 damage. |
+| Modu Chanyu of the Xiongnu | Chariot Archer | *Whistling Arrows* Fires at a random adjacent enemy after every tile moved, dealing 50% of ranged attack damage. No turn limit or attack cost. |
+
+### Theodoric's tactics
+
+Unique replacements count as their parent class. Armor and naval units teach no tactics. Repeated kills never stack a tactic, and learned tactics survive upgrades.
+
+| Defeated unit line | Tactic | Effect |
+|---|---|---|
+| Heavy infantry | Testudo | +25% Combat Strength when defending against ranged attacks. |
+| Spearmen | Pike Wall | +50% Combat Strength against heavy cavalry. |
+| Heavy cavalry | Forced March | +1 Movement. |
+| Light cavalry | Hit and Run | Can move after attacking. |
+| Archers | Archery | Can attack at a range of 1 tile with Ranged Strength equal to his Combat Strength. |
+| Siege units | Siegecraft | +50% Combat Strength when attacking cities. |
+| Scouts | Pathfinding | +2 Sight. |
 
 ## Tribes at war
 
@@ -43,7 +57,7 @@ Once per turn a king decides what his tribe does. Turns are for Standard speed.
 - The original capital of a civilization cannot burn. The tribe holds it as a second base and trains troops there, too. Meanwhile it has +50% Combat Strength against that civilization and does not rest between two campaigns. Take the capital back, and the bonus is gone. Holy cities are held as well.
 - So is the capital of a city-state, which falls with it. Whoever frees the city can give it back to the city-state.
 
-**Spoils.** Each city that falls brings the tribe a free military unit, and so does pillaging, once per turn.
+**Spoils.** Each city the tribe captures grants a free military unit, even if this takes the tribe above 20 troops. Below 20 troops, pillaging an improvement or a trade route can also grant one unit per turn.
 
 **Kings at sea.** Rollo and Genseric train three ships for each land unit. They lead their fleets against cities on the coast, pillage fishing boats and plunder trade routes at sea, while their land units guard the base. The other kings train one ship in four if they live by the sea.
 
@@ -63,13 +77,13 @@ python -m civ5_mod_builder --from "Barbarian King (v 1)/Barbarian King (v 1).civ
 
 超级强权（Super Power）的附属模组，需要 `(1) CIV5MPDLL` 和 `(2) Super Power`。启用模组即可生效。
 
-请与 CIV5MPDLL 一同更新：蛮王、部族和特色能力都由 DLL 实现，旧版 DLL 无法加载这些内容。
+请同时更新 CIV5MPDLL 和配套的数据库脚本。DLL 提供通用规则，本模组通过 SQL 配置每位蛮王的技能与数值。本版需要 UnitPromotions_KillRewards 表和 KeepBaseCombatOnUpgrade 晋升字段。
 
 - **更多蛮族**：营地更多，重生更快，每个营地的出兵频率约为原来的两倍。AI 不再拥有对蛮族的战斗加成（超级强权中为 +60%）；玩家在最低两档难度下的加成保留。
 - **蛮族之王**：从第5回合起（标准速度），若附近有文明或城邦，蛮族营地可能变为由蛮族之王统治的城市。每个营地独立判定，因此前期就会出现多位蛮王：在有城邦的标准地图测试对局中，平均第10回合前约有1位，第20回合前约有4位，第30回合前约有6位，第40回合前约有7位。起始回合与概率像建筑花费一样随游戏速度变化。
-- **部族**：蛮族城市只训练军事单位，训练速度+200%。这些单位属于蛮王的部族，只听从他的号令，每个部族最多20个单位。营地的蛮族与部族无关，行为照旧。
+- **部族**：蛮族城市只训练军事单位，训练速度+200%。这些单位只听从本部族蛮王的号令。部族兵力达到20个单位时（不含蛮王），城市暂停安排新的训练，劫掠也不再提供援军。营地的蛮族与部族无关，行为照旧。
 - **入侵**：蛮王会亲率部族攻打文明和城邦的城市，并逐一焚毁，玩家与AI一视同仁。
-- **收服蛮王**：击败蛮王或攻占他的城市，二者都将归你所有。归降或升级后，他的晋升均可继承，也不会因缺少金钱而被解散。他的部族随之瓦解，残部变为普通蛮族。
+- **收服蛮王**：击败蛮王或攻占他的城市，二者都将归你所有。归降后保留已习得的晋升。每次升级都保留较高的基础战斗力，也不会因缺少金钱而被解散。他的部族随之瓦解，残部变为普通蛮族。
 
 ### 八位蛮王
 
@@ -78,13 +92,27 @@ python -m civ5_mod_builder --from "Barbarian King (v 1)/Barbarian King (v 1).civ
 | 蛮王 | 兵种 | 特色晋升 |
 |---|---|---|
 | 高卢 · 维瑟盖塔里克斯 | 剑士 | **遇强则强**：获得周围2格内所有可见敌方单位基础战斗力之和的10%。 |
-| 西哥特 · 弗里迪盖伦 | 骑手 | **阿德里安堡铁骑**：+1移动力，每回合可额外攻击一次，可攻击后移动，劫掠不消耗移动力，攻城不会失去所有移动力。 |
-| 东哥特 · 狄奥多里克大帝 | 剑士 | **罗马的继承者**：消灭敌方单位后，获得其所有有益晋升。 |
-| 日耳曼 · 阿米尼乌斯 | 骑手 | **条顿堡伏击**：进入森林或丛林仅消耗0.34移动力；若回合开始时位于森林，首次攻击固定伤害+20。 |
-| 维京 · 罗洛 | 三列桨战船 | **塞纳河劫掠者**：+100最大生命值，攻城+75%战斗力，每次攻城随机劫掠该城市周围的两处改良设施。 |
+| 西哥特 · 弗里迪盖伦 | 骑手 | **阿德里安堡铁骑** 移动力+1，每回合可额外攻击一次。可攻击后移动，攻城保留剩余移动力。劫掠不耗移动力，劫掠改良设施时金钱收益+100%，额外恢复20点生命值。 |
+| 东哥特 · 狄奥多里克大帝 | 剑士 | **罗马的继承者** 根据消灭的兵种永久习得战术，每种限一次，防守时也可习得。详见下表。 |
+| 日耳曼 · 阿米尼乌斯 | 骑手 | **条顿堡伏击** 在森林和丛林中隐身，忽略林地的额外移动消耗。每回合首次攻击若从森林或丛林发动，额外造成25点固定伤害。 |
+| 维京 · 罗洛 | 三列桨战船 | **塞纳河劫掠者** 最大生命值+100，攻城战斗力+75%。劫掠改良设施或攻击城市时，额外随机劫掠该城至多2处改良设施，每处均可获得金钱并回血。 |
 | 撒克逊 · 阿尔弗雷德大帝 | 剑士 | **威塞克斯堡寨**：可对1格内的目标进行远程攻击；每5回合可立即建成一座带守军的堡寨，境外也可修建。 |
-| 汪达尔 · 盖萨里克 | 三列桨战船 | **洗劫罗马**：+100最大生命值，攻城+75%战斗力，攻城劫掠大量金钱；由他攻占的城市，损失人口的一半迁往首都。 |
-| 匈奴 · 冒顿单于 | 战车射手 | **鸣镝**：每移动一格，相邻的一个随机敌方单位受到其远程攻击伤害的33%。 |
+| 汪达尔 · 盖萨里克 | 三列桨战船 | **洗劫罗马** 最大生命值+100，攻城战斗力+75%。对城市造成伤害后，该城陷入抵抗且无法回血，持续2回合，重复命中刷新时长。期间己方攻占该城，城中心5格内原城主的所有军事单位受到30点固定伤害，可致死。 |
+| 匈奴 · 冒顿单于 | 战车射手 | **鸣镝** 每移动一格，随机射击一个相邻敌方单位，造成远程攻击伤害的50%。不消耗攻击次数，每回合不限次数。 |
+
+#### 狄奥多里克的七种战术
+
+特色替代单位按原兵种类别判定。击败装甲和海军单位不会习得战术。同一种战术不叠加，升级时保留。
+
+| 击败的兵种 | 战术 | 效果 |
+|---|---|---|
+| 重步兵 | 龟甲阵 | 防御远程攻击时+25%战斗力。 |
+| 长枪兵 | 长枪阵 | 对重骑兵+50%战斗力。 |
+| 重骑兵 | 疾行 | +1移动力。 |
+| 游猎系 | 游击 | 攻击后可继续移动。 |
+| 弓弩兵 | 弓术 | 可对1格内的目标进行远程攻击，远程战斗力等同于自身战斗力。 |
+| 攻城器械 | 攻城术 | 攻击城市时+50%战斗力。 |
+| 侦察兵 | 探路 | +2视野。 |
 
 ### 部族的战争
 
@@ -104,7 +132,7 @@ python -m civ5_mod_builder --from "Barbarian King (v 1)/Barbarian King (v 1).civ
 - 文明的原始首都无法焚毁，由部族占领，作为第二座基地继续出兵。占领期间，该族对这个文明的战斗力+50%，并且不再休整，连续出征。夺回首都即可解除。圣城同样由部族占领。
 - 城邦的首都同样由部族占领，城邦随之覆灭。收复这座城市的文明可以将它归还给城邦。
 
-**战利品**：每攻下一座城市，部族获得一个免费的军事单位；劫掠地块也能获得，每回合最多一个。
+**战利品**：每攻下一座城市，部族免费获得一个军事单位，允许突破20个单位的上限。兵力不足20个单位时，劫掠改良设施或商路也能获得援军，每回合最多一个。
 
 **海军蛮王**：罗洛和盖萨里克的部队约四分之三是战船。他们率领舰队攻打沿海城市，劫掠渔船和海上商路，陆军则留守基地。其余蛮王若临海，战船约占四分之一。
 

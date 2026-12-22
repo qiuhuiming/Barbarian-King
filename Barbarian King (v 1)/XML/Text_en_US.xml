@@ -83,25 +83,67 @@
 			<Text>Riders of Adrianople</Text>
 		</Row>
 		<Row Tag="TXT_KEY_PROMOTION_KING_FRITIGERN_HELP">
-			<Text>[ICON_BULLET]+1 [ICON_MOVES] Movement.[NEWLINE][ICON_BULLET]1 additional attack per turn, and can move after attacking.[NEWLINE][ICON_BULLET]Pillaging costs no [ICON_MOVES] Movement.[NEWLINE][ICON_BULLET]Does not lose all its [ICON_MOVES] Movement when attacking cities.</Text>
+			<Text>[ICON_BULLET]+1 [ICON_MOVES] Movement.[NEWLINE][ICON_BULLET]1 additional attack per turn, and can move after attacking.[NEWLINE][ICON_BULLET]Pillaging costs no [ICON_MOVES] Movement.[NEWLINE][ICON_BULLET]Pillaging an improvement grants +100% [ICON_GOLD] Gold and restores 20 extra HP.[NEWLINE][ICON_BULLET]Does not lose all its [ICON_MOVES] Movement when attacking cities.</Text>
 		</Row>
 		<Row Tag="TXT_KEY_PROMOTION_KING_THEODORIC">
 			<Text>Heir of Rome</Text>
 		</Row>
 		<Row Tag="TXT_KEY_PROMOTION_KING_THEODORIC_HELP">
-			<Text>[ICON_BULLET]Receives all useful promotions of every unit he kills.[NEWLINE][ICON_BULLET]Does not receive the promotions that this type of unit starts with, or those that only other kinds of units can use.</Text>
+			<Text>[ICON_BULLET]Learns a permanent tactic for each of the following unit lines he defeats, even on defense. Each tactic can be learned only once.[NEWLINE][ICON_BULLET]Heavy infantry – +25% defense against ranged attacks[NEWLINE][ICON_BULLET]Spearmen – +50% against heavy cavalry[NEWLINE][ICON_BULLET]Heavy cavalry – +1 Movement[NEWLINE][ICON_BULLET]Light cavalry – move after attacking[NEWLINE][ICON_BULLET]Archers – ranged attack at 1 tile[NEWLINE][ICON_BULLET]Siege units – +50% when attacking cities[NEWLINE][ICON_BULLET]Scouts – +2 Sight</Text>
+		</Row>
+		<Row Tag="TXT_KEY_PROMOTION_KING_THEODORIC_TESTUDO">
+			<Text>Testudo</Text>
+		</Row>
+		<Row Tag="TXT_KEY_PROMOTION_KING_THEODORIC_TESTUDO_HELP">
+			<Text>[ICON_BULLET]+25% [ICON_STRENGTH] Combat Strength when defending against ranged attacks.</Text>
+		</Row>
+		<Row Tag="TXT_KEY_PROMOTION_KING_THEODORIC_PHALANX">
+			<Text>Pike Wall</Text>
+		</Row>
+		<Row Tag="TXT_KEY_PROMOTION_KING_THEODORIC_PHALANX_HELP">
+			<Text>[ICON_BULLET]+50% [ICON_STRENGTH] Combat Strength against heavy cavalry.</Text>
+		</Row>
+		<Row Tag="TXT_KEY_PROMOTION_KING_THEODORIC_CAVALRY">
+			<Text>Forced March</Text>
+		</Row>
+		<Row Tag="TXT_KEY_PROMOTION_KING_THEODORIC_CAVALRY_HELP">
+			<Text>[ICON_BULLET]+1 [ICON_MOVES] Movement.</Text>
+		</Row>
+		<Row Tag="TXT_KEY_PROMOTION_KING_THEODORIC_SKIRMISH">
+			<Text>Hit and Run</Text>
+		</Row>
+		<Row Tag="TXT_KEY_PROMOTION_KING_THEODORIC_SKIRMISH_HELP">
+			<Text>[ICON_BULLET]Can move after attacking.</Text>
+		</Row>
+		<Row Tag="TXT_KEY_PROMOTION_KING_THEODORIC_ARCHERY">
+			<Text>Archery</Text>
+		</Row>
+		<Row Tag="TXT_KEY_PROMOTION_KING_THEODORIC_ARCHERY_HELP">
+			<Text>[ICON_BULLET]Can attack at a range of 1 tile with [ICON_RANGE_STRENGTH] Ranged Strength equal to his [ICON_STRENGTH] Combat Strength.</Text>
+		</Row>
+		<Row Tag="TXT_KEY_PROMOTION_KING_THEODORIC_SIEGE">
+			<Text>Siegecraft</Text>
+		</Row>
+		<Row Tag="TXT_KEY_PROMOTION_KING_THEODORIC_SIEGE_HELP">
+			<Text>[ICON_BULLET]+50% [ICON_STRENGTH] Combat Strength when attacking cities.</Text>
+		</Row>
+		<Row Tag="TXT_KEY_PROMOTION_KING_THEODORIC_SCOUT">
+			<Text>Pathfinding</Text>
+		</Row>
+		<Row Tag="TXT_KEY_PROMOTION_KING_THEODORIC_SCOUT_HELP">
+			<Text>[ICON_BULLET]+2 Sight.</Text>
 		</Row>
 		<Row Tag="TXT_KEY_PROMOTION_KING_ARMINIUS">
 			<Text>Ambush of Teutoburg</Text>
 		</Row>
 		<Row Tag="TXT_KEY_PROMOTION_KING_ARMINIUS_HELP">
-			<Text>[ICON_BULLET]Entering a forest or jungle tile costs only 0.34 [ICON_MOVES] Movement.[NEWLINE][ICON_BULLET]If he starts the turn in a forest, his first attack deals 20 additional damage.</Text>
+			<Text>[ICON_BULLET]Concealed in forests and jungles. Ignores their extra movement cost. Hills and river crossings still cost extra.[NEWLINE][ICON_BULLET]The first attack of the turn deals 25 extra damage if launched from a forest or jungle.</Text>
 		</Row>
 		<Row Tag="TXT_KEY_PROMOTION_KING_ROLLO">
 			<Text>Raiders of the Seine</Text>
 		</Row>
 		<Row Tag="TXT_KEY_PROMOTION_KING_ROLLO_HELP">
-			<Text>[ICON_BULLET]+100 maximum HP.[NEWLINE][ICON_BULLET]+75% [ICON_STRENGTH] Combat Strength when attacking cities.[NEWLINE][ICON_BULLET]Each attack on a city pillages 2 random improvements around it, which gives [ICON_GOLD] Gold and heals him.</Text>
+			<Text>[ICON_BULLET]+100 maximum HP.[NEWLINE][ICON_BULLET]+75% [ICON_STRENGTH] Combat Strength when attacking cities.[NEWLINE][ICON_BULLET]Pillaging an improvement or attacking a city also pillages up to 2 other random improvements belonging to that city. Each grants [ICON_GOLD] Gold and restores HP.</Text>
 		</Row>
 		<Row Tag="TXT_KEY_PROMOTION_KING_ALFRED">
 			<Text>Burhs of Wessex</Text>
@@ -113,19 +155,13 @@
 			<Text>Sack of Rome</Text>
 		</Row>
 		<Row Tag="TXT_KEY_PROMOTION_KING_GENSERIC_HELP">
-			<Text>[ICON_BULLET]+100 maximum HP.[NEWLINE][ICON_BULLET]+75% [ICON_STRENGTH] Combat Strength when attacking cities.[NEWLINE][ICON_BULLET]Attacking a city steals [ICON_GOLD] Gold equal to 300% of the damage.[NEWLINE][ICON_BULLET]A city that he captures keeps only 1 [ICON_CITIZEN] Citizen, and half of the others move to your [ICON_CAPITAL] Capital.</Text>
+			<Text>[ICON_BULLET]+100 maximum HP.[NEWLINE][ICON_BULLET]+75% [ICON_STRENGTH] Combat Strength when attacking cities.[NEWLINE][ICON_BULLET]When he damages a city, it enters Resistance and cannot heal for 2 turns. Further hits refresh the duration.[NEWLINE][ICON_BULLET]If your forces capture it during the siege, every military unit of the former owner within 5 tiles of the city takes 30 damage. This can kill units.</Text>
 		</Row>
 		<Row Tag="TXT_KEY_PROMOTION_KING_MODU">
 			<Text>Whistling Arrows</Text>
 		</Row>
 		<Row Tag="TXT_KEY_PROMOTION_KING_MODU_HELP">
-			<Text>[ICON_BULLET]After every tile he moves, one random adjacent enemy unit takes 33% of the damage of his ranged attack, with all its other effects. This does not use up an attack.</Text>
-		</Row>
-		<Row Tag="TXT_KEY_PROMOTION_KING_AMBUSH">
-			<Text>Ambush</Text>
-		</Row>
-		<Row Tag="TXT_KEY_PROMOTION_KING_AMBUSH_HELP">
-			<Text>[ICON_BULLET]The next attack this turn deals 20 additional damage.</Text>
+			<Text>[ICON_BULLET]After each tile he moves, he fires at a random adjacent enemy unit for 50% of his ranged attack damage. These shots do not use up attacks and have no per-turn limit.</Text>
 		</Row>
 		<Row Tag="TXT_KEY_PROMOTION_KING_BURH_COOLDOWN">
 			<Text>Burh Finished</Text>

@@ -83,25 +83,67 @@
 			<Text>阿德里安堡铁骑</Text>
 		</Row>
 		<Row Tag="TXT_KEY_PROMOTION_KING_FRITIGERN_HELP">
-			<Text>[ICON_BULLET]+1[ICON_MOVES]移动力。[NEWLINE][ICON_BULLET]每回合可额外攻击一次，且可攻击后移动。[NEWLINE][ICON_BULLET]劫掠不消耗[ICON_MOVES]移动力。[NEWLINE][ICON_BULLET]攻击城市不会失去所有[ICON_MOVES]移动力。</Text>
+			<Text>[ICON_BULLET]+1[ICON_MOVES]移动力。[NEWLINE][ICON_BULLET]每回合可额外攻击一次，且可攻击后移动。[NEWLINE][ICON_BULLET]劫掠不消耗[ICON_MOVES]移动力。[NEWLINE][ICON_BULLET]劫掠改良设施时，[ICON_GOLD]金钱收益+100%，额外恢复20点生命值。[NEWLINE][ICON_BULLET]攻击城市不会失去所有[ICON_MOVES]移动力。</Text>
 		</Row>
 		<Row Tag="TXT_KEY_PROMOTION_KING_THEODORIC">
 			<Text>罗马的继承者</Text>
 		</Row>
 		<Row Tag="TXT_KEY_PROMOTION_KING_THEODORIC_HELP">
-			<Text>[ICON_BULLET]消灭敌方单位后，获得其所有有益晋升。[NEWLINE][ICON_BULLET]该类单位自带的晋升，以及只对其他兵种有用的晋升除外。</Text>
+			<Text>[ICON_BULLET]消灭下列兵种的单位后，永久习得对应战术。防守时消灭敌军也可习得，每种战术只学一次。[NEWLINE][ICON_BULLET]重步兵 – 远程防御+25%[NEWLINE][ICON_BULLET]长枪兵 – 对重骑兵+50%战斗力[NEWLINE][ICON_BULLET]重骑兵 – 移动力+1[NEWLINE][ICON_BULLET]游猎系 – 攻击后可移动[NEWLINE][ICON_BULLET]弓弩兵 – 可进行1格远程攻击[NEWLINE][ICON_BULLET]攻城器械 – 攻城战斗力+50%[NEWLINE][ICON_BULLET]侦察兵 – 视野+2</Text>
+		</Row>
+		<Row Tag="TXT_KEY_PROMOTION_KING_THEODORIC_TESTUDO">
+			<Text>龟甲阵</Text>
+		</Row>
+		<Row Tag="TXT_KEY_PROMOTION_KING_THEODORIC_TESTUDO_HELP">
+			<Text>[ICON_BULLET]防御远程攻击时+25%[ICON_STRENGTH]战斗力。</Text>
+		</Row>
+		<Row Tag="TXT_KEY_PROMOTION_KING_THEODORIC_PHALANX">
+			<Text>长枪阵</Text>
+		</Row>
+		<Row Tag="TXT_KEY_PROMOTION_KING_THEODORIC_PHALANX_HELP">
+			<Text>[ICON_BULLET]对重骑兵+50%[ICON_STRENGTH]战斗力。</Text>
+		</Row>
+		<Row Tag="TXT_KEY_PROMOTION_KING_THEODORIC_CAVALRY">
+			<Text>疾行</Text>
+		</Row>
+		<Row Tag="TXT_KEY_PROMOTION_KING_THEODORIC_CAVALRY_HELP">
+			<Text>[ICON_BULLET]+1[ICON_MOVES]移动力。</Text>
+		</Row>
+		<Row Tag="TXT_KEY_PROMOTION_KING_THEODORIC_SKIRMISH">
+			<Text>游击</Text>
+		</Row>
+		<Row Tag="TXT_KEY_PROMOTION_KING_THEODORIC_SKIRMISH_HELP">
+			<Text>[ICON_BULLET]攻击后可继续移动。</Text>
+		</Row>
+		<Row Tag="TXT_KEY_PROMOTION_KING_THEODORIC_ARCHERY">
+			<Text>弓术</Text>
+		</Row>
+		<Row Tag="TXT_KEY_PROMOTION_KING_THEODORIC_ARCHERY_HELP">
+			<Text>[ICON_BULLET]可对1格内的目标进行远程攻击，[ICON_RANGE_STRENGTH]远程战斗力等同于自身[ICON_STRENGTH]战斗力。</Text>
+		</Row>
+		<Row Tag="TXT_KEY_PROMOTION_KING_THEODORIC_SIEGE">
+			<Text>攻城术</Text>
+		</Row>
+		<Row Tag="TXT_KEY_PROMOTION_KING_THEODORIC_SIEGE_HELP">
+			<Text>[ICON_BULLET]攻击城市时+50%[ICON_STRENGTH]战斗力。</Text>
+		</Row>
+		<Row Tag="TXT_KEY_PROMOTION_KING_THEODORIC_SCOUT">
+			<Text>探路</Text>
+		</Row>
+		<Row Tag="TXT_KEY_PROMOTION_KING_THEODORIC_SCOUT_HELP">
+			<Text>[ICON_BULLET]+2视野。</Text>
 		</Row>
 		<Row Tag="TXT_KEY_PROMOTION_KING_ARMINIUS">
 			<Text>条顿堡伏击</Text>
 		</Row>
 		<Row Tag="TXT_KEY_PROMOTION_KING_ARMINIUS_HELP">
-			<Text>[ICON_BULLET]进入森林或丛林仅消耗0.34[ICON_MOVES]移动力。[NEWLINE][ICON_BULLET]若回合开始时位于森林，首次攻击固定伤害+20。</Text>
+			<Text>[ICON_BULLET]在森林和丛林中隐身，移动时忽略林地的额外消耗。丘陵和过河的消耗不变。[NEWLINE][ICON_BULLET]每回合首次攻击若从森林或丛林发动，额外造成25点固定伤害。</Text>
 		</Row>
 		<Row Tag="TXT_KEY_PROMOTION_KING_ROLLO">
 			<Text>塞纳河劫掠者</Text>
 		</Row>
 		<Row Tag="TXT_KEY_PROMOTION_KING_ROLLO_HELP">
-			<Text>[ICON_BULLET]+100最大生命值。[NEWLINE][ICON_BULLET]攻击城市+75%[ICON_STRENGTH]战斗力。[NEWLINE][ICON_BULLET]每次攻城随机劫掠该城市周围的两处改良设施，获得[ICON_GOLD]金钱并恢复生命值。</Text>
+			<Text>[ICON_BULLET]+100最大生命值。[NEWLINE][ICON_BULLET]攻击城市+75%[ICON_STRENGTH]战斗力。[NEWLINE][ICON_BULLET]劫掠改良设施或攻击城市时，额外随机劫掠该城至多2处改良设施。每处均可获得[ICON_GOLD]金钱并恢复生命值。</Text>
 		</Row>
 		<Row Tag="TXT_KEY_PROMOTION_KING_ALFRED">
 			<Text>威塞克斯堡寨</Text>
@@ -113,19 +155,13 @@
 			<Text>洗劫罗马</Text>
 		</Row>
 		<Row Tag="TXT_KEY_PROMOTION_KING_GENSERIC_HELP">
-			<Text>[ICON_BULLET]+100最大生命值。[NEWLINE][ICON_BULLET]攻击城市+75%[ICON_STRENGTH]战斗力。[NEWLINE][ICON_BULLET]攻城可劫掠[ICON_GOLD]金钱，数值等同于造成伤害的300%。[NEWLINE][ICON_BULLET]由他攻占的城市仅保留1[ICON_CITIZEN]人口，[ICON_CAPITAL]首都获得损失人口的一半。</Text>
+			<Text>[ICON_BULLET]+100最大生命值。[NEWLINE][ICON_BULLET]攻击城市+75%[ICON_STRENGTH]战斗力。[NEWLINE][ICON_BULLET]对城市造成伤害后，该城陷入抵抗且无法恢复生命值，持续2回合。再次命中刷新持续时间。[NEWLINE][ICON_BULLET]期间己方任意单位攻占该城，城中心5格内原城主的所有军事单位受到30点固定伤害，可致死。</Text>
 		</Row>
 		<Row Tag="TXT_KEY_PROMOTION_KING_MODU">
 			<Text>鸣镝</Text>
 		</Row>
 		<Row Tag="TXT_KEY_PROMOTION_KING_MODU_HELP">
-			<Text>[ICON_BULLET]每移动一格，相邻的一个随机敌方单位受到其远程攻击伤害的33%，并附带攻击特效。不消耗攻击次数。</Text>
-		</Row>
-		<Row Tag="TXT_KEY_PROMOTION_KING_AMBUSH">
-			<Text>伏击</Text>
-		</Row>
-		<Row Tag="TXT_KEY_PROMOTION_KING_AMBUSH_HELP">
-			<Text>[ICON_BULLET]本回合下一次攻击固定伤害+20。</Text>
+			<Text>[ICON_BULLET]每移动一格，随机射击一个相邻敌方单位，造成远程攻击伤害的50%。不消耗攻击次数，每回合不限次数。</Text>
 		</Row>
 		<Row Tag="TXT_KEY_PROMOTION_KING_BURH_COOLDOWN">
 			<Text>堡寨已建成</Text>

@@ -10,7 +10,7 @@ INSERT INTO BarbarianCity_FreeBuildings(BuildingType) VALUES
 
 -- Icons and flags, one column per king: Vercingetorix, Fritigern, Theodoric, Arminius, Rollo, Alfred, Genseric, Modu.
 -- The promotion sheet holds the kings' shared promotion, then Fritigern's. The ability sheet has the kings' abilities in the same
--- columns as above, and what belongs to an ability in the row below it: Arminius' ambush (11) and Alfred's finished burh (13).
+-- columns as above. The second row holds the cooldown for Alfred's burh (13).
 INSERT INTO IconTextureAtlases(Atlas, IconSize, Filename, IconsPerRow, IconsPerColumn) VALUES
 ('SP_BARBARIAN_KING_ATLAS', 256, 'SPBarbarianKings256.dds', 8, 1),
 ('SP_BARBARIAN_KING_ATLAS', 128, 'SPBarbarianKings128.dds', 8, 1),
@@ -42,47 +42,85 @@ INSERT INTO UnitPromotions(Type, PortraitIndex, IconAtlas, LostWithUpgrade) VALU
 ('PROMOTION_KING_ALFRED',          5, 'SP_BARBARIAN_KING_ABILITY_ATLAS',   0),
 ('PROMOTION_KING_GENSERIC',        6, 'SP_BARBARIAN_KING_ABILITY_ATLAS',   0),
 ('PROMOTION_KING_MODU',            7, 'SP_BARBARIAN_KING_ABILITY_ATLAS',   0),
-('PROMOTION_KING_AMBUSH',         11, 'SP_BARBARIAN_KING_ABILITY_ATLAS',   1),
 ('PROMOTION_KING_BURH_COOLDOWN',  13, 'SP_BARBARIAN_KING_ABILITY_ATLAS',   0);
-UPDATE UnitPromotions SET Description = 'TXT_KEY_' || Type, Help = 'TXT_KEY_' || Type || '_HELP', Sound = 'AS2D_IF_LEVELUP', CannotBeChosen = 1, CannotBeTaken = 1, PediaType = 'PEDIA_ATTRIBUTES', PediaEntry = 'TXT_KEY_' || Type
-WHERE IconAtlas IN ('SP_BARBARIAN_KING_PROMOTION_ATLAS', 'SP_BARBARIAN_KING_ABILITY_ATLAS');
+-- The seven tactics use the icons of their Super Power unit lines. They are
+-- separate promotions so that learning one never changes the winner's unit type.
+INSERT INTO UnitPromotions(Type, PortraitIndex, IconAtlas, LostWithUpgrade) VALUES
+('PROMOTION_KING_THEODORIC_TESTUDO',  40, 'SP_PROMOTION_ATLAS', 0),
+('PROMOTION_KING_THEODORIC_PHALANX',  42, 'SP_PROMOTION_ATLAS', 0),
+('PROMOTION_KING_THEODORIC_CAVALRY',  49, 'SP_PROMOTION_ATLAS', 0),
+('PROMOTION_KING_THEODORIC_SKIRMISH', 51, 'SP_PROMOTION_ATLAS', 0),
+('PROMOTION_KING_THEODORIC_ARCHERY',  44, 'SP_PROMOTION_ATLAS', 0),
+('PROMOTION_KING_THEODORIC_SIEGE',    45, 'SP_PROMOTION_ATLAS', 0),
+('PROMOTION_KING_THEODORIC_SCOUT',    37, 'PROMOTION_ATLAS',    0);
+
+UPDATE UnitPromotions SET Description = 'TXT_KEY_' || Type, Help = 'TXT_KEY_' || Type || '_HELP', Sound = 'AS2D_IF_LEVELUP', CannotBeChosen = 1, PediaType = 'PEDIA_ATTRIBUTES', PediaEntry = 'TXT_KEY_' || Type
+WHERE IconAtlas IN ('SP_BARBARIAN_KING_PROMOTION_ATLAS', 'SP_BARBARIAN_KING_ABILITY_ATLAS')
+   OR Type GLOB 'PROMOTION_KING_THEODORIC_*';
 
 -- NoAutoDisband: only his owner can disband him, not an empty treasury or a computer player who tidies up
-UPDATE UnitPromotions SET CombatPercent = 50, MaxHitPointsChange = 50, NoAutoDisband = 1 WHERE Type = 'PROMOTION_BARBARIAN_KING';
+UPDATE UnitPromotions SET CombatPercent = 50, MaxHitPointsChange = 50, NoAutoDisband = 1, KeepBaseCombatOnUpgrade = 1 WHERE Type = 'PROMOTION_BARBARIAN_KING';
 -- Vercingetorix gains 10% of the strength of all enemies within 2 tiles
 UPDATE UnitPromotions SET NearbyEnemyStrengthPercent = 10, NearbyEnemyStrengthRange = 2 WHERE Type = 'PROMOTION_KING_VERCINGETORIX';
 -- Fritigern: LostAllMovesAttackCity is a counter, and -1 cancels the heavy cavalry's loss of all movement when it attacks a city
-UPDATE UnitPromotions SET MovesChange = 1, ExtraAttacks = 1, CanMoveAfterAttacking = 1, FreePillageMoves = 1, LostAllMovesAttackCity = -1 WHERE Type = 'PROMOTION_KING_FRITIGERN';
--- Theodoric takes the promotions of the units that he kills
-UPDATE UnitPromotions SET TakePromotionsFromKills = 1 WHERE Type = 'PROMOTION_KING_THEODORIC';
--- Arminius moves quickly through the woods, and his first attack after a night in a forest hurts more
-INSERT INTO UnitPromotions_Features(PromotionType, FeatureType, MoveCostPercent, TurnStartPromotionType) VALUES
-('PROMOTION_KING_ARMINIUS', 'FEATURE_FOREST', 34, 'PROMOTION_KING_AMBUSH'),
-('PROMOTION_KING_ARMINIUS', 'FEATURE_JUNGLE', 34, NULL);
-UPDATE UnitPromotions SET AttackInflictDamageChange = 20, SiegeInflictDamageChange = 20, RemoveAfterAttack = 1 WHERE Type = 'PROMOTION_KING_AMBUSH';
--- Rollo plunders the land around the cities that he attacks
-UPDATE UnitPromotions SET MaxHitPointsChange = 100, CityAttack = 75, CityAttackPillagePlots = 2 WHERE Type = 'PROMOTION_KING_ROLLO';
+UPDATE UnitPromotions
+SET MovesChange = 1, ExtraAttacks = 1, CanMoveAfterAttacking = 1, FreePillageMoves = 1, LostAllMovesAttackCity = -1,
+    ImprovementPillageGoldModifier = 100, ImprovementPillageHeal = 20
+WHERE Type = 'PROMOTION_KING_FRITIGERN';
+
+-- Theodoric learns each tactic once, even if he defeats several classes in that line.
+UPDATE UnitPromotions SET RangedDefenseMod = 25 WHERE Type = 'PROMOTION_KING_THEODORIC_TESTUDO';
+INSERT INTO UnitPromotions_UnitCombatMods(PromotionType, UnitCombatType, Modifier)
+VALUES ('PROMOTION_KING_THEODORIC_PHALANX', 'UNITCOMBAT_MOUNTED', 50);
+UPDATE UnitPromotions SET MovesChange = 1 WHERE Type = 'PROMOTION_KING_THEODORIC_CAVALRY';
+UPDATE UnitPromotions SET CanMoveAfterAttacking = 1 WHERE Type = 'PROMOTION_KING_THEODORIC_SKIRMISH';
+UPDATE UnitPromotions SET RangeChange = 1, RangedStrengthFromCombatPercent = 100 WHERE Type = 'PROMOTION_KING_THEODORIC_ARCHERY';
+UPDATE UnitPromotions SET CityAttack = 50 WHERE Type = 'PROMOTION_KING_THEODORIC_SIEGE';
+UPDATE UnitPromotions SET VisibilityChange = 2 WHERE Type = 'PROMOTION_KING_THEODORIC_SCOUT';
+
+-- Unique replacements share the reward of their class. List independent SP classes explicitly:
+-- a cruiser tank shares the light cavalry promotion and a caravel shares the scout promotion.
+INSERT INTO UnitPromotions_KillRewards(PromotionType, KilledUnitClassType, GrantedPromotionType)
+SELECT 'PROMOTION_KING_THEODORIC', Type, 'PROMOTION_KING_THEODORIC_' || Tactic
+FROM (
+    SELECT Type, CASE
+        WHEN Type IN ('UNITCLASS_SWORDSMAN', 'UNITCLASS_LONGSWORDSMAN', 'UNITCLASS_SPARTAN300',
+                      'UNITCLASS_MUSKETMAN', 'UNITCLASS_MUSKETEER', 'UNITCLASS_RIFLEMAN', 'UNITCLASS_GREAT_WAR_INFANTRY',
+                      'UNITCLASS_FOREIGNLEGION', 'UNITCLASS_INFANTRY', 'UNITCLASS_MOTORISED_INFANTRY', 'UNITCLASS_MECHANIZED_INFANTRY') THEN 'TESTUDO'
+        WHEN Type IN ('UNITCLASS_SPEARMAN', 'UNITCLASS_PIKEMAN', 'UNITCLASS_TERCIO', 'UNITCLASS_LANDSKNECHT') THEN 'PHALANX'
+        WHEN Type IN ('UNITCLASS_HORSEMAN', 'UNITCLASS_KNIGHT', 'UNITCLASS_LANCER', 'UNITCLASS_TEUTONIC_KNIGHT', 'UNITCLASS_ELITE_RIDER') THEN 'CAVALRY'
+        WHEN Type IN ('UNITCLASS_CHARIOT_ARCHER', 'UNITCLASS_MEDIEVAL_CHARIOT', 'UNITCLASS_BOMBARD', 'UNITCLASS_CAVALRY', 'UNITCLASS_NUMIDIAN') THEN 'SKIRMISH'
+        WHEN Type IN ('UNITCLASS_ARCHER', 'UNITCLASS_COMPOSITE_BOWMAN', 'UNITCLASS_CROSSBOWMAN', 'UNITCLASS_LONGBOWMAN',
+                      'UNITCLASS_VOLLEY_GUN', 'UNITCLASS_GATLINGGUN', 'UNITCLASS_MACHINE_GUN', 'UNITCLASS_ELITE_SNIPER') THEN 'ARCHERY'
+        WHEN Type IN ('UNITCLASS_CATAPULT', 'UNITCLASS_TREBUCHET', 'UNITCLASS_CULVERIN', 'UNITCLASS_CANNON',
+                      'UNITCLASS_HOWITZER', 'UNITCLASS_ARTILLERY', 'UNITCLASS_SELF_PROPELLED_ARTILLERY',
+                      'UNITCLASS_SUPER_HOWITZER', 'UNITCLASS_CRUSADER_ARTILLERY') THEN 'SIEGE'
+        WHEN Type IN ('UNITCLASS_SCOUT', 'UNITCLASS_EXPLORERX') THEN 'SCOUT'
+    END AS Tactic
+    FROM UnitClasses
+)
+WHERE Tactic IS NOT NULL;
+
+-- Arminius uses the same detection rules as Super Power's forest concealment.
+UPDATE UnitPromotions
+SET Invisible = 'INVISIBLE_SUBMARINE', SeeInvisible = 'INVISIBLE_SUBMARINE',
+    FeatureInvisible = 'FEATURE_JUNGLE', FeatureInvisible2 = 'FEATURE_FOREST'
+WHERE Type = 'PROMOTION_KING_ARMINIUS';
+INSERT INTO UnitPromotions_Features(PromotionType, FeatureType, IgnoreFeatureCost, FirstAttackDamage) VALUES
+('PROMOTION_KING_ARMINIUS', 'FEATURE_FOREST', 1, 25),
+('PROMOTION_KING_ARMINIUS', 'FEATURE_JUNGLE', 1, 25);
+
+-- Rollo raids two more improvements on a pillage or a city attack.
+UPDATE UnitPromotions SET MaxHitPointsChange = 100, CityAttack = 75, PillageExtraPlots = 2, CityAttackPillagePlots = 2
+WHERE Type = 'PROMOTION_KING_ROLLO';
 -- Alfred can shoot at his neighbors, and he builds burhs (see below)
 UPDATE UnitPromotions SET RangeChange = 1, RangedStrengthFromCombatPercent = 100, GarrisonedFortHeal = 50 WHERE Type = 'PROMOTION_KING_ALFRED';
 UPDATE UnitPromotions SET RemoveAfterXTurns = 5 WHERE Type = 'PROMOTION_KING_BURH_COOLDOWN';
--- Genseric robs cities of their gold and their people
-UPDATE UnitPromotions SET MaxHitPointsChange = 100, CityAttack = 75, CityAttackPlunderModifier = 300, CapturedPopulationToCapitalPercent = 50 WHERE Type = 'PROMOTION_KING_GENSERIC';
+-- Any unit of Genseric's owner can take the city while the siege lasts.
+UPDATE UnitPromotions SET MaxHitPointsChange = 100, CityAttack = 75, CityAttackSiegeTurns = 2, SiegeCaptureRadius = 5, SiegeCaptureDamage = 30
+WHERE Type = 'PROMOTION_KING_GENSERIC';
 -- Modu shoots while he rides
-UPDATE UnitPromotions SET MoveShotDamagePercent = 33 WHERE Type = 'PROMOTION_KING_MODU';
-
--- What Theodoric leaves to the dead: promotions that make up a kind of unit, that harm, that mark corps and armies,
--- or that are of use only to ships, aircraft, carriers, civilians and those who shoot
-UPDATE UnitPromotions SET CannotBeTaken = 1
-WHERE PediaType IN ('PEDIA_NEGATIVE_PROMOTIONS', 'PEDIA_UNIT_CATEGORY', 'PEDIA_AIR')
-   OR OnlyDefensive OR MovesChange < 0 OR VisibilityChange < 0 OR EnemyDamage > 0 OR NeutralDamage > 0 OR ReligiousStrengthLossRivalTerritory > 0
-   OR RangeChange <> 0 OR MustSetUpToRangedAttack OR CityAttackOnly OR RangedSupportFire
-   OR IsCrops OR IsArmee OR NumEstablishCorps <> 0 OR CannotBeEstablishedCorps OR InstaHeal OR GreatGeneral OR GreatAdmiral
-   OR AllowsEmbarkation OR HoveringUnit OR CanMoveImpassable OR CargoChange <> 0 OR DropRange <> 0 OR Invisible IS NOT NULL
-   OR Recon OR ReconChange <> 0 OR AirSweepCapable OR InterceptChanceChange <> 0 OR InterceptionCombatModifier <> 0 OR NumInterceptionChange <> 0 OR EvasionChange <> 0
-   OR Type IN (SELECT PromotionType FROM UnitPromotions_Terrains WHERE Impassable) OR Type IN (SELECT PromotionType FROM UnitPromotions_Features WHERE Impassable)
-   OR Type IN (SELECT PromotionType FROM UnitPromotions_CivilianUnitType)
-   OR Type IN ('PROMOTION_CAN_FULL_FIRE', 'PROMOTION_CARRIER_HELICOPTER', 'PROMOTION_DRONE_CARRIER', 'PROMOTION_LUCKY_CARRIER', 'PROMOTION_MISSILE_CARRIER',
-       'PROMOTION_SATELLITE_UNIT', 'PROMOTION_SPACECRAFT_PART', 'PROMOTION_SETTLER_POP_3');
+UPDATE UnitPromotions SET MoveShotDamagePercent = 50 WHERE Type = 'PROMOTION_KING_MODU';
 
 -- ==================== The kings ====================
 -- One row per king. Icon is his column in the sheets above. BaseUnit gives him his strength, movement, promotions and upgrades, and SoundsLike
