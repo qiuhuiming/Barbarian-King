@@ -18,6 +18,10 @@ UPDATE Defines SET Value = 5 WHERE Name = 'BARBARIAN_CITY_START_TURN';
 UPDATE Defines SET Value = 3 WHERE Name = 'BARBARIAN_CITY_CHANCE_PERCENT';
 -- His city trains troops this much faster, in percent: 200 = 3 times as fast, the DLL's own number.
 UPDATE Defines SET Value = 200 WHERE Name = 'BARBARIAN_CITY_UNIT_PRODUCTION_MODIFIER';
+-- So much more in every era after the first, on all levels, because units cost more and more. 0 = the bonus above is all there is.
+UPDATE Defines SET Value = 100 WHERE Name = 'BARBARIAN_CITY_UNIT_PRODUCTION_MODIFIER_PER_ERA';
+-- On top of this his city has the discount that computer players have on units on the difficulty level of the game (AITrainPercent and
+-- AIPerEraModifier in HandicapInfos): next to none up to King in early eras, and a third to a half off on Deity.
 -- It stops while his tribe has this many units, wherever they are. A low number wastes the faster training.
 UPDATE Defines SET Value = 20 WHERE Name = 'BARBARIAN_TRIBE_MAX_UNITS';
 
@@ -31,6 +35,12 @@ UPDATE HandicapInfos SET AIBarbarianBonus = 0;
 
 -- Strength. Combat Strength in percent when the tribe attacks a city. Unlike other barbarians it can take one.
 UPDATE Defines SET Value = 200 WHERE Name = 'BARBARIAN_TRIBE_CITY_ATTACK_MODIFIER';
+-- On the three highest levels the civilizations are stronger, and so are the tribes: more units (BARBARIAN_TRIBE_MAX_UNITS) and more
+-- Combat Strength in percent against cities, on top of the numbers for all levels. In test games on Deity with 8 computer players, tribes
+-- destroyed 1.7 of them on average by turn 100.
+UPDATE HandicapInfos SET BarbarianTribeMaxUnitsChange = 5, BarbarianTribeCityAttackChange = 50 WHERE Type = 'HANDICAP_EMPEROR';
+UPDATE HandicapInfos SET BarbarianTribeMaxUnitsChange = 10, BarbarianTribeCityAttackChange = 100 WHERE Type = 'HANDICAP_IMMORTAL';
+UPDATE HandicapInfos SET BarbarianTribeMaxUnitsChange = 20, BarbarianTribeCityAttackChange = 200 WHERE Type = 'HANDICAP_DEITY';
 -- It burns the cities that it takes. Each makes all its units stronger for good, also those that it trains later: Combat Strength in
 -- percent and HP. After so many cities there is no more to gain.
 UPDATE Defines SET Value = 20 WHERE Name = 'BARBARIAN_TRIBE_BURN_STRENGTH';
