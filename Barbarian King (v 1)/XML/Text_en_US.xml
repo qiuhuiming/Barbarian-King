@@ -161,7 +161,7 @@
 			<Text>Whistling Arrows</Text>
 		</Row>
 		<Row Tag="TXT_KEY_PROMOTION_KING_MODU_HELP">
-			<Text>[ICON_BULLET]After each tile he moves, he fires at a random adjacent enemy unit for 50% of his ranged attack damage. These shots do not use up attacks and have no per-turn limit.</Text>
+			<Text>[ICON_BULLET]+50% [ICON_STRENGTH] Combat Strength, also for his ranged attacks.[NEWLINE][ICON_BULLET]After each tile he moves, he fires at a random adjacent enemy unit for 50% of his ranged attack damage. These shots do not use up attacks and have no per-turn limit.</Text>
 		</Row>
 		<Row Tag="TXT_KEY_PROMOTION_KING_BURH_COOLDOWN">
 			<Text>Burh Finished</Text>
