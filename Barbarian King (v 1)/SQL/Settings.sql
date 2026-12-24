@@ -28,6 +28,9 @@ UPDATE Defines SET Value = 20 WHERE Name = 'BARBARIAN_TRIBE_MAX_UNITS';
 -- The fight against barbarians. Computer players have +60% against them in Super Power, on every difficulty, which makes even kings
 -- harmless. They have no bonus here. Human players keep theirs on the two lowest levels (HandicapInfos.BarbarianBonus).
 UPDATE HandicapInfos SET AIBarbarianBonus = 0;
+-- With the game option Raging Barbarians all units have +25% against barbarians in the original game, which would also weaken kings and
+-- their tribes. Not here: the option only makes camps start earlier and send out units faster.
+UPDATE Defines SET Value = 0 WHERE Name = 'BARBARIAN_RAGING_COMBAT_MODIFIER';
 
 -- ==================== Tribes ====================
 -- The units that a king's city trains are his tribe, and follow nobody but him. Camps and their units have no part in it.

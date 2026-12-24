@@ -5,6 +5,7 @@ An add-on for Super Power. It needs `(1) CIV5MPDLL` and `(2) Super Power`. Enabl
 Use this version with a CIV5MPDLL build that includes the promotion rework and its updated database schema. The DLL supplies the rules. This mod selects the abilities, costs and rewards in SQL. This version requires the UnitPromotions_KillRewards table, the KeepBaseCombatOnUpgrade promotion field, and the fields BarbarianTribeMaxUnitsChange and BarbarianTribeCityAttackChange of HandicapInfos.
 
 - **More barbarians.** There are more camps, they return faster, and each one sends out troops about twice as often. Computer players no longer have a bonus against barbarians (+60% in Super Power). Human players keep theirs on the two lowest levels.
+- **Raging Barbarians.** This game option no longer gives units +25% against barbarians. Camps still start earlier and send out units faster.
 - **Barbarian Kings.** From turn 5 on at Standard speed, a camp can turn into a city ruled by a king, if a civilization or a city-state is in his reach. Every camp tries on its own, so several kings rise early: in test games on Standard maps with city-states there were on average 1 king by turn 10, 4 by turn 20, 6 by turn 30 and 7 by turn 40. The first turn and the chance follow the game speed like the cost of buildings.
 - **Tribes.** The city trains only military units, 3 times as fast as normal (+200%), and faster still in every later era (+100% each), because units cost more and more. They follow their king alone. At 20 troops, excluding the king, the tribe stops ordering new units and receiving pillage reinforcements. Barbarians from camps live as before.
 - **Difficulty.** Kings keep up with the computer players: their cities train with the same discount on units as those have on the difficulty level of the game. Tribes are also stronger against cities on every higher level, and larger from Emperor on. See the table below.
@@ -98,6 +99,7 @@ python -m civ5_mod_builder --from "Barbarian King (v 1)/Barbarian King (v 1).civ
 请同时更新 CIV5MPDLL 和配套的数据库脚本。DLL 提供通用规则，本模组通过 SQL 配置每位蛮王的技能与数值。本版需要 UnitPromotions_KillRewards 表、KeepBaseCombatOnUpgrade 晋升字段，以及 HandicapInfos 的 BarbarianTribeMaxUnitsChange 和 BarbarianTribeCityAttackChange 字段。
 
 - **更多蛮族**：营地更多，重生更快，每个营地的出兵频率约为原来的两倍。AI 不再拥有对蛮族的战斗加成（超级强权中为 +60%）；玩家在最低两档难度下的加成保留。
+- **狂暴野蛮人**：该游戏选项不再使单位对蛮族+25%战斗力；营地仍会更早出现、更快出兵。
 - **蛮族之王**：从第5回合起（标准速度），若附近有文明或城邦，蛮族营地可能变为由蛮族之王统治的城市。每个营地独立判定，因此前期就会出现多位蛮王：在有城邦的标准地图测试对局中，平均第10回合前约有1位，第20回合前约有4位，第30回合前约有6位，第40回合前约有7位。起始回合与概率像建筑花费一样随游戏速度变化。
 - **部族**：蛮族城市只训练军事单位，训练速度+200%，此后每进入一个新时代再+100%，以跟上单位造价的上涨。这些单位只听从本部族蛮王的号令。部族兵力达到20个单位时（不含蛮王），城市暂停安排新的训练，劫掠也不再提供援军。营地的蛮族与部族无关，行为照旧。
 - **难度**：蛮王与AI齐头并进：蛮族城市训练单位时，享有AI在当前难度下的同等折扣。难度每高一级，部族攻城更强；皇帝及以上难度，部族规模也更大。详见下表。
