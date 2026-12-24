@@ -78,6 +78,17 @@ UPDATE Defines SET Value = 50 WHERE Name = 'BARBARIAN_TRIBE_CAPITAL_MODIFIER';
 -- Free units for each city that it takes, and for the first improvement or trade route that it pillages in a turn.
 UPDATE Defines SET Value = 1 WHERE Name = 'BARBARIAN_TRIBE_CITY_UNITS';
 UPDATE Defines SET Value = 1 WHERE Name = 'BARBARIAN_TRIBE_PILLAGE_UNITS';
+-- With the game option Raging Barbarians plunder also heals a tribe and builds up its king's cities, his own first (0 = never). The first
+-- plunder of a turn repairs or improves a tile and adds a building for Food or Production (the list is in BarbarianKings.sql), even if
+-- the tribe is at its limit and gets no unit.
+UPDATE Defines SET Value = 1 WHERE Name = 'BARBARIAN_TRIBE_RAGING_PLUNDER';
+-- Every plunder heals: so many HP for the unit that plunders (25 is what every unit gets for an improvement, and the least that works
+-- here), so many for each other unit of its tribe, and how many tiles away those may be. What a king's own ability heals comes on top.
+UPDATE Defines SET Value = 50 WHERE Name = 'BARBARIAN_TRIBE_PLUNDER_HEAL';
+UPDATE Defines SET Value = 25 WHERE Name = 'BARBARIAN_TRIBE_PLUNDER_TROOP_HEAL';
+UPDATE Defines SET Value = 2 WHERE Name = 'BARBARIAN_TRIBE_PLUNDER_HEAL_RANGE';
+-- The new improvement is of the kind that they pillaged, if that fits a tile of the city. 0 = always a random one.
+UPDATE Defines SET Value = 1 WHERE Name = 'BARBARIAN_TRIBE_PLUNDER_SAME_IMPROVEMENT';
 
 -- Ships. So many percent of the troops are ships if the king's city is on the coast: kings on land, and the two kings at sea.
 -- At sea only the ships go on campaigns, and the land units stay at home as guards.

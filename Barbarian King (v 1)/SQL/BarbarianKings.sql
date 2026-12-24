@@ -8,6 +8,23 @@ INSERT INTO BarbarianCity_FreeBuildings(BuildingType) VALUES
 ('BUILDING_BARRACKS'),
 ('BUILDING_ARMORY');
 
+-- What plunder can bring to a king's city with the game option Raging Barbarians (BARBARIAN_TRIBE_RAGING_PLUNDER in Settings.sql): the
+-- buildings for Food and Production that Super Power lets barbarians have. A city gets the cheapest one that it could build itself, with
+-- what barbarians know, the land around it and its resources. The later ones, such as the Factory, are closed to barbarians in Super
+-- Power (Civilization_BuildingClassOverrides), so a row for them here would do nothing.
+INSERT INTO BarbarianCity_PlunderBuildings(BuildingType) SELECT Type FROM Buildings WHERE Type IN (
+'BUILDING_FISH_FARM',
+'BUILDING_GRANARY',
+'BUILDING_WATERMILL',
+'BUILDING_CISTERN',
+'BUILDING_STONE_WORKS',
+'BUILDING_GRAIN_MILL',
+'BUILDING_LIGHTHOUSE',
+'BUILDING_WORKSHOP',
+'BUILDING_WINDMILL',
+'BUILDING_SAWMILL',
+'BUILDING_GRAIN_DEPOT');
+
 -- Icons and flags, one column per king: Vercingetorix, Fritigern, Theodoric, Arminius, Rollo, Alfred, Genseric, Modu.
 -- The promotion sheet holds the kings' shared promotion, then Fritigern's. The ability sheet has the kings' abilities in the same
 -- columns as above. The second row holds the cooldown for Alfred's burh (13).
