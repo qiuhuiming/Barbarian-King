@@ -158,7 +158,7 @@ INSERT INTO Unit_ClassUpgrades(UnitType, UnitClassType) SELECT 'UNIT_BARBARIAN_K
 INSERT INTO Unit_FreePromotions(UnitType, PromotionType) SELECT 'UNIT_BARBARIAN_KING_' || k.King, t.PromotionType       FROM BarbarianKingSetup k JOIN Unit_FreePromotions t ON t.UnitType = k.BaseUnit;
 INSERT INTO Unit_FreePromotions(UnitType, PromotionType) SELECT 'UNIT_BARBARIAN_KING_' || King, 'PROMOTION_BARBARIAN_KING' FROM BarbarianKingSetup;
 INSERT INTO Unit_FreePromotions(UnitType, PromotionType) SELECT 'UNIT_BARBARIAN_KING_' || King, 'PROMOTION_KING_' || King  FROM BarbarianKingSetup;
--- Quick Study doubles the experience he gains. Barbarians never gain any, so it helps him only after his capture.
+-- Quick Study doubles the experience he gains, also while he is wild (BARBARIAN_KING_GAINS_EXPERIENCE).
 INSERT INTO Unit_FreePromotions(UnitType, PromotionType) SELECT 'UNIT_BARBARIAN_KING_' || King, 'PROMOTION_GAIN_EXPERIENCE' FROM BarbarianKingSetup;
 INSERT INTO UnitGameplay2DScripts(UnitType, SelectionSound, FirstSelectionSound)
 SELECT 'UNIT_BARBARIAN_KING_' || k.King, t.SelectionSound, t.FirstSelectionSound FROM BarbarianKingSetup k JOIN UnitGameplay2DScripts t ON t.UnitType = k.SoundsLike;

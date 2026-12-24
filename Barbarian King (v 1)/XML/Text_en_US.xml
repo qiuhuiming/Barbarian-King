@@ -5,7 +5,7 @@
 			<Text>Barbarian King</Text>
 		</Row>
 		<Row Tag="TXT_KEY_UNIT_BARBARIAN_KING_STRATEGY">
-			<Text>A Barbarian King cannot be trained. He appears together with a Barbarian City, from turn 5 on at Standard speed, and each King at most once per game. The troops that his city trains are his tribe, and he leads them against the civilizations around him. They burn the cities that they take, and grow stronger with each. While the Barbarians own him he grows as strong as the best unit of his kind that they know. Defeat him or take his city, and both are yours. He keeps his promotions when he joins you and when he is upgraded.</Text>
+			<Text>A Barbarian King cannot be trained. He appears together with a Barbarian City, from turn 5 on at Standard speed, and each King at most once per game. The troops that his city trains are his tribe, and he leads them against the civilizations around him. They burn the cities that they take, and grow stronger with each. While the Barbarians own him he grows as strong as the best unit of his kind that they know. Defeat him or take his city, and both are yours. He keeps his promotions when he joins you and when he is upgraded. He gains experience and promotions even while he is wild.</Text>
 		</Row>
 		<Row Tag="TXT_KEY_UNIT_BARBARIAN_KING_VERCINGETORIX">
 			<Text>Vercingetorix</Text>

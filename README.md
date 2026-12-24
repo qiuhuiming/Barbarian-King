@@ -14,7 +14,7 @@ Use this version with a CIV5MPDLL build that includes the promotion rework and i
 
 ## The kings
 
-All of them have the promotion *Barbarian King*: +50% Combat Strength and +50 HP. They also have Super Power's *Quick Study*, which doubles the experience they gain. Barbarians gain none, so it starts to count when you win a king over. Each king appears at most once per game, the two with ships only by the sea. While he is wild he grows as strong as the best unit of his kind that barbarians know.
+All of them have the promotion *Barbarian King*: +50% Combat Strength and +50 HP. They also have Super Power's *Quick Study*, which doubles the experience they gain. A wild king gains experience in every fight and chooses promotions, and keeps both when you win him over. Each king appears at most once per game, the two with ships only by the sea. While he is wild he grows as strong as the best unit of his kind that barbarians know.
 
 | King | Fights as | Ability |
 |---|---|---|
