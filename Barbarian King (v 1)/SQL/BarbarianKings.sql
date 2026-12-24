@@ -119,8 +119,9 @@ UPDATE UnitPromotions SET RemoveAfterXTurns = 5 WHERE Type = 'PROMOTION_KING_BUR
 -- Any unit of Genseric's owner can take the city while the siege lasts.
 UPDATE UnitPromotions SET MaxHitPointsChange = 100, CityAttack = 75, CityAttackSiegeTurns = 2, SiegeCaptureRadius = 5, SiegeCaptureDamage = 30
 WHERE Type = 'PROMOTION_KING_GENSERIC';
--- Modu shoots while he rides
-UPDATE UnitPromotions SET MoveShotDamagePercent = 50 WHERE Type = 'PROMOTION_KING_MODU';
+-- Modu shoots while he rides. CombatPercent makes him stronger than the other kings, hand to hand and with every arrow: it adds to the
+-- 50 of all kings above, so 30 here means 32 and 18 instead of 27 and 15 at the start. Change this number to tune him.
+UPDATE UnitPromotions SET MoveShotDamagePercent = 50, CombatPercent = 30 WHERE Type = 'PROMOTION_KING_MODU';
 
 -- ==================== The kings ====================
 -- One row per king. Icon is his column in the sheets above. BaseUnit gives him his strength, movement, promotions and upgrades, and SoundsLike
@@ -151,6 +152,8 @@ SELECT 'UNIT_BARBARIAN_KING_' || k.King, 'TXT_KEY_UNIT_BARBARIAN_KING_' || k.Kin
     'UNITCLASS_BARBARIAN_KING', u.CombatClass, u.Domain, u.DefaultUnitAI, u.Combat, u.RangedCombat, u.Range, -1, u.Moves, u.BaseSightRange, u.MilitarySupport, u.MilitaryProduction, u.Pillage, u.Mechanized,
     u.GoodyHutUpgradeUnitClass, -1, u.MinAreaSize, u.CombatLimit, u.XPValueAttack, u.XPValueDefense, 1, s.MoveRate, 1, 'ART_DEF_UNIT_BARBARIAN_KING_' || k.King, k.Icon, 'SP_BARBARIAN_KING_FLAG_ATLAS', k.Icon, 'SP_BARBARIAN_KING_ATLAS'
 FROM BarbarianKingSetup k JOIN Units u ON u.Type = k.BaseUnit JOIN Units s ON s.Type = k.SoundsLike ORDER BY k.Icon;
+-- Modu rides like a Hun Horse Archer from the start, 1 Move more than the Chariot Archer
+UPDATE Units SET Moves = 6 WHERE Type = 'UNIT_BARBARIAN_KING_MODU';
 
 INSERT INTO Unit_AITypes(UnitType, UnitAIType)          SELECT 'UNIT_BARBARIAN_KING_' || k.King, t.UnitAIType           FROM BarbarianKingSetup k JOIN Unit_AITypes t        ON t.UnitType = k.BaseUnit;
 INSERT INTO Unit_Flavors(UnitType, FlavorType, Flavor)  SELECT 'UNIT_BARBARIAN_KING_' || k.King, t.FlavorType, t.Flavor FROM BarbarianKingSetup k JOIN Unit_Flavors t        ON t.UnitType = k.BaseUnit;
