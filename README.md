@@ -7,7 +7,7 @@ Use this version with a CIV5MPDLL build that includes the promotion rework and i
 - **More barbarians.** There are more camps, they return faster, and each one sends out troops about twice as often. Computer players no longer have a bonus against barbarians (+60% in Super Power). Human players keep theirs on the two lowest levels.
 - **Barbarian Kings.** From turn 5 on at Standard speed, a camp can turn into a city ruled by a king, if a civilization or a city-state is in his reach. Every camp tries on its own, so several kings rise early: in test games on Standard maps with city-states there were on average 1 king by turn 10, 4 by turn 20, 6 by turn 30 and 7 by turn 40. The first turn and the chance follow the game speed like the cost of buildings.
 - **Tribes.** The city trains only military units, 3 times as fast as normal (+200%), and faster still in every later era (+100% each), because units cost more and more. They follow their king alone. At 20 troops, excluding the king, the tribe stops ordering new units and receiving pillage reinforcements. Barbarians from camps live as before.
-- **Difficulty.** Kings keep up with the computer players: their cities train with the same discount on units as those have on the difficulty level of the game. From Emperor on tribes are also larger and stronger against cities. See the table below.
+- **Difficulty.** Kings keep up with the computer players: their cities train with the same discount on units as those have on the difficulty level of the game. Tribes are also stronger against cities on every higher level, and larger from Emperor on. See the table below.
 - **Invasions.** The king leads his tribe against the cities of civilizations, human or AI, and of city-states, and burns them down one after the other.
 - **Win him over.** Defeat the king or take his city, and both are yours. He keeps his learned promotions and never loses base Combat Strength on upgrade. He cannot be disbanded for lack of gold. His tribe falls apart, and its units become ordinary barbarians.
 
@@ -44,10 +44,16 @@ Unique replacements count as their parent class. Armor and naval units teach no 
 
 | Level | Units cost the king's city | Troops of a tribe | Combat Strength against cities |
 |---|---|---|---|
-| Settler to King | 100%* | 20 | +200% |
+| Settler | 100%* | 20 | +125% |
+| Chieftain | 100%* | 20 | +150% |
+| Warlord | 100%* | 20 | +175% |
+| Prince | 100%* | 20 | +200% |
+| King | 100%* | 20 | +225% |
 | Emperor | 75%* | 25 | +250% |
-| Immortal | 66%* | 30 | +300% |
-| Deity | 66%* | 40 | +400% |
+| Immortal | 66%* | 30 | +275% |
+| Deity | 66%* | 40 | +300% |
+
+If another mod adds levels above Deity, their tribes are as large as on Deity, and each level adds 25% more Combat Strength against cities: +325% on the ninth level and +350% on the tenth.
 
 \* As for computer players, 1 to 10% less in every later era: 1% on Warlord, 2% on Prince, 5% on King, 7% on Emperor, 9% on Immortal and 10% on Deity.
 
@@ -61,7 +67,7 @@ Once per turn a king decides what his tribe does. Turns are for Standard speed.
 
 **An invasion does not stop halfway.** It lasts at least 20 turns, counted again from each city that falls, and goes on with the next city of the same civilization. Losses or an attack on their home do not call the army back. New troops follow it in groups of 3. It ends early only when fewer than 3 units are left, or when the king is beaten.
 
-**Sieges.** Tribes have +200% Combat Strength against cities, and more from Emperor on. They meet 4 tiles away and wait at most 3 turns for latecomers once half of them or the king are there. Then they clear the way to the city and storm it together once their blows are enough. Wounded units fall back to the king, next to whom they regain 10 HP per turn, also abroad. Everyone who has a place beside the city takes it first, and only the others plunder. The king fights in the front line until he is down to half his HP, but keeps away from places where the enemies in sight could kill him in their next turn.
+**Sieges.** Tribes have +125% Combat Strength against cities on Settler, and 25% more on every higher level, up to +300% on Deity. They meet 4 tiles away and wait at most 3 turns for latecomers once half of them or the king are there. Then they clear the way to the city and storm it together once their blows are enough. Wounded units fall back to the king, next to whom they regain 10 HP per turn, also abroad. Everyone who has a place beside the city takes it first, and only the others plunder. The king fights in the front line until he is down to half his HP, but keeps away from places where the enemies in sight could kill him in their next turn.
 
 **What becomes of the cities:**
 
@@ -94,7 +100,7 @@ python -m civ5_mod_builder --from "Barbarian King (v 1)/Barbarian King (v 1).civ
 - **更多蛮族**：营地更多，重生更快，每个营地的出兵频率约为原来的两倍。AI 不再拥有对蛮族的战斗加成（超级强权中为 +60%）；玩家在最低两档难度下的加成保留。
 - **蛮族之王**：从第5回合起（标准速度），若附近有文明或城邦，蛮族营地可能变为由蛮族之王统治的城市。每个营地独立判定，因此前期就会出现多位蛮王：在有城邦的标准地图测试对局中，平均第10回合前约有1位，第20回合前约有4位，第30回合前约有6位，第40回合前约有7位。起始回合与概率像建筑花费一样随游戏速度变化。
 - **部族**：蛮族城市只训练军事单位，训练速度+200%，此后每进入一个新时代再+100%，以跟上单位造价的上涨。这些单位只听从本部族蛮王的号令。部族兵力达到20个单位时（不含蛮王），城市暂停安排新的训练，劫掠也不再提供援军。营地的蛮族与部族无关，行为照旧。
-- **难度**：蛮王与AI齐头并进：蛮族城市训练单位时，享有AI在当前难度下的同等折扣。皇帝及以上难度，部族规模更大，攻城更强。详见下表。
+- **难度**：蛮王与AI齐头并进：蛮族城市训练单位时，享有AI在当前难度下的同等折扣。难度每高一级，部族攻城更强；皇帝及以上难度，部族规模也更大。详见下表。
 - **入侵**：蛮王会亲率部族攻打文明和城邦的城市，并逐一焚毁，玩家与AI一视同仁。
 - **收服蛮王**：击败蛮王或攻占他的城市，二者都将归你所有。归降后保留已习得的晋升。每次升级都保留较高的基础战斗力，也不会因缺少金钱而被解散。他的部族随之瓦解，残部变为普通蛮族。
 
@@ -131,10 +137,16 @@ python -m civ5_mod_builder --from "Barbarian King (v 1)/Barbarian King (v 1).civ
 
 | 难度 | 蛮族城市的单位造价 | 部族兵力上限 | 攻城战斗力 |
 |---|---|---|---|
-| 平民至国王 | 100%* | 20 | +200% |
+| 平民 | 100%* | 20 | +125% |
+| 酋长 | 100%* | 20 | +150% |
+| 军阀 | 100%* | 20 | +175% |
+| 亲王 | 100%* | 20 | +200% |
+| 国王 | 100%* | 20 | +225% |
 | 皇帝 | 75%* | 25 | +250% |
-| 圣人 | 66%* | 30 | +300% |
-| 天神 | 66%* | 40 | +400% |
+| 圣人 | 66%* | 30 | +275% |
+| 天神 | 66%* | 40 | +300% |
+
+如果其他模组在天神之上增加难度，部族兵力上限与天神相同，攻城战斗力每级再+25%：第九级为+325%，第十级为+350%。
 
 \* 与AI相同，此后每个时代再降低：军阀1%，亲王2%，国王5%，皇帝7%，圣人9%，天神10%。
 
@@ -148,7 +160,7 @@ python -m civ5_mod_builder --from "Barbarian King (v 1)/Barbarian King (v 1).civ
 
 **入侵不会半途而废**：每次入侵至少持续20回合，每攻下一座城市便重新计算，并继续攻打同一文明的下一座城市。损失兵力或老家遇袭都不会让大军撤回，新兵每满3个便前往增援。只有剩余不足3个单位，或蛮王战败，入侵才会提前结束。
 
-**攻城**：部族攻城时战斗力+200%，皇帝及以上难度更高。部队在距城市4格处会合，半数部队或蛮王到达后最多再等3回合，随后清除挡路的守军，兵力足够后一同攻城。受伤的单位退到蛮王身边休整，每回合恢复10点生命值，在境外也有效。城边有位置的单位先就位，其余的才去劫掠。蛮王亲自上阵，生命值降至一半才退下，但会避开可能在敌方下回合被击杀的位置。
+**攻城**：部族攻城时，平民难度下战斗力+125%，难度每高一级再+25%，天神难度下为+300%。部队在距城市4格处会合，半数部队或蛮王到达后最多再等3回合，随后清除挡路的守军，兵力足够后一同攻城。受伤的单位退到蛮王身边休整，每回合恢复10点生命值，在境外也有效。城边有位置的单位先就位，其余的才去劫掠。蛮王亲自上阵，生命值降至一半才退下，但会避开可能在敌方下回合被击杀的位置。
 
 **被攻下的城市**：
 

@@ -34,13 +34,33 @@ UPDATE HandicapInfos SET AIBarbarianBonus = 0;
 -- Turns are for Standard speed, as above. Distances are in tiles.
 
 -- Strength. Combat Strength in percent when the tribe attacks a city. Unlike other barbarians it can take one.
-UPDATE Defines SET Value = 200 WHERE Name = 'BARBARIAN_TRIBE_CITY_ATTACK_MODIFIER';
--- On the three highest levels the civilizations are stronger, and so are the tribes: more units (BARBARIAN_TRIBE_MAX_UNITS) and more
--- Combat Strength in percent against cities, on top of the numbers for all levels. In test games on Deity with 8 computer players, tribes
--- destroyed 1.7 of them on average by turn 100.
-UPDATE HandicapInfos SET BarbarianTribeMaxUnitsChange = 5, BarbarianTribeCityAttackChange = 50 WHERE Type = 'HANDICAP_EMPEROR';
-UPDATE HandicapInfos SET BarbarianTribeMaxUnitsChange = 10, BarbarianTribeCityAttackChange = 100 WHERE Type = 'HANDICAP_IMMORTAL';
-UPDATE HandicapInfos SET BarbarianTribeMaxUnitsChange = 20, BarbarianTribeCityAttackChange = 200 WHERE Type = 'HANDICAP_DEITY';
+-- The difficulty level adds to this number, see below: from 125 in total on Settler to 300 on Deity.
+UPDATE Defines SET Value = 100 WHERE Name = 'BARBARIAN_TRIBE_CITY_ATTACK_MODIFIER';
+-- On the three highest levels the civilizations are stronger, and the tribes have more units: so many on top of BARBARIAN_TRIBE_MAX_UNITS.
+UPDATE HandicapInfos SET BarbarianTribeMaxUnitsChange = 5 WHERE Type = 'HANDICAP_EMPEROR';
+UPDATE HandicapInfos SET BarbarianTribeMaxUnitsChange = 10 WHERE Type = 'HANDICAP_IMMORTAL';
+UPDATE HandicapInfos SET BarbarianTribeMaxUnitsChange = 20 WHERE Type = 'HANDICAP_DEITY';
+-- Every level adds 25 to the Combat Strength against cities: 25 on Settler, the first, and 200 on Deity, the eighth. Other mods may add
+-- levels above Deity: the ninth adds 225 and so on, and their tribes are as large as on Deity. Levels are counted in the order of
+-- their IDs, without HANDICAP_AI_DEFAULT, which is no level that anybody plays. The triggers count again whenever a level is added
+-- or moved, so it does not matter which mod loads first.
+CREATE TRIGGER IF NOT EXISTS BarbarianKing_CountLevels
+AFTER UPDATE OF ID, Type ON HandicapInfos
+BEGIN
+	UPDATE HandicapInfos SET BarbarianTribeCityAttackChange = 25 *
+		(SELECT COUNT(*) FROM HandicapInfos AS Lower WHERE Lower.ID <= HandicapInfos.ID AND Lower.Type != 'HANDICAP_AI_DEFAULT')
+	WHERE Type != 'HANDICAP_AI_DEFAULT';
+	UPDATE HandicapInfos SET BarbarianTribeMaxUnitsChange =
+		(SELECT Deity.BarbarianTribeMaxUnitsChange FROM HandicapInfos AS Deity WHERE Deity.Type = 'HANDICAP_DEITY')
+	WHERE Type != 'HANDICAP_AI_DEFAULT' AND ID > (SELECT Deity.ID FROM HandicapInfos AS Deity WHERE Deity.Type = 'HANDICAP_DEITY');
+END;
+CREATE TRIGGER IF NOT EXISTS BarbarianKing_NewLevel
+AFTER INSERT ON HandicapInfos
+BEGIN
+	UPDATE HandicapInfos SET ID = ID WHERE ID = NEW.ID;
+END;
+-- Count the levels that are there now: this changes nothing itself, but starts the first trigger.
+UPDATE HandicapInfos SET ID = ID WHERE Type = 'HANDICAP_DEITY';
 -- It burns the cities that it takes. Each makes all its units stronger for good, also those that it trains later: Combat Strength in
 -- percent and HP. After so many cities there is no more to gain.
 UPDATE Defines SET Value = 20 WHERE Name = 'BARBARIAN_TRIBE_BURN_STRENGTH';
