@@ -5,103 +5,103 @@
 			<Text>蛮族之王</Text>
 		</Row>
 		<Row Tag="TXT_KEY_UNIT_BARBARIAN_KING_STRATEGY">
-			<Text>蛮族之王无法训练。从第5回合起（标准速度），他会随蛮族城市一同出现，每位蛮王每局最多出现一次。他的城市训练出的部队组成他的部族，由他率领进攻周边的文明。部族会烧毁攻占的城市，每烧毁一座便永久变强。由蛮族控制时，他的战斗力会提升至蛮族已掌握的同类最强单位。击败他或攻占他的城市，二者都将归你所有。归降或升级后，他的晋升均可继承。</Text>
+			<Text>蛮族之王无法训练，只能在战场上收服。[NEWLINE][NEWLINE][COLOR_UNIT_TEXT]崛起：[ENDCOLOR][NEWLINE][ICON_BULLET]从第5回合起（标准速度），蛮族营地可能变为由蛮王统治的城市。每位蛮王每局最多出现一次。[NEWLINE][ICON_BULLET]归降之前，他的战斗力会随蛮族科技提升，与蛮族已掌握的同类最强单位看齐。[NEWLINE][NEWLINE][COLOR_NEGATIVE_TEXT]部族：[ENDCOLOR][NEWLINE][ICON_BULLET]蛮王城市训练的部队组成他的部族，随他出征。攻击城市时+125%至+300%[ICON_STRENGTH]战斗力，视难度而定。[NEWLINE][ICON_BULLET]部族会焚毁攻占的城市。每焚毁一座，全族永久+20%[ICON_STRENGTH]战斗力、+20最大生命值，最多5次。[NEWLINE][ICON_BULLET]原始首都和圣城无法焚毁，部族会将其占领并就地练兵。占据某文明的原始首都期间，对该文明+50%[ICON_STRENGTH]战斗力。[NEWLINE][NEWLINE][COLOR_POSITIVE_TEXT]收服：[ENDCOLOR][NEWLINE][ICON_BULLET]击败蛮王或攻占他的城市，人与城都归你所有。他的晋升全部保留，升级后也不会失去。</Text>
 		</Row>
 		<Row Tag="TXT_KEY_UNIT_BARBARIAN_KING_VERCINGETORIX">
-			<Text>维瑟盖塔里克斯</Text>
+			<Text>维钦托利</Text>
 		</Row>
 		<Row Tag="TXT_KEY_UNIT_BARBARIAN_KING_VERCINGETORIX_TEXT">
-			<Text>维瑟盖塔里克斯是阿维尔尼部落的年轻贵族。公元前52年，他联合高卢大多数部落反抗尤利乌斯·恺撒，下令烧毁城镇与庄稼以断绝罗马军团的粮草，并在格尔戈维亚击败了恺撒。同年，恺撒以内外两道工事将他围困在阿莱西亚。援军解围失败后，他为保全族人而献身投降。他被囚禁六年，公元前46年在恺撒的凯旋式上被游街示众，随后遭到处决。</Text>
+			<Text>维钦托利出身高卢阿维尔尼部的贵族之家。公元前52年，这个年轻人振臂一呼，高卢大半部落随他起兵反抗恺撒。他坚壁清野，焚毁城镇与庄稼，要让罗马军团断粮，又在格尔戈维亚城下击退恺撒。同年，恺撒将他困在山城阿莱西亚，筑起内外两道工事，对内围城，对外打援。高卢援军在外圈工事前溃败，维钦托利为保全族人，出城请降。他身陷囹圄六年，公元前46年在恺撒的凯旋式上被押过罗马街头，随后处死。</Text>
 		</Row>
 		<Row Tag="TXT_KEY_UNIT_BARBARIAN_KING_FRITIGERN">
 			<Text>弗里迪盖伦</Text>
 		</Row>
 		<Row Tag="TXT_KEY_UNIT_BARBARIAN_KING_FRITIGERN_TEXT">
-			<Text>公元376年，匈人将哥特人逼至多瑙河畔，弗里迪盖伦率领族人渡河进入罗马帝国。罗马官员的盘剥与饥荒很快激起了哥特人的反抗。378年8月9日，东罗马皇帝瓦伦斯不等援军到达，便在阿德里安堡附近进攻哥特人的营地。激战之中，哥特骑兵及时赶回，猛击罗马军侧翼，一举决定了战局。瓦伦斯与三分之二的罗马军队一同战死。</Text>
+			<Text>公元376年，匈人西进，哥特人被逼到多瑙河边，弗里迪盖伦率族人渡河，入罗马帝国避难。罗马军官任由难民挨饿，又拿狗肉换他们的子女为奴，哥特人忍无可忍，举兵反叛。378年8月9日，东罗马皇帝瓦伦斯不等西罗马援军到来，便在阿德里安堡城外进攻哥特营地。两军酣战之际，外出的哥特骑兵杀回战场，直冲罗马军侧翼。罗马人一败涂地，瓦伦斯与三分之二的将士战死。</Text>
 		</Row>
 		<Row Tag="TXT_KEY_UNIT_BARBARIAN_KING_THEODORIC">
 			<Text>狄奥多里克大帝</Text>
 		</Row>
 		<Row Tag="TXT_KEY_UNIT_BARBARIAN_KING_THEODORIC_TEXT">
-			<Text>狄奥多里克生于454年，年少时在君士坦丁堡做了十年人质，后来成为东哥特人的国王。488年，东罗马皇帝芝诺派他前往意大利推翻奥多亚塞。经过四年战争，他于493年进入拉文纳，并在宴会上杀死了对手。此后他统治意大利33年，保留罗马的法律与官制，修缮水道和城墙，给这片土地带来了长久的和平。</Text>
+			<Text>狄奥多里克生于454年，少年时在君士坦丁堡为质十年，后来成为东哥特国王。488年，皇帝芝诺派他进军意大利，讨伐废黜西罗马末帝的奥多亚塞。两军鏖战四年，终于议和，约定共治。493年，狄奥多里克进入拉文纳，不出数日便在宴席上杀死了对手。以血开场的统治，却为意大利带来了三十三年太平：他沿用罗马的法律与官制，修复水道和城墙。</Text>
 		</Row>
 		<Row Tag="TXT_KEY_UNIT_BARBARIAN_KING_ARMINIUS">
 			<Text>阿米尼乌斯</Text>
 		</Row>
 		<Row Tag="TXT_KEY_UNIT_BARBARIAN_KING_ARMINIUS_TEXT">
-			<Text>阿米尼乌斯是切鲁西部落首领之子，曾在罗马军中服役，并获得罗马公民权与骑士身份。公元9年，他暗中联合数个日耳曼部落，向总督瓦卢斯谎报远方发生叛乱。三个罗马军团在行军途中被引入条顿堡森林，连续数日遭到林中伏击，全军覆没。罗马从此再未能长久统治莱茵河以东。公元21年，阿米尼乌斯被自己的亲族杀害。</Text>
+			<Text>阿米尼乌斯是切鲁西部落首领之子，曾在罗马军中效力，获授罗马公民权与骑士身份，深得总督瓦鲁斯信任。公元9年，他暗中联合数个日耳曼部落，谎称远方有人作乱，诱使瓦鲁斯改道。三个罗马军团走进条顿堡森林，在行军途中连日遭到伏击，全军覆没，瓦鲁斯自尽。据说奥古斯都闻讯后哀呼：“瓦鲁斯，还我军团！”此后罗马再也未能长久控制莱茵河以东。公元21年，阿米尼乌斯死于自己的亲族之手。</Text>
 		</Row>
 		<Row Tag="TXT_KEY_UNIT_BARBARIAN_KING_ROLLO">
 			<Text>罗洛</Text>
 		</Row>
 		<Row Tag="TXT_KEY_UNIT_BARBARIAN_KING_ROLLO_TEXT">
-			<Text>罗洛是维京人的首领，多年来沿塞纳河劫掠沿岸城镇。911年，西法兰克国王“糊涂王”查理在埃普特河畔圣克莱尔与他议和。罗洛获得鲁昂周围的土地并受洗，作为交换，他负责守卫河口，抵御其他维京人。这片“北方人之地”后来成为诺曼底。1066年夺取英格兰王位的征服者威廉正是他的后裔。</Text>
+			<Text>维京首领罗洛沿塞纳河劫掠城镇多年。911年，西法兰克国王查理三世在埃普特河畔圣克莱尔与他议和，割让鲁昂一带的土地。罗洛则接受洗礼，为国王镇守河口，抵御其他维京人。传说受封时他不肯亲吻国王的脚，只派一名部下代劳，那人竟把国王的脚高高提起，将查理掀了个仰面朝天。这片“北方人之地”后来得名诺曼底。1066年，罗洛的后裔征服者威廉夺取了英格兰王位。</Text>
 		</Row>
 		<Row Tag="TXT_KEY_UNIT_BARBARIAN_KING_ALFRED">
 			<Text>阿尔弗雷德大帝</Text>
 		</Row>
 		<Row Tag="TXT_KEY_UNIT_BARBARIAN_KING_ALFRED_TEXT">
-			<Text>871年，阿尔弗雷德成为威塞克斯国王，当时丹麦人正逐一征服英格兰诸国。878年冬，他在奇彭纳姆遭到突袭，躲入阿塞尔内的沼泽，随后重整军队，数月后在爱丁顿击败了丹麦首领古思鲁姆。为保卫王国，他修建和整修了约三十座设防城镇，即“堡寨”，使国内任何人到最近的堡寨都不超过一天的行程。他还组织将书籍译成英语。</Text>
+			<Text>871年阿尔弗雷德即位为威塞克斯国王时，英格兰诸国正接连沦于丹麦人之手。878年冬，丹麦人奇袭奇彭纳姆，他只带少数随从逃入阿塞尔内的沼泽。数月之后，他率军重出，在爱丁顿大败丹麦首领古思鲁姆。为保卫王国，他新建和修缮了约三十座设防城镇，称为“堡寨”，境内百姓至多走上一天，便有堡寨可避。他还推动将典籍译成英语，并亲自执笔。</Text>
 		</Row>
 		<Row Tag="TXT_KEY_UNIT_BARBARIAN_KING_GENSERIC">
 			<Text>盖萨里克</Text>
 		</Row>
 		<Row Tag="TXT_KEY_UNIT_BARBARIAN_KING_GENSERIC_TEXT">
-			<Text>盖萨里克于428年成为汪达尔人的国王，次年率领全族从西班牙渡海前往北非。439年，他出其不意夺取迦太基及其港口，他的舰队从此称霸西地中海。455年，他在罗马附近登陆，洗劫罗马城十四天，并将皇后欧多克西娅和她的女儿们连同财宝一起带回迦太基。468年，东西罗马联合派出庞大舰队征讨他，却被他的火船摧毁。</Text>
+			<Text>盖萨里克于428年成为汪达尔国王，次年便举族渡海，从西班牙迁往北非。439年，他出其不意夺下迦太基及其港口，汪达尔舰队从此横行西地中海。455年，他在罗马附近登陆，将这座城市洗劫了整整十四天，连皇后欧多克西娅和她的女儿们也一并掳走。468年，东西罗马合派庞大舰队前来征讨。盖萨里克假意求和，等到风向一转，便放出火船，将停泊的敌舰烧成一片火海。</Text>
 		</Row>
 		<Row Tag="TXT_KEY_UNIT_BARBARIAN_KING_MODU">
 			<Text>冒顿单于</Text>
 		</Row>
 		<Row Tag="TXT_KEY_UNIT_BARBARIAN_KING_MODU_TEXT">
-			<Text>冒顿于公元前209年建立匈奴帝国。他训练骑兵追射自己的鸣镝所指之物。他先射自己的良马，再射自己的爱妻，凡迟疑者一律处斩。最后他将鸣镝射向父亲头曼单于，再无一人迟疑。此后他征服草原诸部，并于公元前200年将汉高祖围困于白登山七日。汉朝从此以和亲与岁贡换取和平。</Text>
+			<Text>冒顿造鸣镝，教部下骑射，下令道：“鸣镝所射而不悉射者，斩之。”他先射自己的良马，又射自己的爱妻，左右有不敢射者，立斩。待到鸣镝射向父亲头曼单于，再无一人迟疑。公元前209年，冒顿自立为单于，此后横扫草原诸部，建立起强大的匈奴帝国。公元前200年，他以精骑将汉高祖围困于白登山七日。自此汉朝以宗室女和亲，岁奉絮缯酒食，以求边境安宁。</Text>
 		</Row>
 		<Row Tag="TXT_KEY_UNIT_BARBARIAN_KING_BURH">
 			<Text>堡寨</Text>
 		</Row>
 		<Row Tag="TXT_KEY_UNIT_BARBARIAN_KING_BURH_TEXT">
-			<Text>阿尔弗雷德国王与丹麦人交战时，在威塞克斯各地建立起由设防据点组成的防御网，即“堡寨”。其中有的是修复了城墙的罗马旧城，有的则是新筑的土木壁垒。守军由堡寨周边的土地供养，国王因此能够率军出征，而不致使任何地区失去保护。</Text>
+			<Text>丹麦人来去如风，王军却无法处处设防。阿尔弗雷德于是在威塞克斯各地广筑堡寨，连点成网。有的利用罗马旧城，修补残垣；有的平地而起，夯土立栅。守军由堡寨周边的土地出人供养，国王从此可以放心率军出征，不必担心后方空虚。</Text>
 		</Row>
 		<Row Tag="TXT_KEY_BUILD_KING_BURH">
 			<Text>修建堡寨</Text>
 		</Row>
 		<Row Tag="TXT_KEY_BUILD_KING_BURH_HELP">
-			<Text>立即建成，也可建在无主之地和敌方领土上。建成后出现一支无法移动的[COLOR_POSITIVE_TEXT]堡寨[ENDCOLOR]守军。处于境外时，守军每回合损失50点生命值，阿尔弗雷德驻守时可抵消这一损失。守军被消灭后，该设施随之消失。</Text>
+			<Text>立即建成，无主之地和敌方领土上也可修建：一座军事要塞，由无法移动的[COLOR_POSITIVE_TEXT]堡寨[ENDCOLOR]守军驻守。[NEWLINE][ICON_BULLET]守军每回合额外消耗4[ICON_GOLD]金钱维护费。[NEWLINE][ICON_BULLET]处于[COLOR_NEGATIVE_TEXT]境外[ENDCOLOR]时，守军每回合-50生命值。阿尔弗雷德驻守其中即可抵消。[NEWLINE][ICON_BULLET]守军被消灭后，军事要塞随之消失。</Text>
 		</Row>
 		<Row Tag="TXT_KEY_PROMOTION_BARBARIAN_KING">
 			<Text>蛮族之王</Text>
 		</Row>
 		<Row Tag="TXT_KEY_PROMOTION_BARBARIAN_KING_HELP">
-			<Text>[ICON_BULLET]+50%[ICON_STRENGTH]战斗力。[NEWLINE][ICON_BULLET]+50最大生命值。[NEWLINE][ICON_BULLET]不会因缺少[ICON_GOLD]金钱而被解散。</Text>
+			<Text>[ICON_BULLET]+50%[ICON_STRENGTH]战斗力。[NEWLINE][ICON_BULLET]+50最大生命值。[NEWLINE][ICON_BULLET]升级时基础[ICON_STRENGTH]战斗力不会降低。[NEWLINE][ICON_BULLET]不会因缺少[ICON_GOLD]金钱而被解散。</Text>
 		</Row>
 		<Row Tag="TXT_KEY_PROMOTION_KING_VERCINGETORIX">
 			<Text>遇强则强</Text>
 		</Row>
 		<Row Tag="TXT_KEY_PROMOTION_KING_VERCINGETORIX_HELP">
-			<Text>[ICON_BULLET]获得周围2格内所有可见敌方单位基础[ICON_STRENGTH]战斗力之和的10%。</Text>
+			<Text>[ICON_BULLET]自身基础[ICON_STRENGTH]战斗力提高，数值为2格内所有可见敌方单位基础[ICON_STRENGTH]战斗力之和的10%。</Text>
 		</Row>
 		<Row Tag="TXT_KEY_PROMOTION_KING_FRITIGERN">
 			<Text>阿德里安堡铁骑</Text>
 		</Row>
 		<Row Tag="TXT_KEY_PROMOTION_KING_FRITIGERN_HELP">
-			<Text>[ICON_BULLET]+1[ICON_MOVES]移动力。[NEWLINE][ICON_BULLET]每回合可额外攻击一次，且可攻击后移动。[NEWLINE][ICON_BULLET]劫掠不消耗[ICON_MOVES]移动力。[NEWLINE][ICON_BULLET]劫掠改良设施时，[ICON_GOLD]金钱收益+100%，额外恢复20点生命值。[NEWLINE][ICON_BULLET]攻击城市不会失去所有[ICON_MOVES]移动力。</Text>
+			<Text>[ICON_BULLET]+1[ICON_MOVES]移动力。[NEWLINE][ICON_BULLET]每回合可额外攻击1次。[NEWLINE][ICON_BULLET]可攻击后移动。[NEWLINE][ICON_BULLET]攻击[COLOR_POSITIVE_TEXT]城市[ENDCOLOR]不会失去所有[ICON_MOVES]移动力。[NEWLINE][ICON_BULLET]劫掠不消耗[ICON_MOVES]移动力。[NEWLINE][ICON_BULLET]劫掠改良设施时，[ICON_GOLD]金钱收益+100%，并额外回复20生命值。</Text>
 		</Row>
 		<Row Tag="TXT_KEY_PROMOTION_KING_THEODORIC">
-			<Text>罗马的继承者</Text>
+			<Text>罗马继承者</Text>
 		</Row>
 		<Row Tag="TXT_KEY_PROMOTION_KING_THEODORIC_HELP">
-			<Text>[ICON_BULLET]消灭下列兵种的单位后，永久习得对应战术。防守时消灭敌军也可习得，每种战术只学一次。[NEWLINE][ICON_BULLET]重步兵 – 远程防御+25%[NEWLINE][ICON_BULLET]长枪兵 – 对重骑兵+50%战斗力[NEWLINE][ICON_BULLET]重骑兵 – 移动力+1[NEWLINE][ICON_BULLET]游猎系 – 攻击后可移动[NEWLINE][ICON_BULLET]弓弩兵 – 可进行1格远程攻击[NEWLINE][ICON_BULLET]攻城器械 – 攻城战斗力+50%[NEWLINE][ICON_BULLET]侦察兵 – 视野+2</Text>
+			<Text>首次消灭下列各类单位时，永久习得对应战术，进攻、防守均可：[NEWLINE][ICON_BULLET][COLOR_POSITIVE_TEXT]重装步兵、火药步兵[ENDCOLOR]：防御远程攻击时+25%[ICON_STRENGTH]战斗力[NEWLINE][ICON_BULLET][COLOR_POSITIVE_TEXT]方阵步兵[ENDCOLOR]：对重装骑兵+50%[ICON_STRENGTH]战斗力[NEWLINE][ICON_BULLET][COLOR_POSITIVE_TEXT]重装骑兵[ENDCOLOR]：+1[ICON_MOVES]移动力[NEWLINE][ICON_BULLET][COLOR_POSITIVE_TEXT]骑射单位[ENDCOLOR]：可攻击后移动[NEWLINE][ICON_BULLET][COLOR_POSITIVE_TEXT]陆军远程[ENDCOLOR]：可对1格内的目标进行远程攻击[NEWLINE][ICON_BULLET][COLOR_POSITIVE_TEXT]攻城武器[ENDCOLOR]：攻击城市时+50%[ICON_STRENGTH]战斗力[NEWLINE][ICON_BULLET][COLOR_POSITIVE_TEXT]侦察兵、探险家[ENDCOLOR]：+2视野</Text>
 		</Row>
 		<Row Tag="TXT_KEY_PROMOTION_KING_THEODORIC_TESTUDO">
 			<Text>龟甲阵</Text>
 		</Row>
 		<Row Tag="TXT_KEY_PROMOTION_KING_THEODORIC_TESTUDO_HELP">
-			<Text>[ICON_BULLET]防御远程攻击时+25%[ICON_STRENGTH]战斗力。</Text>
+			<Text>[ICON_BULLET]防御[COLOR_POSITIVE_TEXT]远程攻击[ENDCOLOR]时+25%[ICON_STRENGTH]战斗力。</Text>
 		</Row>
 		<Row Tag="TXT_KEY_PROMOTION_KING_THEODORIC_PHALANX">
 			<Text>长枪阵</Text>
 		</Row>
 		<Row Tag="TXT_KEY_PROMOTION_KING_THEODORIC_PHALANX_HELP">
-			<Text>[ICON_BULLET]对重骑兵+50%[ICON_STRENGTH]战斗力。</Text>
+			<Text>[ICON_BULLET]对[COLOR_POSITIVE_TEXT]重装骑兵[ENDCOLOR]+50%[ICON_STRENGTH]战斗力。</Text>
 		</Row>
 		<Row Tag="TXT_KEY_PROMOTION_KING_THEODORIC_CAVALRY">
 			<Text>疾行</Text>
@@ -113,7 +113,7 @@
 			<Text>游击</Text>
 		</Row>
 		<Row Tag="TXT_KEY_PROMOTION_KING_THEODORIC_SKIRMISH_HELP">
-			<Text>[ICON_BULLET]攻击后可继续移动。</Text>
+			<Text>[ICON_BULLET]可攻击后移动。</Text>
 		</Row>
 		<Row Tag="TXT_KEY_PROMOTION_KING_THEODORIC_ARCHERY">
 			<Text>弓术</Text>
@@ -125,7 +125,7 @@
 			<Text>攻城术</Text>
 		</Row>
 		<Row Tag="TXT_KEY_PROMOTION_KING_THEODORIC_SIEGE_HELP">
-			<Text>[ICON_BULLET]攻击城市时+50%[ICON_STRENGTH]战斗力。</Text>
+			<Text>[ICON_BULLET]攻击[COLOR_POSITIVE_TEXT]城市[ENDCOLOR]时+50%[ICON_STRENGTH]战斗力。</Text>
 		</Row>
 		<Row Tag="TXT_KEY_PROMOTION_KING_THEODORIC_SCOUT">
 			<Text>探路</Text>
@@ -137,91 +137,91 @@
 			<Text>条顿堡伏击</Text>
 		</Row>
 		<Row Tag="TXT_KEY_PROMOTION_KING_ARMINIUS_HELP">
-			<Text>[ICON_BULLET]在森林和丛林中隐身，移动时忽略林地的额外消耗。丘陵和过河的消耗不变。[NEWLINE][ICON_BULLET]每回合首次攻击若从森林或丛林发动，额外造成25点固定伤害。</Text>
+			<Text>[ICON_BULLET]在森林和丛林中[COLOR_POSITIVE_TEXT]隐形[ENDCOLOR]。[NEWLINE][ICON_BULLET]能够发现[COLOR_POSITIVE_TEXT]隐形[ENDCOLOR]单位。[NEWLINE][ICON_BULLET]移动时忽略森林和丛林的额外消耗，丘陵与河流的消耗不变。[NEWLINE][ICON_BULLET]每回合首次攻击若从森林或丛林中发起，额外造成25点固定伤害。</Text>
 		</Row>
 		<Row Tag="TXT_KEY_PROMOTION_KING_ROLLO">
 			<Text>塞纳河劫掠者</Text>
 		</Row>
 		<Row Tag="TXT_KEY_PROMOTION_KING_ROLLO_HELP">
-			<Text>[ICON_BULLET]+100最大生命值。[NEWLINE][ICON_BULLET]攻击城市+75%[ICON_STRENGTH]战斗力。[NEWLINE][ICON_BULLET]劫掠改良设施或攻击城市时，额外随机劫掠该城至多2处改良设施。每处均可获得[ICON_GOLD]金钱并恢复生命值。</Text>
+			<Text>[ICON_BULLET]+100最大生命值。[NEWLINE][ICON_BULLET]攻击[COLOR_POSITIVE_TEXT]城市[ENDCOLOR]时+75%[ICON_STRENGTH]战斗力。[NEWLINE][ICON_BULLET]劫掠改良设施或攻击城市时，再随机劫掠该城至多2处改良设施，每处均可获得[ICON_GOLD]金钱并回复25生命值。</Text>
 		</Row>
 		<Row Tag="TXT_KEY_PROMOTION_KING_ALFRED">
 			<Text>威塞克斯堡寨</Text>
 		</Row>
 		<Row Tag="TXT_KEY_PROMOTION_KING_ALFRED_HELP">
-			<Text>[ICON_BULLET]可对1格内的目标进行远程攻击，[ICON_RANGE_STRENGTH]远程战斗力等同于自身[ICON_STRENGTH]战斗力。[NEWLINE][ICON_BULLET]每5回合可立即建成一座[COLOR_POSITIVE_TEXT]堡寨[ENDCOLOR]，也可建在无主之地和敌方领土上。[NEWLINE][ICON_BULLET]驻守堡寨或军事要塞时，其守军每回合恢复50点生命值，可抵消境外的损失。</Text>
+			<Text>[ICON_BULLET]可对1格内的目标进行远程攻击，[ICON_RANGE_STRENGTH]远程战斗力等同于自身[ICON_STRENGTH]战斗力。[NEWLINE][ICON_BULLET]每5回合可修建一座[COLOR_POSITIVE_TEXT]堡寨[ENDCOLOR]，立即建成，无主之地和敌方领土上也可修建。[NEWLINE][ICON_BULLET]驻守堡寨或军事要塞时，其守军每回合回复50生命值。</Text>
 		</Row>
 		<Row Tag="TXT_KEY_PROMOTION_KING_GENSERIC">
 			<Text>洗劫罗马</Text>
 		</Row>
 		<Row Tag="TXT_KEY_PROMOTION_KING_GENSERIC_HELP">
-			<Text>[ICON_BULLET]+100最大生命值。[NEWLINE][ICON_BULLET]攻击城市+75%[ICON_STRENGTH]战斗力。[NEWLINE][ICON_BULLET]对城市造成伤害后，该城陷入抵抗且无法恢复生命值，持续2回合。再次命中刷新持续时间。[NEWLINE][ICON_BULLET]期间己方任意单位攻占该城，城中心5格内原城主的所有军事单位受到30点固定伤害，可致死。</Text>
+			<Text>[ICON_BULLET]+100最大生命值。[NEWLINE][ICON_BULLET]攻击[COLOR_POSITIVE_TEXT]城市[ENDCOLOR]时+75%[ICON_STRENGTH]战斗力。[NEWLINE][ICON_BULLET]对城市造成伤害后，使其[COLOR_POSITIVE_TEXT]被围[ENDCOLOR]2回合：陷入抵抗，且无法回复生命值。再次命中则重新计时。[NEWLINE][ICON_BULLET]被围期间，己方任意单位攻占该城，5格内原城主的所有军事单位受到30点固定伤害，可致死。</Text>
 		</Row>
 		<Row Tag="TXT_KEY_PROMOTION_KING_MODU">
 			<Text>鸣镝</Text>
 		</Row>
 		<Row Tag="TXT_KEY_PROMOTION_KING_MODU_HELP">
-			<Text>[ICON_BULLET]每移动一格，随机射击一个相邻敌方单位，造成远程攻击伤害的50%。不消耗攻击次数，每回合不限次数。</Text>
+			<Text>[ICON_BULLET]每移动一格，便随机射击一个相邻敌方单位，造成远程攻击伤害的50%。[NEWLINE][ICON_BULLET]不消耗攻击次数，每回合次数不限。</Text>
 		</Row>
 		<Row Tag="TXT_KEY_PROMOTION_KING_BURH_COOLDOWN">
-			<Text>堡寨已建成</Text>
+			<Text>堡寨初成</Text>
 		</Row>
 		<Row Tag="TXT_KEY_PROMOTION_KING_BURH_COOLDOWN_HELP">
-			<Text>[ICON_BULLET]修建堡寨后5回合内无法再次修建，此晋升消失后方可修建。</Text>
+			<Text>[ICON_BULLET]暂时无法再建堡寨。此晋升在建成5回合后消失。</Text>
 		</Row>
 		<Row Tag="TXT_KEY_CITY_NAME_OSTROGOTH">
 			<Text>东哥特</Text>
 		</Row>
 		<Row Tag="TXT_KEY_CITY_NAME_CHERUSCI">
-			<Text>日耳曼</Text>
+			<Text>切鲁西</Text>
 		</Row>
 		<Row Tag="TXT_KEY_CITY_NAME_VIKING">
 			<Text>维京</Text>
 		</Row>
 		<Row Tag="TXT_KEY_NOTIFICATION_BARBARIAN_KING">
-			<Text>{1_King:textkey}统一了蛮族各部，并在{2_City:textkey}城称王。击败他或攻占他的城市，二者都将归你所有。</Text>
+			<Text>{1_King:textkey}统一蛮族各部，在{2_City:textkey}称王！他的部族很快就会杀向周边的城市。击败他或攻占他的城市，人与城都归你所有。</Text>
 		</Row>
 		<Row Tag="TXT_KEY_NOTIFICATION_SUMMARY_BARBARIAN_KING">
 			<Text>蛮族之王崛起！</Text>
 		</Row>
 		<Row Tag="TXT_KEY_NOTIFICATION_BARBARIAN_RAID">
-			<Text>{1_King:textkey}率领劫掠者，正向{2_City:textkey}进发！他们会劫掠城市周边的土地。</Text>
+			<Text>{1_King:textkey}率众劫掠，直奔{2_City:textkey}而来！他们会洗劫城外的土地，一旦兵力壮大，便会转而攻城。</Text>
 		</Row>
 		<Row Tag="TXT_KEY_NOTIFICATION_SUMMARY_BARBARIAN_RAID">
-			<Text>蛮族来袭！</Text>
+			<Text>蛮族前来劫掠！</Text>
 		</Row>
 		<Row Tag="TXT_KEY_NOTIFICATION_BARBARIAN_INVASION">
-			<Text>{1_King:textkey}率领整个部族向{2_City:textkey}进军！一旦破城，他们会将其烧毁，再进攻下一座城市。</Text>
+			<Text>{1_King:textkey}率部族大军杀向{2_City:textkey}！城破之日，便是焚城之时，唯有原始首都和圣城会被占据。随后，他们将扑向下一座城市。</Text>
 		</Row>
 		<Row Tag="TXT_KEY_NOTIFICATION_SUMMARY_BARBARIAN_INVASION">
-			<Text>蛮族之王大举入侵！</Text>
+			<Text>蛮族之王大军压境！</Text>
 		</Row>
 		<Row Tag="TXT_KEY_NOTIFICATION_BARBARIAN_INVASION_ALLY">
-			<Text>{1_King:textkey}率领整个部族向你的盟友城邦{2_City:textkey}进军！</Text>
+			<Text>{1_King:textkey}率部族大军杀向你的盟友{2_City:textkey}！若不驰援，你可能会失去这个城邦盟友。</Text>
 		</Row>
 		<Row Tag="TXT_KEY_NOTIFICATION_SUMMARY_BARBARIAN_INVASION_ALLY">
-			<Text>蛮族之王正向你的盟友进军！</Text>
+			<Text>蛮族之王杀向你的盟友！</Text>
 		</Row>
 		<Row Tag="TXT_KEY_NOTIFICATION_BARBARIAN_CITY_BURNED">
-			<Text>{1_King:textkey}将{2_City:textkey}夷为平地。每烧毁一座城市，他的部族便永久变强。</Text>
+			<Text>{1_King:textkey}一把大火，将{2_City:textkey}化为焦土！每焚毁一座城市，他的部族永久+20%[ICON_STRENGTH]战斗力、+20最大生命值，最多5次。</Text>
 		</Row>
 		<Row Tag="TXT_KEY_NOTIFICATION_SUMMARY_BARBARIAN_CITY_BURNED">
-			<Text>蛮族烧毁了一座城市！</Text>
+			<Text>蛮族焚毁了一座城市！</Text>
 		</Row>
 		<Row Tag="TXT_KEY_NOTIFICATION_BARBARIAN_CITY_HELD">
-			<Text>{1_King:textkey}占领了{2_City:textkey}，并在城中训练部队。在这座城市收复之前，他的部族对其建立者的攻势会更加凶猛。</Text>
+			<Text>{1_King:textkey}占领了{2_City:textkey}，并在城中练兵！若此城是某文明的原始首都，在它被夺回之前，他的部族对该文明+50%[ICON_STRENGTH]战斗力。</Text>
 		</Row>
 		<Row Tag="TXT_KEY_NOTIFICATION_SUMMARY_BARBARIAN_CITY_HELD">
 			<Text>蛮族占领了一座城市！</Text>
 		</Row>
 		<Row Tag="TXT_KEY_NOTIFICATION_BARBARIAN_CITY_STATE_HELD">
-			<Text>{1_King:textkey}占领了{2_City:textkey}，并在城中训练部队。收复这座城市的文明可以将它归还给建立它的城邦。</Text>
+			<Text>{1_King:textkey}占领了{2_City:textkey}，并在城中练兵！收复此城的文明可以将它归还给原来的城邦。</Text>
 		</Row>
 		<Row Tag="TXT_KEY_NOTIFICATION_BARBARIAN_KING_SURRENDERED">
-			<Text>你击败了{1_King:textkey}！他从此为你而战，他的城市{2_City:textkey}也归你所有。</Text>
+			<Text>{1_King:textkey}兵败归降，向你宣誓效忠！他从此为你而战，他的城市{2_City:textkey}也归你所有。</Text>
 		</Row>
 		<Row Tag="TXT_KEY_NOTIFICATION_BARBARIAN_KING_CAPTURED">
-			<Text>你攻占了{1_King:textkey}的城市，他从此为你而战。</Text>
+			<Text>{1_King:textkey}失去了自己的城市，向你宣誓效忠！他从此为你而战。</Text>
 		</Row>
 		<Row Tag="TXT_KEY_NOTIFICATION_SUMMARY_BARBARIAN_KING_CAPTURED">
 			<Text>蛮族之王归降！</Text>
