@@ -238,6 +238,12 @@
 		<Row Tag="TXT_KEY_NOTIFICATION_SUMMARY_BARBARIAN_KING_CAPTURED">
 			<Text>A Barbarian King has joined you!</Text>
 		</Row>
+		<Row Tag="TXT_KEY_NOTIFICATION_BARBARIAN_TURNCOAT">
+			<Text>Your {2_Unit:textkey} fell to the tribe of {1_King:textkey} and now fights for it. Other units that you lose to the tribe this turn may join it as well.</Text>
+		</Row>
+		<Row Tag="TXT_KEY_NOTIFICATION_SUMMARY_BARBARIAN_TURNCOAT">
+			<Text>Your fallen troops have joined the Barbarians!</Text>
+		</Row>
 		<!-- The game's own help text of the option Raging Barbarians -->
 		<Replace Tag="TXT_KEY_GAME_OPTION_RAGING_BARBARIANS_HELP">
 			<Text>Barbarian camps send out troops sooner and faster. Barbarian Kings keep the cities they capture instead of burning them, and whoever defeats a king takes his whole empire.</Text>

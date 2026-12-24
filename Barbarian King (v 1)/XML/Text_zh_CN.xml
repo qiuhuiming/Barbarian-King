@@ -238,6 +238,12 @@
 		<Row Tag="TXT_KEY_NOTIFICATION_SUMMARY_BARBARIAN_KING_CAPTURED">
 			<Text>蛮族之王归降！</Text>
 		</Row>
+		<Row Tag="TXT_KEY_NOTIFICATION_BARBARIAN_TURNCOAT">
+			<Text>你的{2_Unit:textkey}败于{1_King:textkey}的部族，如今为其而战。本回合被该部族击杀的其他单位也可能加入其中。</Text>
+		</Row>
+		<Row Tag="TXT_KEY_NOTIFICATION_SUMMARY_BARBARIAN_TURNCOAT">
+			<Text>你阵亡的部队加入了蛮族！</Text>
+		</Row>
 		<!-- The game's own help text of the option Raging Barbarians -->
 		<Replace Tag="TXT_KEY_GAME_OPTION_RAGING_BARBARIANS_HELP">
 			<Text>蛮族营地会更早、更快地出兵。蛮王会占据攻下的城市，而不再将其焚毁；击败蛮王者将接收他的整个帝国。</Text>

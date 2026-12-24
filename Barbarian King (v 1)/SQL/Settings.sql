@@ -118,6 +118,10 @@ UPDATE Defines SET Value = 2 WHERE Name = 'BARBARIAN_TRIBE_GUARDS';
 UPDATE Defines SET Value = 5 WHERE Name = 'BARBARIAN_TRIBE_GUARD_RANGE';
 -- If it keeps the cities that it takes (Raging Barbarians), so many stay by each of those. BARBARIAN_TRIBE_GUARDS is for the king's own city.
 UPDATE Defines SET Value = 1 WHERE Name = 'BARBARIAN_TRIBE_HELD_GUARDS';
+-- Turncoats. With the game option Raging Barbarians a military unit of a civilization or a city-state that the tribe kills joins it: the
+-- chance in percent (0 = never, 100 = always), and its HP in percent. It joins even if the tribe has all its units, and counts as one of them.
+UPDATE Defines SET Value = 100 WHERE Name = 'BARBARIAN_TRIBE_RAGING_TURNCOAT_CHANCE';
+UPDATE Defines SET Value = 50 WHERE Name = 'BARBARIAN_TRIBE_TURNCOAT_HEALTH_PERCENT';
 -- While the king is at home he fights enemies this close to his city.
 UPDATE Defines SET Value = 3 WHERE Name = 'BARBARIAN_KING_LEASH';
 
