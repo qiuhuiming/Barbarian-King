@@ -183,6 +183,8 @@ UPDATE Defines SET Value = 3 WHERE Name = 'BARBARIAN_RAID_DEFENSE_RANGE';
 -- the cities that they have found, and judge them by what they see. Their home defense and every guard of a city stay, and a war that
 -- goes badly comes first. 0 = their units only attack such a city when they happen to see it.
 UPDATE Defines SET Value = 1 WHERE Name = 'BARBARIAN_SIEGES';
+-- 1 = they also sail to cities that they cannot walk to. 0 = only sieges over land: landings rarely take a city.
+UPDATE Defines SET Value = 0 WHERE Name = 'BARBARIAN_SIEGE_BY_SEA';
 -- Tiles from one of their own cities to the target.
 UPDATE Defines SET Value = 20 WHERE Name = 'BARBARIAN_SIEGE_RANGE';
 -- They go if their army is this strong compared to what they see of the defense, in percent, and turn back below the second number.
