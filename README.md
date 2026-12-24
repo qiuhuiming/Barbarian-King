@@ -9,11 +9,11 @@ Use this version with a CIV5MPDLL build that includes the promotion rework and i
 - **Tribes.** The city trains only military units, 3 times as fast as normal (+200%), and faster still in every later era (+100% each), because units cost more and more. They follow their king alone. At 20 troops, excluding the king, the tribe stops ordering new units and receiving pillage reinforcements. Barbarians from camps live as before.
 - **Difficulty.** Kings keep up with the computer players: their cities train with the same discount on units as those have on the difficulty level of the game. Tribes are also stronger against cities on every higher level, and larger from Emperor on. See the table below.
 - **Invasions.** The king leads his tribe against the cities of civilizations, human or AI, and of city-states, and burns them down one after the other.
-- **Win him over.** Defeat the king or take his city, and both are yours. He keeps his learned promotions and never loses base Combat Strength on upgrade. He cannot be disbanded for lack of gold. His tribe falls apart, and its units become ordinary barbarians.
+- **Win him over.** Defeat the king or take his city, and both are yours. He keeps his learned promotions and never loses base Combat Strength or Movement on upgrade. He cannot be disbanded for lack of gold. His tribe falls apart, and its units become ordinary barbarians.
 
 ## The kings
 
-All of them have the promotion *Barbarian King*: +50% Combat Strength and +50 HP. They also have Super Power's *Quick Study*, which doubles the experience they gain. Barbarians gain none, so it starts to count when you win a king over. Each king appears at most once per game, the two with ships only by the sea. While he is wild he grows as strong as the best unit of his kind that barbarians know.
+All of them have the promotion *Barbarian King*: +50% Combat Strength and +50 HP. They also have Super Power's *Quick Study*, which doubles the experience they gain. Barbarians gain none, so it starts to count when you win a king over. Each king appears at most once per game, the two with ships only by the sea. While he is wild he grows as strong and as fast as the best units of his kind that barbarians know: heavy cavalry goes on as tanks, and at sea he can enter the ocean once barbarians have Frigates.
 
 | King | Fights as | Ability |
 |---|---|---|
@@ -102,11 +102,11 @@ python -m civ5_mod_builder --from "Barbarian King (v 1)/Barbarian King (v 1).civ
 - **部族**：蛮族城市只训练军事单位，训练速度+200%，此后每进入一个新时代再+100%，以跟上单位造价的上涨。这些单位只听从本部族蛮王的号令。部族兵力达到20个单位时（不含蛮王），城市暂停安排新的训练，劫掠也不再提供援军。营地的蛮族与部族无关，行为照旧。
 - **难度**：蛮王与AI齐头并进：蛮族城市训练单位时，享有AI在当前难度下的同等折扣。难度每高一级，部族攻城更强；皇帝及以上难度，部族规模也更大。详见下表。
 - **入侵**：蛮王会亲率部族攻打文明和城邦的城市，并逐一焚毁，玩家与AI一视同仁。
-- **收服蛮王**：击败蛮王或攻占他的城市，二者都将归你所有。归降后保留已习得的晋升。每次升级都保留较高的基础战斗力，也不会因缺少金钱而被解散。他的部族随之瓦解，残部变为普通蛮族。
+- **收服蛮王**：击败蛮王或攻占他的城市，二者都将归你所有。归降后保留已习得的晋升。每次升级都保留较高的基础战斗力和移动力，也不会因缺少金钱而被解散。他的部族随之瓦解，残部变为普通蛮族。
 
 ### 八位蛮王
 
-所有蛮王都拥有晋升“蛮族之王”：+50%战斗力，+50最大生命值；以及超级强权的“快速学习”：获取经验速度加倍。蛮族单位无法获得经验，因此归降后才会生效。每位蛮王每局最多出现一次，两位海军蛮王只出现在海边。由蛮族控制时，他的战斗力会提升至蛮族已掌握的同类最强单位。
+所有蛮王都拥有晋升“蛮族之王”：+50%战斗力，+50最大生命值；以及超级强权的“快速学习”：获取经验速度加倍。蛮族单位无法获得经验，因此归降后才会生效。每位蛮王每局最多出现一次，两位海军蛮王只出现在海边。由蛮族控制时，他的战斗力和移动力会提升至蛮族已掌握的同类最强单位：重骑兵会延续到坦克系列，海军蛮王在蛮族掌握护卫舰后可进入远洋。
 
 | 蛮王 | 兵种 | 特色晋升 |
 |---|---|---|
