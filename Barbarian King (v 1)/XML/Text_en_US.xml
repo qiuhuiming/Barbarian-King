@@ -5,7 +5,7 @@
 			<Text>Barbarian King</Text>
 		</Row>
 		<Row Tag="TXT_KEY_UNIT_BARBARIAN_KING_STRATEGY">
-			<Text>A Barbarian King cannot be trained. He appears together with a Barbarian City, from turn 5 on at Standard speed, and each King at most once per game. The troops that his city trains are his tribe, and he leads them against the civilizations around him. They burn the cities that they take, and grow stronger with each. While the Barbarians own him he grows as strong as the best unit of his kind that they know. Defeat him or take his city, and both are yours. He keeps his promotions when he joins you and when he is upgraded.</Text>
+			<Text>A Barbarian King cannot be trained. He appears together with a Barbarian City, from turn 5 on at Standard speed, and each King at most once per game. The troops that his city trains are his tribe, and he leads them against the civilizations around him. They burn the cities that they take, and grow stronger with each. With the game option Raging Barbarians they keep these cities instead, and are stronger for as long as they hold them. While the Barbarians own him he grows as strong as the best unit of his kind that they know. Defeat him or take his city, and both are yours. With Raging Barbarians you get every city that he holds. He keeps his promotions when he joins you and when he is upgraded.</Text>
 		</Row>
 		<Row Tag="TXT_KEY_UNIT_BARBARIAN_KING_VERCINGETORIX">
 			<Text>Vercingetorix</Text>
@@ -193,6 +193,9 @@
 		<Row Tag="TXT_KEY_NOTIFICATION_BARBARIAN_INVASION">
 			<Text>{1_King:textkey} is marching on {2_City:textkey} with his whole tribe! They will burn the city if they take it, and then move on to the next one.</Text>
 		</Row>
+		<Row Tag="TXT_KEY_NOTIFICATION_BARBARIAN_INVASION_KEEP">
+			<Text>{1_King:textkey} is marching on {2_City:textkey} with his whole tribe! They will keep the city if they take it, and then move on to the next one.</Text>
+		</Row>
 		<Row Tag="TXT_KEY_NOTIFICATION_SUMMARY_BARBARIAN_INVASION">
 			<Text>A Barbarian King is invading your lands!</Text>
 		</Row>
@@ -211,6 +214,9 @@
 		<Row Tag="TXT_KEY_NOTIFICATION_BARBARIAN_CITY_HELD">
 			<Text>{1_King:textkey} has taken {2_City:textkey} and now trains his troops there. Until the city is freed, his tribe fights its founder with even greater fury.</Text>
 		</Row>
+		<Row Tag="TXT_KEY_NOTIFICATION_BARBARIAN_CITY_KEPT">
+			<Text>{1_King:textkey} has taken {2_City:textkey} and now trains his troops there. Every city that he holds makes his tribe stronger. Whoever defeats him gets them all.</Text>
+		</Row>
 		<Row Tag="TXT_KEY_NOTIFICATION_SUMMARY_BARBARIAN_CITY_HELD">
 			<Text>Barbarians have occupied a city!</Text>
 		</Row>
@@ -223,8 +229,18 @@
 		<Row Tag="TXT_KEY_NOTIFICATION_BARBARIAN_KING_CAPTURED">
 			<Text>You have taken the city of {1_King:textkey}, and he now fights for you.</Text>
 		</Row>
+		<Row Tag="TXT_KEY_NOTIFICATION_BARBARIAN_EMPIRE_SURRENDERED">
+			<Text>You have defeated {1_King:textkey}! He now fights for you, and his whole empire is yours: {2_City:textkey}, and {3_Num} more that he had captured.</Text>
+		</Row>
+		<Row Tag="TXT_KEY_NOTIFICATION_BARBARIAN_EMPIRE_CAPTURED">
+			<Text>You have taken the city of {1_King:textkey}. He now fights for you, and the rest of his empire is yours as well. Cities that he had captured: {2_Num}.</Text>
+		</Row>
 		<Row Tag="TXT_KEY_NOTIFICATION_SUMMARY_BARBARIAN_KING_CAPTURED">
 			<Text>A Barbarian King has joined you!</Text>
 		</Row>
+		<!-- The game's own help text of the option Raging Barbarians -->
+		<Replace Tag="TXT_KEY_GAME_OPTION_RAGING_BARBARIANS_HELP">
+			<Text>Barbarian camps send out troops sooner and faster. Barbarian Kings keep the cities they capture instead of burning them, and whoever defeats a king takes his whole empire.</Text>
+		</Replace>
 	</Language_en_US>
 </GameData>

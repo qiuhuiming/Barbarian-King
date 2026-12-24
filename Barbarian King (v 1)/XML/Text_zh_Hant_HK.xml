@@ -5,7 +5,7 @@
 			<Text>蠻族之王</Text>
 		</Row>
 		<Row Tag="TXT_KEY_UNIT_BARBARIAN_KING_STRATEGY">
-			<Text>蠻族之王無法訓練。從第5回合起（標準速度），他會隨蠻族城市一同出現，每位蠻王每局最多出現一次。他的城市訓練出的部隊組成他的部族，由他率領進攻周邊的文明。部族會燒毀攻占的城市，每燒毀一座便永久變強。由蠻族控制時，他的戰鬥力會提升至蠻族已掌握的同類最強單位。擊敗他或攻占他的城市，二者都將歸你所有。歸降或升級後，他的晉升均可繼承。</Text>
+			<Text>蠻族之王無法訓練。從第5回合起（標準速度），他會隨蠻族城市一同出現，每位蠻王每局最多出現一次。他的城市訓練出的部隊組成他的部族，由他率領進攻周邊的文明。部族會燒毀攻占的城市，每燒毀一座便永久變強。開啟遊戲選項「狂暴野蠻人」時，部族會佔據這些城市而不再燒毀，佔據期間實力隨之增強。由蠻族控制時，他的戰鬥力會提升至蠻族已掌握的同類最強單位。擊敗他或攻占他的城市，二者都將歸你所有；開啟「狂暴野蠻人」時，他佔據的所有城市也一併歸你。歸降或升級後，他的晉升均可繼承。</Text>
 		</Row>
 		<Row Tag="TXT_KEY_UNIT_BARBARIAN_KING_VERCINGETORIX">
 			<Text>維瑟蓋塔里克斯</Text>
@@ -193,6 +193,9 @@
 		<Row Tag="TXT_KEY_NOTIFICATION_BARBARIAN_INVASION">
 			<Text>{1_King:textkey}率領整個部族向{2_City:textkey}進軍！一旦破城，他們會將其燒毀，再進攻下一座城市。</Text>
 		</Row>
+		<Row Tag="TXT_KEY_NOTIFICATION_BARBARIAN_INVASION_KEEP">
+			<Text>{1_King:textkey}率領整個部族向{2_City:textkey}進軍！一旦破城，他們會將其佔據，再進攻下一座城市。</Text>
+		</Row>
 		<Row Tag="TXT_KEY_NOTIFICATION_SUMMARY_BARBARIAN_INVASION">
 			<Text>蠻族之王大舉入侵！</Text>
 		</Row>
@@ -211,6 +214,9 @@
 		<Row Tag="TXT_KEY_NOTIFICATION_BARBARIAN_CITY_HELD">
 			<Text>{1_King:textkey}占領了{2_City:textkey}，並在城中訓練部隊。在這座城市收復之前，他的部族對其建立者的攻勢會更加兇猛。</Text>
 		</Row>
+		<Row Tag="TXT_KEY_NOTIFICATION_BARBARIAN_CITY_KEPT">
+			<Text>{1_King:textkey}佔領了{2_City:textkey}，並在城中訓練部隊。他每佔據一座城市，部族便更強一分；擊敗他的人將接收所有這些城市。</Text>
+		</Row>
 		<Row Tag="TXT_KEY_NOTIFICATION_SUMMARY_BARBARIAN_CITY_HELD">
 			<Text>蠻族占領了一座城市！</Text>
 		</Row>
@@ -223,8 +229,18 @@
 		<Row Tag="TXT_KEY_NOTIFICATION_BARBARIAN_KING_CAPTURED">
 			<Text>你攻占了{1_King:textkey}的城市，他從此為你而戰。</Text>
 		</Row>
+		<Row Tag="TXT_KEY_NOTIFICATION_BARBARIAN_EMPIRE_SURRENDERED">
+			<Text>你擊敗了{1_King:textkey}！他從此為你而戰，他的整個帝國也歸你所有：{2_City:textkey}，以及他攻佔的另外{3_Num}座城市。</Text>
+		</Row>
+		<Row Tag="TXT_KEY_NOTIFICATION_BARBARIAN_EMPIRE_CAPTURED">
+			<Text>你攻佔了{1_King:textkey}的城市。他從此為你而戰，帝國的其餘城市也歸你所有，共{2_Num}座。</Text>
+		</Row>
 		<Row Tag="TXT_KEY_NOTIFICATION_SUMMARY_BARBARIAN_KING_CAPTURED">
 			<Text>蠻族之王歸降！</Text>
 		</Row>
+		<!-- The game's own help text of the option Raging Barbarians -->
+		<Replace Tag="TXT_KEY_GAME_OPTION_RAGING_BARBARIANS_HELP">
+			<Text>蠻族營地會更早、更快地出兵。蠻王會佔據攻下的城市，而不再將其焚毀；擊敗蠻王者將接收他的整個帝國。</Text>
+		</Replace>
 	</Language_zh_Hant_HK>
 </GameData>

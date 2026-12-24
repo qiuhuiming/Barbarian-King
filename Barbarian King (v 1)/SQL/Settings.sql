@@ -69,6 +69,10 @@ UPDATE HandicapInfos SET ID = ID WHERE Type = 'HANDICAP_DEITY';
 UPDATE Defines SET Value = 20 WHERE Name = 'BARBARIAN_TRIBE_BURN_STRENGTH';
 UPDATE Defines SET Value = 20 WHERE Name = 'BARBARIAN_TRIBE_BURN_HIT_POINTS';
 UPDATE Defines SET Value = 5 WHERE Name = 'BARBARIAN_TRIBE_BURN_MAX_LEVEL';
+-- With the game option Raging Barbarians it keeps every city that it takes instead, and trains troops there (0 = it burns them in every
+-- game). The three numbers above then count the cities that it holds, without the king's own, and the bonus shrinks when it loses one.
+-- Whoever defeats the king or takes his own city gets all of them.
+UPDATE Defines SET Value = 1 WHERE Name = 'BARBARIAN_TRIBE_RAGING_KEEPS_CITIES';
 -- It holds the original capital of a civilization and trains troops there as well. Combat Strength in percent against its founder meanwhile.
 UPDATE Defines SET Value = 50 WHERE Name = 'BARBARIAN_TRIBE_CAPITAL_MODIFIER';
 -- Free units for each city that it takes, and for the first improvement or trade route that it pillages in a turn.
@@ -99,6 +103,8 @@ WHERE c.Type IN ('UNITCLASS_CHARIOT_ARCHER', 'UNITCLASS_MEDIEVAL_CHARIOT', 'UNIT
 -- Home. So many units always stay by each city of the tribe, and fight enemies within the second distance of it.
 UPDATE Defines SET Value = 2 WHERE Name = 'BARBARIAN_TRIBE_GUARDS';
 UPDATE Defines SET Value = 5 WHERE Name = 'BARBARIAN_TRIBE_GUARD_RANGE';
+-- If it keeps the cities that it takes (Raging Barbarians), so many stay by each of those. BARBARIAN_TRIBE_GUARDS is for the king's own city.
+UPDATE Defines SET Value = 1 WHERE Name = 'BARBARIAN_TRIBE_HELD_GUARDS';
 -- While the king is at home he fights enemies this close to his city.
 UPDATE Defines SET Value = 3 WHERE Name = 'BARBARIAN_KING_LEASH';
 
