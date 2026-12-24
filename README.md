@@ -150,7 +150,7 @@ With this game option a king builds an empire. Everything else stays as describe
 - **The bonus comes from the cities that he holds:** +20% Combat Strength and +20 HP for each, up to 5. His own first city does not count. If he loses a city, the bonus shrinks.
 - **Whoever defeats him gets everything:** the king, his first city and every other city that he holds. Defeating him in battle or taking his first city both count. Any other city falls on its own. If a city-state defeats him, he is gone, and his cities stay barbarian without a king.
 - **Plunder feeds the tribe.** A unit that pillages an improvement or plunders a trade route regains 50 HP, its comrades within 2 tiles regain 25 HP each, and once per turn a city of the king, his first one before the others, gets an improvement (or a new tile, if it has none left to improve) and a Food or Production building. This also works at the troop limit, but then brings no free unit.
-- **The fallen join him.** A military unit that his tribe kills joins it with half of its HP and keeps its level and promotions, even if the tribe is at its limit. Aircraft, embarked and immobile units do not, and neither does a king you have won over.
+- **The fallen can join him.** A military unit that his tribe kills has a 50% chance to join it with half of its HP, even if the tribe is at its limit. It keeps its level and promotions. Aircraft, embarked and immobile units do not, and neither does a king you have won over.
 - One unit guards each captured city, and two still guard his first.
 - Original capitals and holy cities keep their rules: +50% against the founder of a capital, and the city of a city-state can be given back.
 - The cities come as conquests. They have resistance, lose half of their population, and cost happiness, all in the same turn. The buildings that plunder can bring stay in them.
@@ -315,7 +315,7 @@ python -m civ5_mod_builder --from "Barbarian King (v 1)/Barbarian King (v 1).civ
 - **加成来自占据的城市**：每座+20%战斗力和+20最大生命值，最多计5座，蛮王自己的第一座城市不计入。失去城市时，加成随之减少。
 - **击败蛮王者接收一切**：蛮王本人、他的第一座城市，以及他占据的所有其他城市。在战斗中击败他，或攻占他的第一座城市，都算击败。攻占其他城市则只得到那一座。若蛮王被城邦击败，他会就此消失，他的城市仍归蛮族，但不再有蛮王。
 - **以战养战**：劫掠改良设施或贸易路线的单位恢复50点生命值，2格内的同部族单位各恢复25点；每回合一次，蛮王的城市（优先第一座）还会获得一处改良设施（若已无可改良的地块，则获得一个新地块）和一座食物或产能建筑。达到兵力上限时同样有效，只是没有免费单位。
-- **败兵归附**：被部族击杀的军事单位会以一半生命值加入部族，并保留等级和晋升，即使部族已达兵力上限。空军、海运中的单位、无法移动的单位，以及已归降你的蛮王除外。
+- **败兵归附**：被部族击杀的军事单位有50%概率以一半生命值加入部族，并保留等级和晋升，部族已达兵力上限时亦然。空军、海运中的单位、无法移动的单位，以及已归降你的蛮王除外。
 - 每座攻占的城市由一个单位留守，第一座城市仍由两个单位留守。
 - 原始首都和圣城保留原有规则：对首都的建立者战斗力+50%，城邦的城市可以归还。
 - 这些城市按征服处理：会陷入抵抗，人口减半，并在同一回合内一起增加不满。劫掠所能带来的建筑会保留下来。
