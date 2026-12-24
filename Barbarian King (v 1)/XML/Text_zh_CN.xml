@@ -5,7 +5,7 @@
 			<Text>蛮族之王</Text>
 		</Row>
 		<Row Tag="TXT_KEY_UNIT_BARBARIAN_KING_STRATEGY">
-			<Text>蛮族之王无法训练。从第5回合起（标准速度），他会随蛮族城市一同出现，每位蛮王每局最多出现一次。他的城市训练出的部队组成他的部族，由他率领进攻周边的文明。部族会烧毁攻占的城市，每烧毁一座便永久变强。开启游戏选项“狂暴野蛮人”时，部族会占据这些城市而不再烧毁，占据期间实力随之增强。由蛮族控制时，他的战斗力会提升至蛮族已掌握的同类最强单位。击败他或攻占他的城市，二者都将归你所有；开启“狂暴野蛮人”时，他占据的所有城市也一并归你。归降或升级后，他的晋升均可继承。</Text>
+			<Text>蛮族之王无法训练。从第5回合起（标准速度），他会随蛮族城市一同出现，每位蛮王每局最多出现一次。他的城市训练出的部队组成他的部族，由他率领进攻周边的文明。部族会烧毁攻占的城市，每烧毁一座便永久变强。开启游戏选项“狂暴野蛮人”时，部族会占据这些城市而不再烧毁，占据期间实力随之增强。由蛮族控制时，他的战斗力会提升至蛮族已掌握的同类最强单位。击败他或攻占他的城市，二者都将归你所有；开启“狂暴野蛮人”时，他占据的所有城市也一并归你；被部族击杀的军事单位也会以一半生命值加入部族。归降或升级后，他的晋升均可继承。</Text>
 		</Row>
 		<Row Tag="TXT_KEY_UNIT_BARBARIAN_KING_VERCINGETORIX">
 			<Text>维瑟盖塔里克斯</Text>
@@ -237,6 +237,12 @@
 		</Row>
 		<Row Tag="TXT_KEY_NOTIFICATION_SUMMARY_BARBARIAN_KING_CAPTURED">
 			<Text>蛮族之王归降！</Text>
+		</Row>
+		<Row Tag="TXT_KEY_NOTIFICATION_BARBARIAN_TURNCOAT">
+			<Text>你的{2_Unit:textkey}败于{1_King:textkey}的部族，如今为其而战。本回合被该部族击杀的其他单位也可能加入其中。</Text>
+		</Row>
+		<Row Tag="TXT_KEY_NOTIFICATION_SUMMARY_BARBARIAN_TURNCOAT">
+			<Text>你阵亡的部队加入了蛮族！</Text>
 		</Row>
 		<!-- The game's own help text of the option Raging Barbarians -->
 		<Replace Tag="TXT_KEY_GAME_OPTION_RAGING_BARBARIANS_HELP">

@@ -91,6 +91,7 @@ With this game option a king builds an empire. Everything else stays as describe
 - **He keeps every city that he takes**, of civilizations and of city-states. Each one trains troops for his tribe, up to the same limit for all of them together.
 - **The bonus comes from the cities that he holds:** +20% Combat Strength and +20 HP for each, up to 5. His own first city does not count. If he loses a city, the bonus shrinks.
 - **Whoever defeats him gets everything:** the king, his first city and every other city that he holds. Defeating him in battle or taking his first city both count. Any other city falls on its own. If a city-state defeats him, he is gone, and his cities stay barbarian without a king.
+- **The fallen join him.** A military unit that his tribe kills changes sides with half of its HP and keeps its promotions, even if the tribe is at its limit.
 - One unit guards each captured city, and two still guard his first.
 - Original capitals and holy cities keep their rules: +50% against the founder of a capital, and the city of a city-state can be given back.
 - The cities come as conquests. They have resistance, lose half of their population, and cost happiness, all in the same turn.
