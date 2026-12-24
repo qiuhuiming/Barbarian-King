@@ -5,169 +5,169 @@
 			<Text>Barbarian King</Text>
 		</Row>
 		<Row Tag="TXT_KEY_UNIT_BARBARIAN_KING_STRATEGY">
-			<Text>A Barbarian King cannot be trained. He appears together with a Barbarian City, from turn 5 on at Standard speed, and each King at most once per game. The troops that his city trains are his tribe, and he leads them against the civilizations around him. They burn the cities that they take, and grow stronger with each. While the Barbarians own him he grows as strong as the best unit of his kind that they know. Defeat him or take his city, and both are yours. He keeps his promotions when he joins you and when he is upgraded.</Text>
+			<Text>No city can train a Barbarian King. You have to beat him first.[NEWLINE][NEWLINE][COLOR_UNIT_TEXT]His Rise:[ENDCOLOR][NEWLINE][ICON_BULLET]From turn 5 on (Standard speed), a Barbarian Encampment can turn into a city ruled by a King. Each King appears at most once per game.[NEWLINE][ICON_BULLET]As long as he is wild, he becomes as strong as the best unit of his kind that the Barbarians know.[NEWLINE][NEWLINE][COLOR_NEGATIVE_TEXT]His Tribe:[ENDCOLOR][NEWLINE][ICON_BULLET]The troops trained in his city follow him to war. Depending on the difficulty level, they have +125% to +300% [ICON_STRENGTH] Combat Strength when attacking cities.[NEWLINE][ICON_BULLET]They burn the cities they take. Each one gives the whole tribe +20% [ICON_STRENGTH] Combat Strength and +20 Max. HP for good, up to 5 times.[NEWLINE][ICON_BULLET]Original capitals and Holy Cities do not burn. The tribe holds them and trains troops there. While it holds the original capital of a civilization, it has +50% [ICON_STRENGTH] Combat Strength against that civilization.[NEWLINE][NEWLINE][COLOR_POSITIVE_TEXT]Your Prize:[ENDCOLOR][NEWLINE][ICON_BULLET]Defeat him or take his city, and both are yours. He keeps his promotions, even when upgraded.[NEWLINE][NEWLINE][COLOR_MAGENTA]Counter Tactics:[ENDCOLOR][NEWLINE][ICON_BULLET]Strike early. His tribe grows from turn to turn, and stronger with every city it burns.[NEWLINE][ICON_BULLET]His wounded heal only next to him and in or next to the tribe's cities. Kill them before they get back there.[NEWLINE][ICON_BULLET]When he marches out, only a few troops guard his home. Take that city, and he is yours as well.</Text>
 		</Row>
 		<Row Tag="TXT_KEY_UNIT_BARBARIAN_KING_VERCINGETORIX">
-			<Text>Vercingetorix</Text>
+			<Text>[ICON_PIRATE] [COLOR_NEGATIVE_TEXT]Vercingetorix[ENDCOLOR]</Text>
 		</Row>
 		<Row Tag="TXT_KEY_UNIT_BARBARIAN_KING_VERCINGETORIX_TEXT">
-			<Text>Vercingetorix, a young noble of the Arverni, united most of the tribes of Gaul against Julius Caesar in 52 BC. He had towns and crops burned so that the Roman legions would starve, and he beat Caesar at Gergovia. Later that year Caesar shut him in at the hill fort of Alesia between two rings of siege works. When the relief army failed to break through, Vercingetorix gave himself up to save his people. He was held captive for six years, led through Rome in Caesar's triumph of 46 BC and then executed.</Text>
+			<Text>In 52 BC Vercingetorix, a young noble of the Arverni, raised most of Gaul against Julius Caesar. He burned towns and crops so that the legions would starve, and at Gergovia he threw Caesar back from the walls. That same year Caesar trapped him in the hill fort of Alesia, between one ring of siege works facing in and another facing out. A great Gallic army came to his relief and broke on the outer ring. Vercingetorix gave himself up to spare his people. He spent six years in chains, was led through Rome in Caesar's triumph of 46 BC, and was then put to death.</Text>
 		</Row>
 		<Row Tag="TXT_KEY_UNIT_BARBARIAN_KING_FRITIGERN">
-			<Text>Fritigern</Text>
+			<Text>[ICON_PIRATE] [COLOR_NEGATIVE_TEXT]Fritigern[ENDCOLOR]</Text>
 		</Row>
 		<Row Tag="TXT_KEY_UNIT_BARBARIAN_KING_FRITIGERN_TEXT">
-			<Text>In 376 the Huns drove the Goths to the Danube, and Fritigern led his people across the river into the Roman Empire. Starved and cheated by Roman officials, they soon rose in revolt. On 9 August 378 the eastern emperor Valens attacked their camp near Adrianople without waiting for reinforcements. The Gothic cavalry returned in the middle of the battle, struck the Roman flank and decided the day. Valens fell with two thirds of his army.</Text>
+			<Text>In 376 the Huns drove the Goths to the Danube, and Fritigern led his people across into the Roman Empire. Roman officers let the refugees starve, then sold them dogs to eat and took their children as slaves in payment. The Goths rose in revolt. On 9 August 378 the eastern emperor Valens attacked their camp near Adrianople without waiting for the western army. In the thick of the battle the Gothic cavalry came back, struck the Roman flank and rode it down. Valens died with two thirds of his men.</Text>
 		</Row>
 		<Row Tag="TXT_KEY_UNIT_BARBARIAN_KING_THEODORIC">
-			<Text>Theodoric the Great</Text>
+			<Text>[ICON_PIRATE] [COLOR_NEGATIVE_TEXT]Theodoric the Great[ENDCOLOR]</Text>
 		</Row>
 		<Row Tag="TXT_KEY_UNIT_BARBARIAN_KING_THEODORIC_TEXT">
-			<Text>Theodoric, born in 454, spent ten years of his youth as a hostage in Constantinople and later became king of the Ostrogoths. In 488 the emperor Zeno sent him to Italy to overthrow Odoacer. After four years of war he entered Ravenna in 493 and killed his rival at a banquet. He ruled Italy for 33 years, kept Roman law and Roman offices, had aqueducts and city walls repaired, and gave the country a long peace.</Text>
+			<Text>Born in 454, Theodoric spent ten years of his youth as a hostage in Constantinople before he became king of the Ostrogoths. In 488 the emperor Zeno sent him to Italy against Odoacer, who had deposed the last emperor of the West. After four years of war the two agreed to share power. Theodoric entered Ravenna in 493 and killed his rival at a banquet only days later. The rule that began with this murder gave Italy 33 years of peace. Theodoric kept Roman law and Roman offices, and he repaired the aqueducts and city walls.</Text>
 		</Row>
 		<Row Tag="TXT_KEY_UNIT_BARBARIAN_KING_ARMINIUS">
-			<Text>Arminius</Text>
+			<Text>[ICON_PIRATE] [COLOR_NEGATIVE_TEXT]Arminius[ENDCOLOR]</Text>
 		</Row>
 		<Row Tag="TXT_KEY_UNIT_BARBARIAN_KING_ARMINIUS_TEXT">
-			<Text>Arminius, the son of a chieftain of the Cherusci, served in the Roman army and became a Roman citizen and knight. In AD 9 he secretly united several Germanic tribes and told the governor Varus of a distant uprising. Three legions on the march were led into the Teutoburg Forest, attacked from the woods for days and destroyed. Rome never again held the land east of the Rhine for long. In AD 21 Arminius was killed by his own relatives.</Text>
+			<Text>Arminius was a chieftain's son of the Cherusci who served in the Roman army and rose to Roman citizen and knight. The governor Varus trusted him. In AD 9 Arminius secretly united several Germanic tribes and lured Varus off his route with news of a distant uprising. In the Teutoburg Forest the tribes fell upon three legions on the march and destroyed them in a battle that lasted for days. Varus took his own life. "Varus, give me back my legions!" the emperor Augustus is said to have cried. Rome never again held the land east of the Rhine for long. In AD 21 Arminius was killed by his own kinsmen.</Text>
 		</Row>
 		<Row Tag="TXT_KEY_UNIT_BARBARIAN_KING_ROLLO">
-			<Text>Rollo</Text>
+			<Text>[ICON_PIRATE] [COLOR_NEGATIVE_TEXT]Rollo[ENDCOLOR]</Text>
 		</Row>
 		<Row Tag="TXT_KEY_UNIT_BARBARIAN_KING_ROLLO_TEXT">
-			<Text>Rollo was a Viking leader who raided the towns along the Seine for years. In 911 the West Frankish king Charles the Simple made peace with him at Saint-Clair-sur-Epte. Rollo received the land around Rouen and was baptized, and in return he guarded the mouth of the river against other Vikings. The land of the Northmen became Normandy. William the Conqueror, who took the English crown in 1066, was his descendant.</Text>
+			<Text>For years the Viking leader Rollo raided the towns along the Seine. In 911 the West Frankish king, Charles the Simple, bought peace at Saint-Clair-sur-Epte: Rollo received the land around Rouen, was baptized, and in return guarded the mouth of the river against other Vikings. The story goes that he refused to kiss the king's foot and sent one of his warriors instead, who lifted the foot so high that Charles fell over backward. The land of the Northmen became Normandy, and in 1066 Rollo's descendant William the Conqueror took the crown of England.</Text>
 		</Row>
 		<Row Tag="TXT_KEY_UNIT_BARBARIAN_KING_ALFRED">
-			<Text>Alfred the Great</Text>
+			<Text>[ICON_PIRATE] [COLOR_NEGATIVE_TEXT]Alfred the Great[ENDCOLOR]</Text>
 		</Row>
 		<Row Tag="TXT_KEY_UNIT_BARBARIAN_KING_ALFRED_TEXT">
-			<Text>Alfred became king of Wessex in 871, while the Danes were conquering one English kingdom after another. Surprised at Chippenham in the winter of 878, he hid in the marshes of Athelney, gathered an army and defeated the Danish leader Guthrum at Edington a few months later. To protect his kingdom he had about thirty fortified towns built or repaired, the burhs, so that nobody lived more than a day's march from one. He also had books translated into English.</Text>
+			<Text>When Alfred became king of Wessex in 871, the Danes were conquering one English kingdom after another. In the winter of 878 they surprised him at Chippenham, and he fled into the marshes of Athelney with a handful of men. A few months later he came out with an army and beat the Danish leader Guthrum at Edington. He then had some thirty fortified towns built or repaired, the burhs, so that hardly anyone in Wessex lived more than a day's march from shelter. He also had books translated into English, some of them by his own hand.</Text>
 		</Row>
 		<Row Tag="TXT_KEY_UNIT_BARBARIAN_KING_GENSERIC">
-			<Text>Genseric</Text>
+			<Text>[ICON_PIRATE] [COLOR_NEGATIVE_TEXT]Genseric[ENDCOLOR]</Text>
 		</Row>
 		<Row Tag="TXT_KEY_UNIT_BARBARIAN_KING_GENSERIC_TEXT">
-			<Text>Genseric became king of the Vandals in 428 and led his whole people from Spain to Africa a year later. In 439 he took Carthage and its harbor by surprise, and from there his fleet ruled the western Mediterranean. In 455 he landed near Rome and plundered the city for fourteen days. He carried the empress Eudoxia and her daughters off to Carthage along with the treasure. In 468 his fire ships destroyed the great fleet that both Roman empires had sent against him.</Text>
+			<Text>Genseric became king of the Vandals in 428. A year later he led his whole people across the sea from Spain to Africa, and in 439 he took Carthage and its harbor by surprise. From then on his fleet ruled the western Mediterranean. In 455 he landed near Rome and plundered the city for fourteen days. Among the spoils he carried home were the empress Eudoxia and her daughters. In 468 both Roman empires sent a huge fleet against him. Genseric asked for a truce, waited for the wind to turn, and drove fire ships into the anchored enemy.</Text>
 		</Row>
 		<Row Tag="TXT_KEY_UNIT_BARBARIAN_KING_MODU">
-			<Text>Modu Chanyu</Text>
+			<Text>[ICON_PIRATE] [COLOR_NEGATIVE_TEXT]Modu Chanyu[ENDCOLOR]</Text>
 		</Row>
 		<Row Tag="TXT_KEY_UNIT_BARBARIAN_KING_MODU_TEXT">
-			<Text>Modu founded the empire of the Xiongnu in 209 BC. He trained his riders to shoot at whatever his whistling arrow struck. He aimed it at his best horse and then at his favorite wife, and had everyone executed who hesitated. At last he aimed at his father Touman, and nobody hesitated. He subdued the peoples of the steppe, and in 200 BC his cavalry surrounded the first Han emperor at Baideng for seven days. From then on the Han bought peace with princesses and yearly gifts.</Text>
+			<Text>Modu made whistling arrows and gave his riders one law: whoever does not shoot where my arrow flies will lose his head. He shot at his own best horse, then at his favorite wife, and those who hesitated died. When he aimed at his father, the chanyu Touman, nobody hesitated. So in 209 BC Modu became lord of the Xiongnu. He subdued the peoples of the steppe, and in 200 BC his cavalry surrounded the first Han emperor at Baideng for seven days. After that the Han bought peace with princesses and yearly gifts.</Text>
 		</Row>
 		<Row Tag="TXT_KEY_UNIT_BARBARIAN_KING_BURH">
-			<Text>Burh</Text>
+			<Text>[COLOR_YIELD_FOOD]Burh[ENDCOLOR]</Text>
 		</Row>
 		<Row Tag="TXT_KEY_UNIT_BARBARIAN_KING_BURH_TEXT">
-			<Text>When King Alfred fought the Danes, he covered Wessex with a net of fortified places, the burhs. Some were old Roman towns with repaired walls, others new ramparts of earth and timber. The land around each burh supplied the men who held it, so the king could march out with his army and leave no region without defense.</Text>
+			<Text>Alfred had learned in the Danish wars that an army cannot be everywhere. So he covered Wessex with a net of strongholds, the burhs. Some were old Roman towns with their walls repaired, others new ramparts of earth and timber. The land around each burh supplied the men who held it. The king could now march out with his army and leave no region undefended.</Text>
 		</Row>
 		<Row Tag="TXT_KEY_BUILD_KING_BURH">
 			<Text>Build a Burh</Text>
 		</Row>
 		<Row Tag="TXT_KEY_BUILD_KING_BURH_HELP">
-			<Text>Finished at once, also on unowned land and on enemy land. An immobile [COLOR_POSITIVE_TEXT]Burh[ENDCOLOR] garrison comes with it. Outside your borders the garrison loses 50 HP per turn, which Alfred makes up for while he stays there. If the garrison is destroyed, the improvement disappears.</Text>
+			<Text>Finished at once, even on unowned or enemy land: a Citadel held by an immobile [COLOR_POSITIVE_TEXT]Burh[ENDCOLOR] garrison.[NEWLINE][ICON_BULLET]The garrison costs 4 extra [ICON_GOLD] Gold per turn.[NEWLINE][ICON_BULLET][COLOR_NEGATIVE_TEXT]Outside your borders[ENDCOLOR] it loses 50 HP per turn. Alfred makes up for this while he stays there.[NEWLINE][ICON_BULLET]If the garrison is destroyed, the Citadel is lost with it.</Text>
 		</Row>
 		<Row Tag="TXT_KEY_PROMOTION_BARBARIAN_KING">
 			<Text>Barbarian King</Text>
 		</Row>
 		<Row Tag="TXT_KEY_PROMOTION_BARBARIAN_KING_HELP">
-			<Text>[ICON_BULLET]+50% [ICON_STRENGTH] Combat Strength.[NEWLINE][ICON_BULLET]+50 maximum HP.[NEWLINE][ICON_BULLET]Never disbanded for lack of [ICON_GOLD] Gold.</Text>
+			<Text>[ICON_BULLET]+50% [ICON_STRENGTH] Combat Strength.[NEWLINE][ICON_BULLET]+50 Max. HP.[NEWLINE][ICON_BULLET]Never loses base [ICON_STRENGTH] Combat Strength when upgraded.[NEWLINE][ICON_BULLET]Never disbanded for lack of [ICON_GOLD] Gold.</Text>
 		</Row>
 		<Row Tag="TXT_KEY_PROMOTION_KING_VERCINGETORIX">
-			<Text>Rise to the Challenge</Text>
+			<Text>Defiance of Alesia</Text>
 		</Row>
 		<Row Tag="TXT_KEY_PROMOTION_KING_VERCINGETORIX_HELP">
-			<Text>[ICON_BULLET]Gains 10% of the total base [ICON_STRENGTH] Combat Strength of all visible enemy units within 2 tiles.</Text>
+			<Text>Adds 10% of the base [ICON_STRENGTH] Combat Strength of every visible enemy unit within 2 tiles to his own.</Text>
 		</Row>
 		<Row Tag="TXT_KEY_PROMOTION_KING_FRITIGERN">
 			<Text>Riders of Adrianople</Text>
 		</Row>
 		<Row Tag="TXT_KEY_PROMOTION_KING_FRITIGERN_HELP">
-			<Text>[ICON_BULLET]+1 [ICON_MOVES] Movement.[NEWLINE][ICON_BULLET]1 additional attack per turn, and can move after attacking.[NEWLINE][ICON_BULLET]Pillaging costs no [ICON_MOVES] Movement.[NEWLINE][ICON_BULLET]Pillaging an improvement grants +100% [ICON_GOLD] Gold and restores 20 extra HP.[NEWLINE][ICON_BULLET]Does not lose all its [ICON_MOVES] Movement when attacking cities.</Text>
+			<Text>[ICON_BULLET]+1 [ICON_MOVES] Movement.[NEWLINE][ICON_BULLET]+1 additional attack per turn.[NEWLINE][ICON_BULLET]Can move after attacking.[NEWLINE][ICON_BULLET]Attacking [COLOR_POSITIVE_TEXT]Cities[ENDCOLOR] does not cost him all his [ICON_MOVES] Movement.[NEWLINE][ICON_BULLET]No [ICON_MOVES] Movement cost to pillage.[NEWLINE][ICON_BULLET]Pillaging an improvement grants +100% [ICON_GOLD] Gold and heals 20 extra HP.</Text>
 		</Row>
 		<Row Tag="TXT_KEY_PROMOTION_KING_THEODORIC">
 			<Text>Heir of Rome</Text>
 		</Row>
 		<Row Tag="TXT_KEY_PROMOTION_KING_THEODORIC_HELP">
-			<Text>[ICON_BULLET]Learns a permanent tactic for each of the following unit lines he defeats, even on defense. Each tactic can be learned only once.[NEWLINE][ICON_BULLET]Heavy infantry – +25% defense against ranged attacks[NEWLINE][ICON_BULLET]Spearmen – +50% against heavy cavalry[NEWLINE][ICON_BULLET]Heavy cavalry – +1 Movement[NEWLINE][ICON_BULLET]Light cavalry – move after attacking[NEWLINE][ICON_BULLET]Archers – ranged attack at 1 tile[NEWLINE][ICON_BULLET]Siege units – +50% when attacking cities[NEWLINE][ICON_BULLET]Scouts – +2 Sight</Text>
+			<Text>Learns a permanent tactic from the first unit of each kind that he defeats, in attack or defense:[NEWLINE][ICON_BULLET][COLOR_POSITIVE_TEXT]Melee or Gunpowder Infantry[ENDCOLOR]: +25% [ICON_STRENGTH] Combat Strength when defending against ranged attacks.[NEWLINE][ICON_BULLET][COLOR_POSITIVE_TEXT]Anti-Mounted Units[ENDCOLOR]: +50% [ICON_STRENGTH] Combat Strength against Heavy Mounted Units.[NEWLINE][ICON_BULLET][COLOR_POSITIVE_TEXT]Heavy Mounted Units[ENDCOLOR]: +1 [ICON_MOVES] Movement.[NEWLINE][ICON_BULLET][COLOR_POSITIVE_TEXT]Hit-and-Run Units[ENDCOLOR]: can move after attacking.[NEWLINE][ICON_BULLET][COLOR_POSITIVE_TEXT]Land Ranged Units[ENDCOLOR]: ranged attack at 1 tile.[NEWLINE][ICON_BULLET][COLOR_POSITIVE_TEXT]Siege Weapons[ENDCOLOR]: +50% [ICON_STRENGTH] Combat Strength when attacking cities.[NEWLINE][ICON_BULLET][COLOR_POSITIVE_TEXT]Scouts and Explorers[ENDCOLOR]: +2 Sight.</Text>
 		</Row>
 		<Row Tag="TXT_KEY_PROMOTION_KING_THEODORIC_TESTUDO">
 			<Text>Testudo</Text>
 		</Row>
 		<Row Tag="TXT_KEY_PROMOTION_KING_THEODORIC_TESTUDO_HELP">
-			<Text>[ICON_BULLET]+25% [ICON_STRENGTH] Combat Strength when defending against ranged attacks.</Text>
+			<Text>+25% [ICON_STRENGTH] Combat Strength when defending against [COLOR_POSITIVE_TEXT]Ranged Attacks[ENDCOLOR].</Text>
 		</Row>
 		<Row Tag="TXT_KEY_PROMOTION_KING_THEODORIC_PHALANX">
 			<Text>Pike Wall</Text>
 		</Row>
 		<Row Tag="TXT_KEY_PROMOTION_KING_THEODORIC_PHALANX_HELP">
-			<Text>[ICON_BULLET]+50% [ICON_STRENGTH] Combat Strength against heavy cavalry.</Text>
+			<Text>+50% [ICON_STRENGTH] Combat Strength against [COLOR_POSITIVE_TEXT]Heavy Mounted Units[ENDCOLOR].</Text>
 		</Row>
 		<Row Tag="TXT_KEY_PROMOTION_KING_THEODORIC_CAVALRY">
 			<Text>Forced March</Text>
 		</Row>
 		<Row Tag="TXT_KEY_PROMOTION_KING_THEODORIC_CAVALRY_HELP">
-			<Text>[ICON_BULLET]+1 [ICON_MOVES] Movement.</Text>
+			<Text>+1 [ICON_MOVES] Movement.</Text>
 		</Row>
 		<Row Tag="TXT_KEY_PROMOTION_KING_THEODORIC_SKIRMISH">
 			<Text>Hit and Run</Text>
 		</Row>
 		<Row Tag="TXT_KEY_PROMOTION_KING_THEODORIC_SKIRMISH_HELP">
-			<Text>[ICON_BULLET]Can move after attacking.</Text>
+			<Text>Can move after attacking.</Text>
 		</Row>
 		<Row Tag="TXT_KEY_PROMOTION_KING_THEODORIC_ARCHERY">
 			<Text>Archery</Text>
 		</Row>
 		<Row Tag="TXT_KEY_PROMOTION_KING_THEODORIC_ARCHERY_HELP">
-			<Text>[ICON_BULLET]Can attack at a range of 1 tile with [ICON_RANGE_STRENGTH] Ranged Strength equal to his [ICON_STRENGTH] Combat Strength.</Text>
+			<Text>Can make ranged attacks at 1 tile. His [ICON_RANGE_STRENGTH] Ranged Strength equals his [ICON_STRENGTH] Combat Strength.</Text>
 		</Row>
 		<Row Tag="TXT_KEY_PROMOTION_KING_THEODORIC_SIEGE">
 			<Text>Siegecraft</Text>
 		</Row>
 		<Row Tag="TXT_KEY_PROMOTION_KING_THEODORIC_SIEGE_HELP">
-			<Text>[ICON_BULLET]+50% [ICON_STRENGTH] Combat Strength when attacking cities.</Text>
+			<Text>+50% [ICON_STRENGTH] Combat Strength when attacking [COLOR_POSITIVE_TEXT]Cities[ENDCOLOR].</Text>
 		</Row>
 		<Row Tag="TXT_KEY_PROMOTION_KING_THEODORIC_SCOUT">
 			<Text>Pathfinding</Text>
 		</Row>
 		<Row Tag="TXT_KEY_PROMOTION_KING_THEODORIC_SCOUT_HELP">
-			<Text>[ICON_BULLET]+2 Sight.</Text>
+			<Text>+2 Sight.</Text>
 		</Row>
 		<Row Tag="TXT_KEY_PROMOTION_KING_ARMINIUS">
-			<Text>Ambush of Teutoburg</Text>
+			<Text>Ambush at Teutoburg</Text>
 		</Row>
 		<Row Tag="TXT_KEY_PROMOTION_KING_ARMINIUS_HELP">
-			<Text>[ICON_BULLET]Concealed in forests and jungles. Ignores their extra movement cost. Hills and river crossings still cost extra.[NEWLINE][ICON_BULLET]The first attack of the turn deals 25 extra damage if launched from a forest or jungle.</Text>
+			<Text>[ICON_BULLET][COLOR_POSITIVE_TEXT]Invisible[ENDCOLOR] in Forest and Jungle.[NEWLINE][ICON_BULLET]Can spot [COLOR_POSITIVE_TEXT]Invisible[ENDCOLOR] units.[NEWLINE][ICON_BULLET]Ignores the movement cost of Forest and Jungle, but not of hills and rivers.[NEWLINE][ICON_BULLET]His first attack each turn deals 25 extra damage if he attacks from Forest or Jungle.</Text>
 		</Row>
 		<Row Tag="TXT_KEY_PROMOTION_KING_ROLLO">
 			<Text>Raiders of the Seine</Text>
 		</Row>
 		<Row Tag="TXT_KEY_PROMOTION_KING_ROLLO_HELP">
-			<Text>[ICON_BULLET]+100 maximum HP.[NEWLINE][ICON_BULLET]+75% [ICON_STRENGTH] Combat Strength when attacking cities.[NEWLINE][ICON_BULLET]Pillaging an improvement or attacking a city also pillages up to 2 other random improvements belonging to that city. Each grants [ICON_GOLD] Gold and restores HP.</Text>
+			<Text>[ICON_BULLET]+100 Max. HP.[NEWLINE][ICON_BULLET]+75% [ICON_STRENGTH] Combat Strength when attacking [COLOR_POSITIVE_TEXT]Cities[ENDCOLOR].[NEWLINE][ICON_BULLET]When he pillages an improvement or attacks a city, he also pillages up to 2 random improvements of that city. Each one grants [ICON_GOLD] Gold and heals 25 HP.</Text>
 		</Row>
 		<Row Tag="TXT_KEY_PROMOTION_KING_ALFRED">
 			<Text>Burhs of Wessex</Text>
 		</Row>
 		<Row Tag="TXT_KEY_PROMOTION_KING_ALFRED_HELP">
-			<Text>[ICON_BULLET]Can make ranged attacks at a range of 1 tile, with [ICON_RANGE_STRENGTH] Ranged Strength equal to his [ICON_STRENGTH] Combat Strength.[NEWLINE][ICON_BULLET]Can build a [COLOR_POSITIVE_TEXT]Burh[ENDCOLOR] at once, also on unowned land and on enemy land, every 5 turns.[NEWLINE][ICON_BULLET]While he stays in a Burh or Citadel, its garrison regains 50 HP per turn. This makes up for the losses outside your borders.</Text>
+			<Text>[ICON_BULLET]Can make ranged attacks at 1 tile. His [ICON_RANGE_STRENGTH] Ranged Strength equals his [ICON_STRENGTH] Combat Strength.[NEWLINE][ICON_BULLET]Can build a [COLOR_POSITIVE_TEXT]Burh[ENDCOLOR] every 5 turns. It is finished at once, even on unowned or enemy land.[NEWLINE][ICON_BULLET]The garrison of a Burh or Citadel heals 50 HP per turn while he stays there.</Text>
 		</Row>
 		<Row Tag="TXT_KEY_PROMOTION_KING_GENSERIC">
 			<Text>Sack of Rome</Text>
 		</Row>
 		<Row Tag="TXT_KEY_PROMOTION_KING_GENSERIC_HELP">
-			<Text>[ICON_BULLET]+100 maximum HP.[NEWLINE][ICON_BULLET]+75% [ICON_STRENGTH] Combat Strength when attacking cities.[NEWLINE][ICON_BULLET]When he damages a city, it enters Resistance and cannot heal for 2 turns. Further hits refresh the duration.[NEWLINE][ICON_BULLET]If your forces capture it during the siege, every military unit of the former owner within 5 tiles of the city takes 30 damage. This can kill units.</Text>
+			<Text>[ICON_BULLET]+100 Max. HP.[NEWLINE][ICON_BULLET]+75% [ICON_STRENGTH] Combat Strength when attacking [COLOR_POSITIVE_TEXT]Cities[ENDCOLOR].[NEWLINE][ICON_BULLET]A city he damages is [COLOR_POSITIVE_TEXT]besieged[ENDCOLOR] for 2 turns: it is in Resistance and cannot heal. Each further hit starts the 2 turns again.[NEWLINE][ICON_BULLET]If you capture a besieged city, with any unit, all military units of its former owner within 5 tiles take 30 damage. This can kill them.</Text>
 		</Row>
 		<Row Tag="TXT_KEY_PROMOTION_KING_MODU">
 			<Text>Whistling Arrows</Text>
 		</Row>
 		<Row Tag="TXT_KEY_PROMOTION_KING_MODU_HELP">
-			<Text>[ICON_BULLET]After each tile he moves, he fires at a random adjacent enemy unit for 50% of his ranged attack damage. These shots do not use up attacks and have no per-turn limit.</Text>
+			<Text>[ICON_BULLET]After every tile he moves, he shoots at a random adjacent enemy unit for 50% of his ranged damage.[NEWLINE][ICON_BULLET]These shots use up no attacks and have no limit per turn.</Text>
 		</Row>
 		<Row Tag="TXT_KEY_PROMOTION_KING_BURH_COOLDOWN">
-			<Text>Burh Finished</Text>
+			<Text>Burh Newly Built</Text>
 		</Row>
 		<Row Tag="TXT_KEY_PROMOTION_KING_BURH_COOLDOWN_HELP">
-			<Text>[ICON_BULLET]Cannot build another Burh until this promotion expires, 5 turns after the last one.</Text>
+			<Text>Cannot build another Burh until this promotion expires, 5 turns after the last one.</Text>
 		</Row>
 		<Row Tag="TXT_KEY_CITY_NAME_OSTROGOTH">
 			<Text>Ostrogoth</Text>
@@ -179,49 +179,49 @@
 			<Text>Viking</Text>
 		</Row>
 		<Row Tag="TXT_KEY_NOTIFICATION_BARBARIAN_KING">
-			<Text>{1_King:textkey} has united the Barbarian tribes and rules them from the city of {2_City:textkey}. Defeat him or take his city, and both are yours.</Text>
+			<Text>{1_King:textkey} has united the Barbarian tribes and rules them from {2_City:textkey}! His tribe will soon march on the cities around him. Defeat him or take his city, and both are yours.</Text>
 		</Row>
 		<Row Tag="TXT_KEY_NOTIFICATION_SUMMARY_BARBARIAN_KING">
 			<Text>A Barbarian King has risen!</Text>
 		</Row>
 		<Row Tag="TXT_KEY_NOTIFICATION_BARBARIAN_RAID">
-			<Text>{1_King:textkey} is leading raiders against {2_City:textkey}! They will pillage the land around the city.</Text>
+			<Text>{1_King:textkey} is leading raiders against {2_City:textkey}! They will pillage the land around the city. If their numbers grow, they will come for the city itself.</Text>
 		</Row>
 		<Row Tag="TXT_KEY_NOTIFICATION_SUMMARY_BARBARIAN_RAID">
 			<Text>Barbarian raiders are coming!</Text>
 		</Row>
 		<Row Tag="TXT_KEY_NOTIFICATION_BARBARIAN_INVASION">
-			<Text>{1_King:textkey} is marching on {2_City:textkey} with his whole tribe! They will burn the city if they take it, and then move on to the next one.</Text>
+			<Text>{1_King:textkey} is marching on {2_City:textkey} with his tribe! If the city falls, they will burn it. Only an original capital or a Holy City is spared, and held. Then they will march on the next one.</Text>
 		</Row>
 		<Row Tag="TXT_KEY_NOTIFICATION_SUMMARY_BARBARIAN_INVASION">
-			<Text>A Barbarian King is invading your lands!</Text>
+			<Text>A Barbarian King is marching on your city!</Text>
 		</Row>
 		<Row Tag="TXT_KEY_NOTIFICATION_BARBARIAN_INVASION_ALLY">
-			<Text>{1_King:textkey} is marching with his whole tribe on {2_City:textkey}, a city-state allied with you!</Text>
+			<Text>{1_King:textkey} is marching on {2_City:textkey} with his tribe! Send help, or you may lose this City-State as your ally.</Text>
 		</Row>
 		<Row Tag="TXT_KEY_NOTIFICATION_SUMMARY_BARBARIAN_INVASION_ALLY">
 			<Text>A Barbarian King is marching on your ally!</Text>
 		</Row>
 		<Row Tag="TXT_KEY_NOTIFICATION_BARBARIAN_CITY_BURNED">
-			<Text>{1_King:textkey} has burned {2_City:textkey} to the ground. Every city that burns makes his tribe stronger for good.</Text>
+			<Text>{1_King:textkey} has burned {2_City:textkey} to the ground! Each city burned gives his tribe +20% [ICON_STRENGTH] Combat Strength and +20 Max. HP for good, up to 5 times.</Text>
 		</Row>
 		<Row Tag="TXT_KEY_NOTIFICATION_SUMMARY_BARBARIAN_CITY_BURNED">
 			<Text>Barbarians have burned a city!</Text>
 		</Row>
 		<Row Tag="TXT_KEY_NOTIFICATION_BARBARIAN_CITY_HELD">
-			<Text>{1_King:textkey} has taken {2_City:textkey} and now trains his troops there. Until the city is freed, his tribe fights its founder with even greater fury.</Text>
+			<Text>{1_King:textkey} has taken {2_City:textkey} and trains his troops there! If this is the original capital of a civilization, his tribe has +50% [ICON_STRENGTH] Combat Strength against that civilization until the city is taken from him.</Text>
 		</Row>
 		<Row Tag="TXT_KEY_NOTIFICATION_SUMMARY_BARBARIAN_CITY_HELD">
 			<Text>Barbarians have occupied a city!</Text>
 		</Row>
 		<Row Tag="TXT_KEY_NOTIFICATION_BARBARIAN_CITY_STATE_HELD">
-			<Text>{1_King:textkey} has taken {2_City:textkey} and now trains his troops there. Whoever frees the city can give it back to the city-state that founded it.</Text>
+			<Text>{1_King:textkey} has taken {2_City:textkey} and trains his troops there! Whoever frees the city can give it back to the City-State that founded it.</Text>
 		</Row>
 		<Row Tag="TXT_KEY_NOTIFICATION_BARBARIAN_KING_SURRENDERED">
-			<Text>You have defeated {1_King:textkey}! He now fights for you, and his city of {2_City:textkey} is yours.</Text>
+			<Text>{1_King:textkey} is beaten and swears loyalty to you! He now fights in your army, and his city of {2_City:textkey} is yours.</Text>
 		</Row>
 		<Row Tag="TXT_KEY_NOTIFICATION_BARBARIAN_KING_CAPTURED">
-			<Text>You have taken the city of {1_King:textkey}, and he now fights for you.</Text>
+			<Text>{1_King:textkey} has lost his city and swears loyalty to you! He now fights in your army.</Text>
 		</Row>
 		<Row Tag="TXT_KEY_NOTIFICATION_SUMMARY_BARBARIAN_KING_CAPTURED">
 			<Text>A Barbarian King has joined you!</Text>

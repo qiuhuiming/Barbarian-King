@@ -5,223 +5,223 @@
 			<Text>蠻族之王</Text>
 		</Row>
 		<Row Tag="TXT_KEY_UNIT_BARBARIAN_KING_STRATEGY">
-			<Text>蠻族之王無法訓練。從第5回合起（標準速度），他會隨蠻族城市一同出現，每位蠻王每局最多出現一次。他的城市訓練出的部隊組成他的部族，由他率領進攻周邊的文明。部族會燒毀攻占的城市，每燒毀一座便永久變強。由蠻族控制時，他的戰鬥力會提升至蠻族已掌握的同類最強單位。擊敗他或攻占他的城市，二者都將歸你所有。歸降或升級後，他的晉升均可繼承。</Text>
+			<Text>蠻族之王無法訓練，只能在戰場上收服。[NEWLINE][NEWLINE][COLOR_UNIT_TEXT]崛起：[ENDCOLOR][NEWLINE][ICON_BULLET]從第5回合起（標準速度），蠻族營地可能變為由蠻王統治的城市。每位蠻王每場遊戲最多出現一次。[NEWLINE][ICON_BULLET]歸降之前，他的戰鬥力會隨蠻族科技提升，與蠻族已掌握的同類最強單位看齊。[NEWLINE][NEWLINE][COLOR_NEGATIVE_TEXT]部族：[ENDCOLOR][NEWLINE][ICON_BULLET]蠻王城市訓練的部隊組成他的部族，隨他出征。攻擊城市時+125%至+300%[ICON_STRENGTH]戰鬥力，視難度而定。[NEWLINE][ICON_BULLET]部族會焚毀攻佔的城市。每焚毀一座，全族永久+20%[ICON_STRENGTH]戰鬥力、+20最大生命值，最多5次。[NEWLINE][ICON_BULLET]原始首都和聖城無法焚毀，部族會將其佔領並就地練兵。佔據某文明的原始首都期間，對該文明+50%[ICON_STRENGTH]戰鬥力。[NEWLINE][NEWLINE][COLOR_POSITIVE_TEXT]收服：[ENDCOLOR][NEWLINE][ICON_BULLET]擊敗蠻王或攻佔他的城市，人與城都歸您所有。他的晉升全部保留，升級後也不會失去。[NEWLINE][NEWLINE][COLOR_MAGENTA]對抗戰術：[ENDCOLOR][NEWLINE][ICON_BULLET]趁早動手。部族兵力逐回合壯大，每焚毀一座城市還會變得更強。[NEWLINE][ICON_BULLET]部族的傷兵只有在蠻王身旁，或在部族城市之中及其相鄰地格，才能回復生命值。別讓他們退回去。[NEWLINE][ICON_BULLET]蠻王出征時，後方只留少數兵力守城。攻下他的城市，他也會隨之歸降。</Text>
 		</Row>
 		<Row Tag="TXT_KEY_UNIT_BARBARIAN_KING_VERCINGETORIX">
-			<Text>維瑟蓋塔里克斯</Text>
+			<Text>[ICON_PIRATE] [COLOR_NEGATIVE_TEXT]維欽托利[ENDCOLOR]</Text>
 		</Row>
 		<Row Tag="TXT_KEY_UNIT_BARBARIAN_KING_VERCINGETORIX_TEXT">
-			<Text>維瑟蓋塔里克斯是阿維爾尼部落的年輕貴族。公元前52年，他聯合高盧大多數部落反抗尤利烏斯·愷撒，下令燒毀城鎮與莊稼以斷絕羅馬軍團的糧草，並在格爾戈維亞擊敗了愷撒。同年，愷撒以內外兩道工事將他圍困在阿萊西亞。援軍解圍失敗後，他為保全族人而獻身投降。他被囚禁六年，公元前46年在愷撒的凱旋式上被遊街示眾，隨後遭到處決。</Text>
+			<Text>維欽托利出身高盧阿維爾尼部的貴族之家。西元前52年，這位年輕人登高一呼，高盧大半部落隨他起兵反抗凱撒。他堅壁清野，焚毀城鎮與莊稼，要讓羅馬軍團斷糧，又在格爾戈維亞城下擊退凱撒。同年，凱撒將他困在山城阿萊西亞，築起內外兩道工事，對內圍城，對外阻援。高盧援軍在外圈工事前潰敗，維欽托利為保全族人，出城請降。他被囚六年，西元前46年在凱撒的凱旋式上被押過羅馬街頭，隨後處死。</Text>
 		</Row>
 		<Row Tag="TXT_KEY_UNIT_BARBARIAN_KING_FRITIGERN">
-			<Text>弗里迪蓋倫</Text>
+			<Text>[ICON_PIRATE] [COLOR_NEGATIVE_TEXT]弗里提根[ENDCOLOR]</Text>
 		</Row>
 		<Row Tag="TXT_KEY_UNIT_BARBARIAN_KING_FRITIGERN_TEXT">
-			<Text>公元376年，匈人將哥特人逼至多瑙河畔，弗里迪蓋倫率領族人渡河進入羅馬帝國。羅馬官員的盤剝與饑荒很快激起了哥特人的反抗。378年8月9日，東羅馬皇帝瓦倫斯不等援軍到達，便在阿德里安堡附近進攻哥特人的營地。激戰之中，哥特騎兵及時趕回，猛擊羅馬軍側翼，一舉決定了戰局。瓦倫斯與三分之二的羅馬軍隊一同戰死。</Text>
+			<Text>西元376年，匈人西進，哥德人被逼到多瑙河邊，弗里提根率族人渡河，入羅馬帝國避難。羅馬軍官任由難民挨餓，又拿狗肉換他們的子女為奴，哥德人忍無可忍，舉兵反叛。378年8月9日，東羅馬皇帝瓦倫斯不等西羅馬援軍到來，便在阿德里安堡城外進攻哥德營地。兩軍酣戰之際，外出的哥德騎兵殺回戰場，直衝羅馬軍側翼。羅馬人一敗塗地，瓦倫斯與三分之二的將士戰死。</Text>
 		</Row>
 		<Row Tag="TXT_KEY_UNIT_BARBARIAN_KING_THEODORIC">
-			<Text>狄奧多里克大帝</Text>
+			<Text>[ICON_PIRATE] [COLOR_NEGATIVE_TEXT]狄奧多里克大帝[ENDCOLOR]</Text>
 		</Row>
 		<Row Tag="TXT_KEY_UNIT_BARBARIAN_KING_THEODORIC_TEXT">
-			<Text>狄奧多里克生於454年，年少時在君士坦丁堡做了十年人質，後來成為東哥特人的國王。488年，東羅馬皇帝芝諾派他前往意大利推翻奧多亞塞。經過四年戰爭，他於493年進入拉文納，並在宴會上殺死了對手。此後他統治意大利33年，保留羅馬的法律與官制，修繕水道和城牆，給這片土地帶來了長久的和平。</Text>
+			<Text>狄奧多里克生於454年，少年時在君士坦丁堡為質十年，後來成為東哥德國王。488年，皇帝芝諾派他進軍義大利，討伐廢黜西羅馬末代皇帝的奧多亞塞。兩軍鏖戰四年，終於議和，約定共治。493年，狄奧多里克進入拉文納，不出數日便在宴席上殺死了對手。以血開場的統治，卻為義大利帶來了三十三年太平：他沿用羅馬的法律與官制，修復水道和城牆。</Text>
 		</Row>
 		<Row Tag="TXT_KEY_UNIT_BARBARIAN_KING_ARMINIUS">
-			<Text>阿米尼烏斯</Text>
+			<Text>[ICON_PIRATE] [COLOR_NEGATIVE_TEXT]阿米尼烏斯[ENDCOLOR]</Text>
 		</Row>
 		<Row Tag="TXT_KEY_UNIT_BARBARIAN_KING_ARMINIUS_TEXT">
-			<Text>阿米尼烏斯是切魯西部落首領之子，曾在羅馬軍中服役，並獲得羅馬公民權與騎士身份。公元9年，他暗中聯合數個日耳曼部落，向總督瓦盧斯謊報遠方發生叛亂。三個羅馬軍團在行軍途中被引入條頓堡森林，連續數日遭到林中伏擊，全軍覆沒。羅馬從此再未能長久統治萊茵河以東。公元21年，阿米尼烏斯被自己的親族殺害。</Text>
+			<Text>阿米尼烏斯是切魯西部落首領之子，曾在羅馬軍中效力，獲授羅馬公民權與騎士身分，深得總督瓦魯斯信任。西元9年，他暗中聯合數個日耳曼部落，謊稱遠方有人作亂，誘使瓦魯斯改道。三個羅馬軍團走進條頓堡森林，在行軍途中連日遭到伏擊，全軍覆沒，瓦魯斯自盡。據說奧古斯都聞訊後哀呼：「瓦魯斯，還我軍團！」此後羅馬再也未能長久控制萊茵河以東。西元21年，阿米尼烏斯死於自己的親族之手。</Text>
 		</Row>
 		<Row Tag="TXT_KEY_UNIT_BARBARIAN_KING_ROLLO">
-			<Text>羅洛</Text>
+			<Text>[ICON_PIRATE] [COLOR_NEGATIVE_TEXT]羅洛[ENDCOLOR]</Text>
 		</Row>
 		<Row Tag="TXT_KEY_UNIT_BARBARIAN_KING_ROLLO_TEXT">
-			<Text>羅洛是維京人的首領，多年來沿塞納河劫掠沿岸城鎮。911年，西法蘭克國王「糊塗王」查理在埃普特河畔聖克萊爾與他議和。羅洛獲得魯昂周圍的土地並受洗，作為交換，他負責守衛河口，抵禦其他維京人。這片「北方人之地」後來成為諾曼第。1066年奪取英格蘭王位的征服者威廉正是他的後裔。</Text>
+			<Text>維京首領羅洛沿塞納河劫掠城鎮多年。911年，西法蘭克國王查爾斯三世在厄普特河畔聖克萊爾與他議和，割讓魯昂一帶的土地。羅洛則接受洗禮，為國王鎮守河口，抵禦其他維京人。傳說受封時他不肯親吻國王的腳，只派一名部下代勞，那人竟把國王的腳高高提起，將查爾斯掀了個四腳朝天。這片「北方人之地」後來得名諾曼第。1066年，羅洛的後裔征服者威廉奪取了英格蘭王位。</Text>
 		</Row>
 		<Row Tag="TXT_KEY_UNIT_BARBARIAN_KING_ALFRED">
-			<Text>阿爾弗雷德大帝</Text>
+			<Text>[ICON_PIRATE] [COLOR_NEGATIVE_TEXT]阿爾弗雷德大帝[ENDCOLOR]</Text>
 		</Row>
 		<Row Tag="TXT_KEY_UNIT_BARBARIAN_KING_ALFRED_TEXT">
-			<Text>871年，阿爾弗雷德成為威塞克斯國王，當時丹麥人正逐一征服英格蘭諸國。878年冬，他在奇彭納姆遭到突襲，躲入阿塞爾內的沼澤，隨後重整軍隊，數月後在愛丁頓擊敗了丹麥首領古思魯姆。為保衛王國，他修建和整修了約三十座設防城鎮，即「堡寨」，使國內任何人到最近的堡寨都不超過一天的行程。他還組織將書籍譯成英語。</Text>
+			<Text>871年阿爾弗雷德即位為威塞克斯國王時，英格蘭諸國正接連淪於丹麥人之手。878年冬，丹麥人奇襲奇彭納姆，他只帶少數隨從逃入阿塞爾內的沼澤。數月之後，他率軍重出，在愛丁頓大敗丹麥首領古思魯姆。為保衛王國，他新建和修繕了約三十座設防城鎮，稱為「堡寨」，境內百姓至多走上一天，便有堡寨可避。他還推動將典籍譯成英語，並親自執筆。</Text>
 		</Row>
 		<Row Tag="TXT_KEY_UNIT_BARBARIAN_KING_GENSERIC">
-			<Text>蓋薩里克</Text>
+			<Text>[ICON_PIRATE] [COLOR_NEGATIVE_TEXT]蓋薩里克[ENDCOLOR]</Text>
 		</Row>
 		<Row Tag="TXT_KEY_UNIT_BARBARIAN_KING_GENSERIC_TEXT">
-			<Text>蓋薩里克於428年成為汪達爾人的國王，次年率領全族從西班牙渡海前往北非。439年，他出其不意奪取迦太基及其港口，他的艦隊從此稱霸西地中海。455年，他在羅馬附近登陸，洗劫羅馬城十四天，並將皇后歐多克西婭和她的女兒們連同財寶一起帶回迦太基。468年，東西羅馬聯合派出龐大艦隊征討他，卻被他的火船摧毀。</Text>
+			<Text>蓋薩里克於428年成為汪達爾國王，次年便舉族渡海，從西班牙遷往北非。439年，他出其不意奪下迦太基及其港口，汪達爾艦隊從此橫行西地中海。455年，他在羅馬附近登陸，將這座城市洗劫了整整十四天，連皇后歐多克西婭和她的女兒們也一併擄走。468年，東西羅馬合派龐大艦隊前來征討。蓋薩里克假意求和，等到風向一轉，便放出火船，將停泊的敵艦燒成一片火海。</Text>
 		</Row>
 		<Row Tag="TXT_KEY_UNIT_BARBARIAN_KING_MODU">
-			<Text>冒頓單于</Text>
+			<Text>[ICON_PIRATE] [COLOR_NEGATIVE_TEXT]冒頓單于[ENDCOLOR]</Text>
 		</Row>
 		<Row Tag="TXT_KEY_UNIT_BARBARIAN_KING_MODU_TEXT">
-			<Text>冒頓於公元前209年建立匈奴帝國。他訓練騎兵追射自己的鳴鏑所指之物。他先射自己的良馬，再射自己的愛妻，凡遲疑者一律處斬。最後他將鳴鏑射向父親頭曼單于，再無一人遲疑。此後他征服草原諸部，並於公元前200年將漢高祖圍困於白登山七日。漢朝從此以和親與歲貢換取和平。</Text>
+			<Text>冒頓造鳴鏑，教部下騎射，下令道：「鳴鏑所射而不悉射者，斬之。」他先射自己的良馬，又射自己的愛妻，左右有不敢射者，立斬。待到鳴鏑射向父親頭曼單于，再無一人遲疑。西元前209年，冒頓自立為單于，此後橫掃草原諸部，建立起強大的匈奴帝國。西元前200年，他以精騎將漢高祖圍困於白登山七日。自此漢朝以宗室女和親，歲奉絮繒酒食，以求邊境安寧。</Text>
 		</Row>
 		<Row Tag="TXT_KEY_UNIT_BARBARIAN_KING_BURH">
-			<Text>堡寨</Text>
+			<Text>[COLOR_YIELD_FOOD]堡寨[ENDCOLOR]</Text>
 		</Row>
 		<Row Tag="TXT_KEY_UNIT_BARBARIAN_KING_BURH_TEXT">
-			<Text>阿爾弗雷德國王與丹麥人交戰時，在威塞克斯各地建立起由設防據點組成的防禦網，即「堡寨」。其中有的是修復了城牆的羅馬舊城，有的則是新築的土木壁壘。守軍由堡寨周邊的土地供養，國王因此能夠率軍出征，而不致使任何地區失去保護。</Text>
+			<Text>丹麥人來去如風，王軍卻無法處處設防。阿爾弗雷德於是在威塞克斯各地廣築堡寨，連點成網。有的利用羅馬舊城，修補殘垣；有的平地而起，夯土立柵。守軍由堡寨周邊的土地出人供養，國王從此可以放心率軍出征，不必擔心後方空虛。</Text>
 		</Row>
 		<Row Tag="TXT_KEY_BUILD_KING_BURH">
 			<Text>修建堡寨</Text>
 		</Row>
 		<Row Tag="TXT_KEY_BUILD_KING_BURH_HELP">
-			<Text>立即建成，也可建在無主之地和敵方領土上。建成後出現一支無法移動的[COLOR_POSITIVE_TEXT]堡寨[ENDCOLOR]守軍。處於境外時，守軍每回合損失50點生命值，阿爾弗雷德駐守時可抵消這一損失。守軍被消滅後，該設施隨之消失。</Text>
+			<Text>立即建成，無主之地和敵方領土上也可修建：一座軍事要塞，由無法移動的[COLOR_POSITIVE_TEXT]堡寨[ENDCOLOR]守軍駐守。[NEWLINE][ICON_BULLET]守軍每回合額外消耗4[ICON_GOLD]金幣維護費。[NEWLINE][ICON_BULLET]處於[COLOR_NEGATIVE_TEXT]境外[ENDCOLOR]時，守軍每回合-50HP。阿爾弗雷德駐守其中即可抵消。[NEWLINE][ICON_BULLET]守軍被消滅後，軍事要塞隨之消失。</Text>
 		</Row>
 		<Row Tag="TXT_KEY_PROMOTION_BARBARIAN_KING">
 			<Text>蠻族之王</Text>
 		</Row>
 		<Row Tag="TXT_KEY_PROMOTION_BARBARIAN_KING_HELP">
-			<Text>[ICON_BULLET]+50%[ICON_STRENGTH]戰鬥力。[NEWLINE][ICON_BULLET]+50最大生命值。[NEWLINE][ICON_BULLET]不會因缺少[ICON_GOLD]金錢而被解散。</Text>
+			<Text>[ICON_BULLET]+50%[ICON_STRENGTH]戰鬥力。[NEWLINE][ICON_BULLET]+50最大生命值。[NEWLINE][ICON_BULLET]升級時基礎[ICON_STRENGTH]戰鬥力不會降低。[NEWLINE][ICON_BULLET]不會因缺少[ICON_GOLD]金幣而被解散。</Text>
 		</Row>
 		<Row Tag="TXT_KEY_PROMOTION_KING_VERCINGETORIX">
 			<Text>遇強則強</Text>
 		</Row>
 		<Row Tag="TXT_KEY_PROMOTION_KING_VERCINGETORIX_HELP">
-			<Text>[ICON_BULLET]獲得周圍2格內所有可見敵方單位基礎[ICON_STRENGTH]戰鬥力之和的10%。</Text>
+			<Text>自身基礎[ICON_STRENGTH]戰鬥力提高，數值為2格內所有可見敵方單位基礎[ICON_STRENGTH]戰鬥力之和的10%。</Text>
 		</Row>
 		<Row Tag="TXT_KEY_PROMOTION_KING_FRITIGERN">
 			<Text>阿德里安堡鐵騎</Text>
 		</Row>
 		<Row Tag="TXT_KEY_PROMOTION_KING_FRITIGERN_HELP">
-			<Text>[ICON_BULLET]+1[ICON_MOVES]移動力。[NEWLINE][ICON_BULLET]每回合可額外攻擊一次，且可攻擊後移動。[NEWLINE][ICON_BULLET]劫掠不消耗[ICON_MOVES]移動力。[NEWLINE][ICON_BULLET]劫掠改良設施時，[ICON_GOLD]金錢收益+100%，額外恢復20點生命值。[NEWLINE][ICON_BULLET]攻擊城市不會失去所有[ICON_MOVES]移動力。</Text>
+			<Text>[ICON_BULLET]+1[ICON_MOVES]移動力。[NEWLINE][ICON_BULLET]每回合+1額外攻擊次數。[NEWLINE][ICON_BULLET]可攻擊後移動。[NEWLINE][ICON_BULLET]攻擊[COLOR_POSITIVE_TEXT]城市[ENDCOLOR]不會失去所有[ICON_MOVES]移動力。[NEWLINE][ICON_BULLET]劫掠不消耗[ICON_MOVES]移動力。[NEWLINE][ICON_BULLET]劫掠改良設施時，[ICON_GOLD]金幣收益+100%，並額外回復20HP。</Text>
 		</Row>
 		<Row Tag="TXT_KEY_PROMOTION_KING_THEODORIC">
-			<Text>羅馬的繼承者</Text>
+			<Text>羅馬繼承者</Text>
 		</Row>
 		<Row Tag="TXT_KEY_PROMOTION_KING_THEODORIC_HELP">
-			<Text>[ICON_BULLET]消滅下列兵種的單位後，永久習得對應戰術。防守時消滅敵軍也可習得，每種戰術只學一次。[NEWLINE][ICON_BULLET]重步兵 – 遠程防禦+25%[NEWLINE][ICON_BULLET]長槍兵 – 對重騎兵+50%戰鬥力[NEWLINE][ICON_BULLET]重騎兵 – 移動力+1[NEWLINE][ICON_BULLET]遊獵系 – 攻擊後可移動[NEWLINE][ICON_BULLET]弓弩兵 – 可進行1格遠程攻擊[NEWLINE][ICON_BULLET]攻城器械 – 攻城戰鬥力+50%[NEWLINE][ICON_BULLET]偵察兵 – 視野+2</Text>
+			<Text>首次消滅下列各類單位時，永久習得對應戰術，進攻、防守均可：[NEWLINE][ICON_BULLET][COLOR_POSITIVE_TEXT]重裝步兵、火藥步兵[ENDCOLOR]：防禦遠程攻擊時+25%[ICON_STRENGTH]戰鬥力。[NEWLINE][ICON_BULLET][COLOR_POSITIVE_TEXT]方陣步兵[ENDCOLOR]：對重裝騎兵+50%[ICON_STRENGTH]戰鬥力。[NEWLINE][ICON_BULLET][COLOR_POSITIVE_TEXT]重裝騎兵[ENDCOLOR]：+1[ICON_MOVES]移動力。[NEWLINE][ICON_BULLET][COLOR_POSITIVE_TEXT]騎射單位[ENDCOLOR]：可攻擊後移動。[NEWLINE][ICON_BULLET][COLOR_POSITIVE_TEXT]陸軍遠程[ENDCOLOR]：可對1格內的目標進行遠程攻擊。[NEWLINE][ICON_BULLET][COLOR_POSITIVE_TEXT]攻城武器[ENDCOLOR]：攻擊城市時+50%[ICON_STRENGTH]戰鬥力。[NEWLINE][ICON_BULLET][COLOR_POSITIVE_TEXT]偵察兵、探險家[ENDCOLOR]：+2視野。</Text>
 		</Row>
 		<Row Tag="TXT_KEY_PROMOTION_KING_THEODORIC_TESTUDO">
 			<Text>龜甲陣</Text>
 		</Row>
 		<Row Tag="TXT_KEY_PROMOTION_KING_THEODORIC_TESTUDO_HELP">
-			<Text>[ICON_BULLET]防禦遠程攻擊時+25%[ICON_STRENGTH]戰鬥力。</Text>
+			<Text>防禦[COLOR_POSITIVE_TEXT]遠程攻擊[ENDCOLOR]時+25%[ICON_STRENGTH]戰鬥力。</Text>
 		</Row>
 		<Row Tag="TXT_KEY_PROMOTION_KING_THEODORIC_PHALANX">
 			<Text>長槍陣</Text>
 		</Row>
 		<Row Tag="TXT_KEY_PROMOTION_KING_THEODORIC_PHALANX_HELP">
-			<Text>[ICON_BULLET]對重騎兵+50%[ICON_STRENGTH]戰鬥力。</Text>
+			<Text>對[COLOR_POSITIVE_TEXT]重裝騎兵[ENDCOLOR]+50%[ICON_STRENGTH]戰鬥力。</Text>
 		</Row>
 		<Row Tag="TXT_KEY_PROMOTION_KING_THEODORIC_CAVALRY">
 			<Text>疾行</Text>
 		</Row>
 		<Row Tag="TXT_KEY_PROMOTION_KING_THEODORIC_CAVALRY_HELP">
-			<Text>[ICON_BULLET]+1[ICON_MOVES]移動力。</Text>
+			<Text>+1[ICON_MOVES]移動力。</Text>
 		</Row>
 		<Row Tag="TXT_KEY_PROMOTION_KING_THEODORIC_SKIRMISH">
 			<Text>游擊</Text>
 		</Row>
 		<Row Tag="TXT_KEY_PROMOTION_KING_THEODORIC_SKIRMISH_HELP">
-			<Text>[ICON_BULLET]攻擊後可繼續移動。</Text>
+			<Text>可攻擊後移動。</Text>
 		</Row>
 		<Row Tag="TXT_KEY_PROMOTION_KING_THEODORIC_ARCHERY">
 			<Text>弓術</Text>
 		</Row>
 		<Row Tag="TXT_KEY_PROMOTION_KING_THEODORIC_ARCHERY_HELP">
-			<Text>[ICON_BULLET]可對1格內的目標進行遠程攻擊，[ICON_RANGE_STRENGTH]遠程戰鬥力等同於自身[ICON_STRENGTH]戰鬥力。</Text>
+			<Text>可對1格內的目標進行遠程攻擊，[ICON_RANGE_STRENGTH]遠程戰鬥力等同於自身[ICON_STRENGTH]戰鬥力。</Text>
 		</Row>
 		<Row Tag="TXT_KEY_PROMOTION_KING_THEODORIC_SIEGE">
 			<Text>攻城術</Text>
 		</Row>
 		<Row Tag="TXT_KEY_PROMOTION_KING_THEODORIC_SIEGE_HELP">
-			<Text>[ICON_BULLET]攻擊城市時+50%[ICON_STRENGTH]戰鬥力。</Text>
+			<Text>攻擊[COLOR_POSITIVE_TEXT]城市[ENDCOLOR]時+50%[ICON_STRENGTH]戰鬥力。</Text>
 		</Row>
 		<Row Tag="TXT_KEY_PROMOTION_KING_THEODORIC_SCOUT">
 			<Text>探路</Text>
 		</Row>
 		<Row Tag="TXT_KEY_PROMOTION_KING_THEODORIC_SCOUT_HELP">
-			<Text>[ICON_BULLET]+2視野。</Text>
+			<Text>+2視野。</Text>
 		</Row>
 		<Row Tag="TXT_KEY_PROMOTION_KING_ARMINIUS">
 			<Text>條頓堡伏擊</Text>
 		</Row>
 		<Row Tag="TXT_KEY_PROMOTION_KING_ARMINIUS_HELP">
-			<Text>[ICON_BULLET]在森林和叢林中隱身，移動時忽略林地的額外消耗。丘陵和過河的消耗不變。[NEWLINE][ICON_BULLET]每回合首次攻擊若從森林或叢林發動，額外造成25點固定傷害。</Text>
+			<Text>[ICON_BULLET]在森林和叢林中[COLOR_POSITIVE_TEXT]隱形[ENDCOLOR]。[NEWLINE][ICON_BULLET]能夠發現[COLOR_POSITIVE_TEXT]隱形[ENDCOLOR]單位。[NEWLINE][ICON_BULLET]移動時忽略森林和叢林的額外消耗，丘陵與河流的消耗不變。[NEWLINE][ICON_BULLET]每回合首次攻擊若從森林或叢林中發起，額外造成25點固定傷害。</Text>
 		</Row>
 		<Row Tag="TXT_KEY_PROMOTION_KING_ROLLO">
 			<Text>塞納河劫掠者</Text>
 		</Row>
 		<Row Tag="TXT_KEY_PROMOTION_KING_ROLLO_HELP">
-			<Text>[ICON_BULLET]+100最大生命值。[NEWLINE][ICON_BULLET]攻擊城市+75%[ICON_STRENGTH]戰鬥力。[NEWLINE][ICON_BULLET]劫掠改良設施或攻擊城市時，額外隨機劫掠該城至多2處改良設施。每處均可獲得[ICON_GOLD]金錢並恢復生命值。</Text>
+			<Text>[ICON_BULLET]+100最大生命值。[NEWLINE][ICON_BULLET]攻擊[COLOR_POSITIVE_TEXT]城市[ENDCOLOR]時+75%[ICON_STRENGTH]戰鬥力。[NEWLINE][ICON_BULLET]劫掠改良設施或攻擊城市時，再隨機劫掠該城至多2處改良設施，每處均可獲得[ICON_GOLD]金幣並回復25HP。</Text>
 		</Row>
 		<Row Tag="TXT_KEY_PROMOTION_KING_ALFRED">
 			<Text>威塞克斯堡寨</Text>
 		</Row>
 		<Row Tag="TXT_KEY_PROMOTION_KING_ALFRED_HELP">
-			<Text>[ICON_BULLET]可對1格內的目標進行遠程攻擊，[ICON_RANGE_STRENGTH]遠程戰鬥力等同於自身[ICON_STRENGTH]戰鬥力。[NEWLINE][ICON_BULLET]每5回合可立即建成一座[COLOR_POSITIVE_TEXT]堡寨[ENDCOLOR]，也可建在無主之地和敵方領土上。[NEWLINE][ICON_BULLET]駐守堡寨或軍事要塞時，其守軍每回合恢復50點生命值，可抵消境外的損失。</Text>
+			<Text>[ICON_BULLET]可對1格內的目標進行遠程攻擊，[ICON_RANGE_STRENGTH]遠程戰鬥力等同於自身[ICON_STRENGTH]戰鬥力。[NEWLINE][ICON_BULLET]每5回合可修建一座[COLOR_POSITIVE_TEXT]堡寨[ENDCOLOR]，立即建成，無主之地和敵方領土上也可修建。[NEWLINE][ICON_BULLET]駐守堡寨或軍事要塞時，其守軍每回合回復50HP。</Text>
 		</Row>
 		<Row Tag="TXT_KEY_PROMOTION_KING_GENSERIC">
 			<Text>洗劫羅馬</Text>
 		</Row>
 		<Row Tag="TXT_KEY_PROMOTION_KING_GENSERIC_HELP">
-			<Text>[ICON_BULLET]+100最大生命值。[NEWLINE][ICON_BULLET]攻擊城市+75%[ICON_STRENGTH]戰鬥力。[NEWLINE][ICON_BULLET]對城市造成傷害後，該城陷入抵抗且無法恢復生命值，持續2回合。再次命中刷新持續時間。[NEWLINE][ICON_BULLET]期間己方任意單位攻佔該城，城中心5格內原城主的所有軍事單位受到30點固定傷害，可致死。</Text>
+			<Text>[ICON_BULLET]+100最大生命值。[NEWLINE][ICON_BULLET]攻擊[COLOR_POSITIVE_TEXT]城市[ENDCOLOR]時+75%[ICON_STRENGTH]戰鬥力。[NEWLINE][ICON_BULLET]對城市造成傷害後，使其[COLOR_POSITIVE_TEXT]被圍[ENDCOLOR]2回合：陷入抵抗，且無法回復生命值。再次命中則重新計時。[NEWLINE][ICON_BULLET]被圍期間，己方任意單位攻佔該城，5格內原城主的所有軍事單位受到30點固定傷害，可致死。</Text>
 		</Row>
 		<Row Tag="TXT_KEY_PROMOTION_KING_MODU">
 			<Text>鳴鏑</Text>
 		</Row>
 		<Row Tag="TXT_KEY_PROMOTION_KING_MODU_HELP">
-			<Text>[ICON_BULLET]每移動一格，隨機射擊一個相鄰敵方單位，造成遠程攻擊傷害的50%。不消耗攻擊次數，每回合不限次數。</Text>
+			<Text>[ICON_BULLET]每移動一格，便隨機射擊一個相鄰敵方單位，造成遠程攻擊傷害的50%。[NEWLINE][ICON_BULLET]不消耗攻擊次數，每回合次數不限。</Text>
 		</Row>
 		<Row Tag="TXT_KEY_PROMOTION_KING_BURH_COOLDOWN">
-			<Text>堡寨已建成</Text>
+			<Text>堡寨初成</Text>
 		</Row>
 		<Row Tag="TXT_KEY_PROMOTION_KING_BURH_COOLDOWN_HELP">
-			<Text>[ICON_BULLET]修建堡寨後5回合內無法再次修建，此晉升消失後方可修建。</Text>
+			<Text>暫時無法再建堡寨。此晉升在建成5回合後消失。</Text>
 		</Row>
 		<Row Tag="TXT_KEY_CITY_NAME_OSTROGOTH">
-			<Text>東哥特</Text>
+			<Text>東哥德</Text>
 		</Row>
 		<Row Tag="TXT_KEY_CITY_NAME_CHERUSCI">
-			<Text>日耳曼</Text>
+			<Text>切魯西</Text>
 		</Row>
 		<Row Tag="TXT_KEY_CITY_NAME_VIKING">
 			<Text>維京</Text>
 		</Row>
 		<Row Tag="TXT_KEY_NOTIFICATION_BARBARIAN_KING">
-			<Text>{1_King:textkey}統一了蠻族各部，並在{2_City:textkey}城稱王。擊敗他或攻占他的城市，二者都將歸你所有。</Text>
+			<Text>{1_King:textkey}統一蠻族各部，在{2_City:textkey}稱王！他的部族很快就會殺向周邊的城市。擊敗他或攻佔他的城市，人與城都歸您所有。</Text>
 		</Row>
 		<Row Tag="TXT_KEY_NOTIFICATION_SUMMARY_BARBARIAN_KING">
 			<Text>蠻族之王崛起！</Text>
 		</Row>
 		<Row Tag="TXT_KEY_NOTIFICATION_BARBARIAN_RAID">
-			<Text>{1_King:textkey}率領劫掠者，正向{2_City:textkey}進發！他們會劫掠城市周邊的土地。</Text>
+			<Text>{1_King:textkey}率眾劫掠，直奔{2_City:textkey}而來！他們會洗劫城外的土地，一旦兵力壯大，便會轉而攻城。</Text>
 		</Row>
 		<Row Tag="TXT_KEY_NOTIFICATION_SUMMARY_BARBARIAN_RAID">
-			<Text>蠻族來襲！</Text>
+			<Text>蠻族前來劫掠！</Text>
 		</Row>
 		<Row Tag="TXT_KEY_NOTIFICATION_BARBARIAN_INVASION">
-			<Text>{1_King:textkey}率領整個部族向{2_City:textkey}進軍！一旦破城，他們會將其燒毀，再進攻下一座城市。</Text>
+			<Text>{1_King:textkey}率部族大軍殺向{2_City:textkey}！城破之日，便是焚城之時，唯有原始首都和聖城會被佔據。隨後，他們將撲向下一座城市。</Text>
 		</Row>
 		<Row Tag="TXT_KEY_NOTIFICATION_SUMMARY_BARBARIAN_INVASION">
-			<Text>蠻族之王大舉入侵！</Text>
+			<Text>蠻族之王大軍壓境！</Text>
 		</Row>
 		<Row Tag="TXT_KEY_NOTIFICATION_BARBARIAN_INVASION_ALLY">
-			<Text>{1_King:textkey}率領整個部族向你的盟友城邦{2_City:textkey}進軍！</Text>
+			<Text>{1_King:textkey}率部族大軍殺向您的盟友{2_City:textkey}！若不馳援，您可能會失去這個城邦盟友。</Text>
 		</Row>
 		<Row Tag="TXT_KEY_NOTIFICATION_SUMMARY_BARBARIAN_INVASION_ALLY">
-			<Text>蠻族之王正向你的盟友進軍！</Text>
+			<Text>蠻族之王殺向您的盟友！</Text>
 		</Row>
 		<Row Tag="TXT_KEY_NOTIFICATION_BARBARIAN_CITY_BURNED">
-			<Text>{1_King:textkey}將{2_City:textkey}夷為平地。每燒毀一座城市，他的部族便永久變強。</Text>
+			<Text>{1_King:textkey}一把大火，將{2_City:textkey}化為焦土！每焚毀一座城市，他的部族永久+20%[ICON_STRENGTH]戰鬥力、+20最大生命值，最多5次。</Text>
 		</Row>
 		<Row Tag="TXT_KEY_NOTIFICATION_SUMMARY_BARBARIAN_CITY_BURNED">
-			<Text>蠻族燒毀了一座城市！</Text>
+			<Text>蠻族焚毀了一座城市！</Text>
 		</Row>
 		<Row Tag="TXT_KEY_NOTIFICATION_BARBARIAN_CITY_HELD">
-			<Text>{1_King:textkey}占領了{2_City:textkey}，並在城中訓練部隊。在這座城市收復之前，他的部族對其建立者的攻勢會更加兇猛。</Text>
+			<Text>{1_King:textkey}佔領了{2_City:textkey}，並在城中練兵！若此城是某文明的原始首都，在它被奪回之前，他的部族對該文明+50%[ICON_STRENGTH]戰鬥力。</Text>
 		</Row>
 		<Row Tag="TXT_KEY_NOTIFICATION_SUMMARY_BARBARIAN_CITY_HELD">
-			<Text>蠻族占領了一座城市！</Text>
+			<Text>蠻族佔領了一座城市！</Text>
 		</Row>
 		<Row Tag="TXT_KEY_NOTIFICATION_BARBARIAN_CITY_STATE_HELD">
-			<Text>{1_King:textkey}佔領了{2_City:textkey}，並在城中訓練部隊。收復這座城市的文明可以將它歸還給建立它的城邦。</Text>
+			<Text>{1_King:textkey}佔領了{2_City:textkey}，並在城中練兵！收復此城的文明可以將它歸還給原來的城邦。</Text>
 		</Row>
 		<Row Tag="TXT_KEY_NOTIFICATION_BARBARIAN_KING_SURRENDERED">
-			<Text>你擊敗了{1_King:textkey}！他從此為你而戰，他的城市{2_City:textkey}也歸你所有。</Text>
+			<Text>{1_King:textkey}兵敗歸降，向您宣誓效忠！他從此為您而戰，他的城市{2_City:textkey}也歸您所有。</Text>
 		</Row>
 		<Row Tag="TXT_KEY_NOTIFICATION_BARBARIAN_KING_CAPTURED">
-			<Text>你攻占了{1_King:textkey}的城市，他從此為你而戰。</Text>
+			<Text>{1_King:textkey}失去了自己的城市，向您宣誓效忠！他從此為您而戰。</Text>
 		</Row>
 		<Row Tag="TXT_KEY_NOTIFICATION_SUMMARY_BARBARIAN_KING_CAPTURED">
 			<Text>蠻族之王歸降！</Text>
