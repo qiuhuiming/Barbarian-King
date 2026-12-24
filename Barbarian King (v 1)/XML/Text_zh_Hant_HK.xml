@@ -161,7 +161,7 @@
 			<Text>鳴鏑</Text>
 		</Row>
 		<Row Tag="TXT_KEY_PROMOTION_KING_MODU_HELP">
-			<Text>[ICON_BULLET]+50%[ICON_STRENGTH]戰鬥力，遠程攻擊同樣有效。[NEWLINE][ICON_BULLET]每移動一格，隨機射擊一個相鄰敵方單位，造成遠程攻擊傷害的50%。不消耗攻擊次數，每回合不限次數。</Text>
+			<Text>[ICON_BULLET]+30%[ICON_STRENGTH]戰鬥力，遠程攻擊同樣有效。[NEWLINE][ICON_BULLET]每移動一格，隨機射擊一個相鄰敵方單位，造成遠程攻擊傷害的50%。不消耗攻擊次數，每回合不限次數。</Text>
 		</Row>
 		<Row Tag="TXT_KEY_PROMOTION_KING_BURH_COOLDOWN">
 			<Text>堡寨已建成</Text>

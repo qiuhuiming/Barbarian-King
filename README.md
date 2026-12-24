@@ -24,7 +24,7 @@ All of them have the promotion *Barbarian King*: +50% Combat Strength and +50 HP
 | Rollo of the Vikings | Trireme | *Raiders of the Seine* +100 HP and +75% against cities. Pillaging an improvement or attacking a city raids up to 2 more improvements of that city. Each grants Gold and healing. |
 | Alfred the Great of the Saxons | Swordsman | *Burhs of Wessex*: ranged attacks at 1 tile. Builds a fort with a garrison at once, even outside your borders, every 5 turns. |
 | Genseric of the Vandals | Trireme | *Sack of Rome* +100 HP and +75% against cities. Damaging a city forces 2 turns of Resistance and prevents healing. Further hits reset the timer. If his side captures it during the siege, all military units of the former owner within 5 tiles take 30 damage. |
-| Modu Chanyu of the Xiongnu | Chariot Archer | *Whistling Arrows* +50% Combat Strength, also for his ranged attacks, and 6 Movement at the start. Fires at a random adjacent enemy after every tile moved, dealing 50% of ranged attack damage. No turn limit or attack cost. |
+| Modu Chanyu of the Xiongnu | Chariot Archer | *Whistling Arrows* +30% Combat Strength, also for his ranged attacks, and 6 Movement at the start. Fires at a random adjacent enemy after every tile moved, dealing 50% of ranged attack damage. No turn limit or attack cost. |
 
 ### Theodoric's tactics
 
@@ -117,7 +117,7 @@ python -m civ5_mod_builder --from "Barbarian King (v 1)/Barbarian King (v 1).civ
 | 维京 · 罗洛 | 三列桨战船 | **塞纳河劫掠者** 最大生命值+100，攻城战斗力+75%。劫掠改良设施或攻击城市时，额外随机劫掠该城至多2处改良设施，每处均可获得金钱并回血。 |
 | 撒克逊 · 阿尔弗雷德大帝 | 剑士 | **威塞克斯堡寨**：可对1格内的目标进行远程攻击；每5回合可立即建成一座带守军的堡寨，境外也可修建。 |
 | 汪达尔 · 盖萨里克 | 三列桨战船 | **洗劫罗马** 最大生命值+100，攻城战斗力+75%。对城市造成伤害后，该城陷入抵抗且无法回血，持续2回合，重复命中刷新时长。期间己方攻占该城，城中心5格内原城主的所有军事单位受到30点固定伤害，可致死。 |
-| 匈奴 · 冒顿单于 | 战车射手 | **鸣镝** +50%战斗力，远程攻击同样有效；初始移动力为6。每移动一格，随机射击一个相邻敌方单位，造成远程攻击伤害的50%。不消耗攻击次数，每回合不限次数。 |
+| 匈奴 · 冒顿单于 | 战车射手 | **鸣镝** +30%战斗力，远程攻击同样有效；初始移动力为6。每移动一格，随机射击一个相邻敌方单位，造成远程攻击伤害的50%。不消耗攻击次数，每回合不限次数。 |
 
 #### 狄奥多里克的七种战术
 

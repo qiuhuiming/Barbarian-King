@@ -120,8 +120,8 @@ UPDATE UnitPromotions SET RemoveAfterXTurns = 5 WHERE Type = 'PROMOTION_KING_BUR
 UPDATE UnitPromotions SET MaxHitPointsChange = 100, CityAttack = 75, CityAttackSiegeTurns = 2, SiegeCaptureRadius = 5, SiegeCaptureDamage = 30
 WHERE Type = 'PROMOTION_KING_GENSERIC';
 -- Modu shoots while he rides. CombatPercent makes him stronger than the other kings, hand to hand and with every arrow: it adds to the
--- 50 of all kings above, so 50 here means 36 and 20 instead of 27 and 15 at the start. Change this number to tune him.
-UPDATE UnitPromotions SET MoveShotDamagePercent = 50, CombatPercent = 50 WHERE Type = 'PROMOTION_KING_MODU';
+-- 50 of all kings above, so 30 here means 32 and 18 instead of 27 and 15 at the start. Change this number to tune him.
+UPDATE UnitPromotions SET MoveShotDamagePercent = 50, CombatPercent = 30 WHERE Type = 'PROMOTION_KING_MODU';
 
 -- ==================== The kings ====================
 -- One row per king. Icon is his column in the sheets above. BaseUnit gives him his strength, movement, promotions and upgrades, and SoundsLike

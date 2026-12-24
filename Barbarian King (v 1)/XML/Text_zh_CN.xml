@@ -161,7 +161,7 @@
 			<Text>鸣镝</Text>
 		</Row>
 		<Row Tag="TXT_KEY_PROMOTION_KING_MODU_HELP">
-			<Text>[ICON_BULLET]+50%[ICON_STRENGTH]战斗力，远程攻击同样有效。[NEWLINE][ICON_BULLET]每移动一格，随机射击一个相邻敌方单位，造成远程攻击伤害的50%。不消耗攻击次数，每回合不限次数。</Text>
+			<Text>[ICON_BULLET]+30%[ICON_STRENGTH]战斗力，远程攻击同样有效。[NEWLINE][ICON_BULLET]每移动一格，随机射击一个相邻敌方单位，造成远程攻击伤害的50%。不消耗攻击次数，每回合不限次数。</Text>
 		</Row>
 		<Row Tag="TXT_KEY_PROMOTION_KING_BURH_COOLDOWN">
 			<Text>堡寨已建成</Text>
