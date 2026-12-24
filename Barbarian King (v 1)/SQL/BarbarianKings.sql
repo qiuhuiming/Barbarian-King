@@ -128,14 +128,14 @@ UPDATE UnitPromotions SET MoveShotDamagePercent = 50 WHERE Type = 'PROMOTION_KIN
 -- Art supplies the formation, guards and strategic icon. Size scales the king relative to his animation rig.
 CREATE TABLE BarbarianKingSetup(Icon INTEGER, King TEXT, BaseUnit TEXT, SoundsLike TEXT, LandWeight INTEGER, SeaWeight INTEGER, CityName TEXT, Art TEXT, Size REAL, Guards INTEGER);
 INSERT INTO BarbarianKingSetup(Icon, King, BaseUnit, SoundsLike, LandWeight, SeaWeight, CityName, Art, Size, Guards) VALUES
-(0, 'VERCINGETORIX', 'UNIT_SWORDSMAN',      'UNIT_SWORDSMAN',        100,  50, 'TXT_KEY_CITY_NAME_GAUL',      'ART_DEF_UNIT_U_CELT_PICTISH_WARRIOR',   1.33,  9),
-(1, 'FRITIGERN',     'UNIT_HORSEMAN',       'UNIT_HORSEMAN',         100,  50, 'TXT_KEY_CITY_NAME_VISIGOTH',  'ART_DEF_UNIT_U_GREEK_COMPANIONCAVALRY', 1.33,  4),
-(2, 'THEODORIC',     'UNIT_SWORDSMAN',      'UNIT_SWORDSMAN',        100,  50, 'TXT_KEY_CITY_NAME_OSTROGOTH', 'ART_DEF_UNIT_U_ROMAN_LEGION',           1.33, 11),
-(3, 'ARMINIUS',      'UNIT_HORSEMAN',       'UNIT_HORSEMAN',         100,  50, 'TXT_KEY_CITY_NAME_CHERUSCI',  'ART_DEF_UNIT_U_BYZANTIUM_CATAPHRACT',   1.33,  4),
+(0, 'VERCINGETORIX', 'UNIT_SWORDSMAN',      'UNIT_SWORDSMAN',        100,  50, 'TXT_KEY_CITY_NAME_GAUL',      'ART_DEF_UNIT_U_CELT_PICTISH_WARRIOR',   1.24,  9),
+(1, 'FRITIGERN',     'UNIT_HORSEMAN',       'UNIT_HORSEMAN',         100,  50, 'TXT_KEY_CITY_NAME_VISIGOTH',  'ART_DEF_UNIT_U_GREEK_COMPANIONCAVALRY', 1.14,  4),
+(2, 'THEODORIC',     'UNIT_SWORDSMAN',      'UNIT_SWORDSMAN',        100,  50, 'TXT_KEY_CITY_NAME_OSTROGOTH', 'ART_DEF_UNIT_U_ROMAN_LEGION',           1.18, 11),
+(3, 'ARMINIUS',      'UNIT_HORSEMAN',       'UNIT_HORSEMAN',         100,  50, 'TXT_KEY_CITY_NAME_CHERUSCI',  'ART_DEF_UNIT_U_BYZANTIUM_CATAPHRACT',   1.14,  4),
 (4, 'ROLLO',         'UNIT_TRIREME',        'UNIT_TRIREME',            0, 100, 'TXT_KEY_CITY_NAME_VIKING',    'ART_DEF_UNIT_DANISH_DRAGONSHIP',        1.2,   0),
-(5, 'ALFRED',        'UNIT_SWORDSMAN',      'UNIT_SWORDSMAN',        100,  50, 'TXT_KEY_CITY_NAME_SAXON',     'ART_DEF_UNIT_U_SAXON_HUSCARL',          1.33,  4),
+(5, 'ALFRED',        'UNIT_SWORDSMAN',      'UNIT_SWORDSMAN',        100,  50, 'TXT_KEY_CITY_NAME_SAXON',     'ART_DEF_UNIT_U_SAXON_HUSCARL',          1.18,  4),
 (6, 'GENSERIC',      'UNIT_TRIREME',        'UNIT_TRIREME',            0, 100, 'TXT_KEY_CITY_NAME_VANDAL',    'ART_DEF_UNIT_U_CARTHAGE_QUINQUEREME',   1.2,   0),
-(7, 'MODU',          'UNIT_CHARIOT_ARCHER', 'UNIT_HUN_HORSE_ARCHER', 100,  50, 'TXT_KEY_CITY_NAME_HSUNGNU',   'ART_DEF_UNIT_U_HUNS_HORSE_ARCHER',      1.33,  4);
+(7, 'MODU',          'UNIT_CHARIOT_ARCHER', 'UNIT_HUN_HORSE_ARCHER', 100,  50, 'TXT_KEY_CITY_NAME_HSUNGNU',   'ART_DEF_UNIT_U_HUNS_HORSE_ARCHER',      1.15,  4);
 
 -- All kings share one class. It cannot be trained. Super Power has told barbarians which classes are not for them before
 -- this mod loads, so the kings add themselves to that list.
