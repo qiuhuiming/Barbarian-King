@@ -193,6 +193,9 @@
 		<Row Tag="TXT_KEY_NOTIFICATION_BARBARIAN_INVASION">
 			<Text>{1_King:textkey}率部族大军杀向{2_City:textkey}！城破之日，便是焚城之时，唯有原始首都和圣城会被占据。随后，他们将扑向下一座城市。</Text>
 		</Row>
+		<Row Tag="TXT_KEY_NOTIFICATION_BARBARIAN_INVASION_KEEP">
+			<Text>{1_King:textkey}率领整个部族向{2_City:textkey}进军！一旦破城，他们会将其占据，再进攻下一座城市。</Text>
+		</Row>
 		<Row Tag="TXT_KEY_NOTIFICATION_SUMMARY_BARBARIAN_INVASION">
 			<Text>蛮族之王大军压境！</Text>
 		</Row>
@@ -211,6 +214,9 @@
 		<Row Tag="TXT_KEY_NOTIFICATION_BARBARIAN_CITY_HELD">
 			<Text>{1_King:textkey}占领了{2_City:textkey}，并在城中练兵！若此城是某文明的原始首都，在它被夺回之前，他的部族对该文明+50%[ICON_STRENGTH]战斗力。</Text>
 		</Row>
+		<Row Tag="TXT_KEY_NOTIFICATION_BARBARIAN_CITY_KEPT">
+			<Text>{1_King:textkey}占领了{2_City:textkey}，并在城中训练部队。他每占据一座城市，部族便更强一分；击败他的人将接收所有这些城市。</Text>
+		</Row>
 		<Row Tag="TXT_KEY_NOTIFICATION_SUMMARY_BARBARIAN_CITY_HELD">
 			<Text>蛮族占领了一座城市！</Text>
 		</Row>
@@ -223,8 +229,18 @@
 		<Row Tag="TXT_KEY_NOTIFICATION_BARBARIAN_KING_CAPTURED">
 			<Text>{1_King:textkey}失去了自己的城市，向你宣誓效忠！他从此为你而战。</Text>
 		</Row>
+		<Row Tag="TXT_KEY_NOTIFICATION_BARBARIAN_EMPIRE_SURRENDERED">
+			<Text>你击败了{1_King:textkey}！他从此为你而战，他的整个帝国也归你所有：{2_City:textkey}，以及他攻占的另外{3_Num}座城市。</Text>
+		</Row>
+		<Row Tag="TXT_KEY_NOTIFICATION_BARBARIAN_EMPIRE_CAPTURED">
+			<Text>你攻占了{1_King:textkey}的城市。他从此为你而战，帝国的其余城市也归你所有，共{2_Num}座。</Text>
+		</Row>
 		<Row Tag="TXT_KEY_NOTIFICATION_SUMMARY_BARBARIAN_KING_CAPTURED">
 			<Text>蛮族之王归降！</Text>
 		</Row>
+		<!-- The game's own help text of the option Raging Barbarians -->
+		<Replace Tag="TXT_KEY_GAME_OPTION_RAGING_BARBARIANS_HELP">
+			<Text>蛮族营地会更早、更快地出兵。蛮王会占据攻下的城市，而不再将其焚毁；击败蛮王者将接收他的整个帝国。</Text>
+		</Replace>
 	</Language_zh_CN>
 </GameData>

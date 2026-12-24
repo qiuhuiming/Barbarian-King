@@ -193,6 +193,9 @@
 		<Row Tag="TXT_KEY_NOTIFICATION_BARBARIAN_INVASION">
 			<Text>{1_King:textkey} is marching on {2_City:textkey} with his tribe! If the city falls, they will burn it. Only an original capital or a Holy City is spared, and held. Then they will march on the next one.</Text>
 		</Row>
+		<Row Tag="TXT_KEY_NOTIFICATION_BARBARIAN_INVASION_KEEP">
+			<Text>{1_King:textkey} is marching on {2_City:textkey} with his whole tribe! They will keep the city if they take it, and then move on to the next one.</Text>
+		</Row>
 		<Row Tag="TXT_KEY_NOTIFICATION_SUMMARY_BARBARIAN_INVASION">
 			<Text>A Barbarian King is marching on your city!</Text>
 		</Row>
@@ -211,6 +214,9 @@
 		<Row Tag="TXT_KEY_NOTIFICATION_BARBARIAN_CITY_HELD">
 			<Text>{1_King:textkey} has taken {2_City:textkey} and trains his troops there! If this is the original capital of a civilization, his tribe has +50% [ICON_STRENGTH] Combat Strength against that civilization until the city is taken from him.</Text>
 		</Row>
+		<Row Tag="TXT_KEY_NOTIFICATION_BARBARIAN_CITY_KEPT">
+			<Text>{1_King:textkey} has taken {2_City:textkey} and now trains his troops there. Every city that he holds makes his tribe stronger. Whoever defeats him gets them all.</Text>
+		</Row>
 		<Row Tag="TXT_KEY_NOTIFICATION_SUMMARY_BARBARIAN_CITY_HELD">
 			<Text>Barbarians have occupied a city!</Text>
 		</Row>
@@ -223,8 +229,18 @@
 		<Row Tag="TXT_KEY_NOTIFICATION_BARBARIAN_KING_CAPTURED">
 			<Text>{1_King:textkey} has lost his city and swears loyalty to you! He now fights in your army.</Text>
 		</Row>
+		<Row Tag="TXT_KEY_NOTIFICATION_BARBARIAN_EMPIRE_SURRENDERED">
+			<Text>You have defeated {1_King:textkey}! He now fights for you, and his whole empire is yours: {2_City:textkey}, and {3_Num} more that he had captured.</Text>
+		</Row>
+		<Row Tag="TXT_KEY_NOTIFICATION_BARBARIAN_EMPIRE_CAPTURED">
+			<Text>You have taken the city of {1_King:textkey}. He now fights for you, and the rest of his empire is yours as well. Cities that he had captured: {2_Num}.</Text>
+		</Row>
 		<Row Tag="TXT_KEY_NOTIFICATION_SUMMARY_BARBARIAN_KING_CAPTURED">
 			<Text>A Barbarian King has joined you!</Text>
 		</Row>
+		<!-- The game's own help text of the option Raging Barbarians -->
+		<Replace Tag="TXT_KEY_GAME_OPTION_RAGING_BARBARIANS_HELP">
+			<Text>Barbarian camps send out troops sooner and faster. Barbarian Kings keep the cities they capture instead of burning them, and whoever defeats a king takes his whole empire.</Text>
+		</Replace>
 	</Language_en_US>
 </GameData>

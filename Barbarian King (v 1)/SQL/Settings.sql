@@ -69,11 +69,28 @@ UPDATE HandicapInfos SET ID = ID WHERE Type = 'HANDICAP_DEITY';
 UPDATE Defines SET Value = 20 WHERE Name = 'BARBARIAN_TRIBE_BURN_STRENGTH';
 UPDATE Defines SET Value = 20 WHERE Name = 'BARBARIAN_TRIBE_BURN_HIT_POINTS';
 UPDATE Defines SET Value = 5 WHERE Name = 'BARBARIAN_TRIBE_BURN_MAX_LEVEL';
+-- With the game option Raging Barbarians it keeps every city that it takes instead, and trains troops there (0 = it burns them in every
+-- game). The three numbers above then count the cities that it holds, without the king's own, and the bonus shrinks when it loses one.
+-- Whoever defeats the king or takes his own city gets all of them.
+UPDATE Defines SET Value = 1 WHERE Name = 'BARBARIAN_TRIBE_RAGING_KEEPS_CITIES';
 -- It holds the original capital of a civilization and trains troops there as well. Combat Strength in percent against its founder meanwhile.
 UPDATE Defines SET Value = 50 WHERE Name = 'BARBARIAN_TRIBE_CAPITAL_MODIFIER';
 -- Free units for each city that it takes, and for the first improvement or trade route that it pillages in a turn.
 UPDATE Defines SET Value = 1 WHERE Name = 'BARBARIAN_TRIBE_CITY_UNITS';
 UPDATE Defines SET Value = 1 WHERE Name = 'BARBARIAN_TRIBE_PILLAGE_UNITS';
+-- With the game option Raging Barbarians plunder also heals a tribe and builds up its king's cities, his own first (0 = never). The first
+-- plunder of a turn repairs or improves a tile and adds a building for Food or Production (the list is in BarbarianKings.sql), even if
+-- the tribe is at its limit and gets no unit. When no tile is left to improve, the city claims one that nobody owns instead. Whoever
+-- defeats the king or takes his first city gets his cities with all the buildings of that list.
+UPDATE Defines SET Value = 1 WHERE Name = 'BARBARIAN_TRIBE_RAGING_PLUNDER';
+-- Every plunder heals: so many HP for the unit that plunders (25 is what every unit gets for an improvement, and the least that works
+-- here), so many for each other unit of its tribe, and how many tiles away those may be. What a king's own ability heals comes on top.
+UPDATE Defines SET Value = 50 WHERE Name = 'BARBARIAN_TRIBE_PLUNDER_HEAL';
+UPDATE Defines SET Value = 25 WHERE Name = 'BARBARIAN_TRIBE_PLUNDER_TROOP_HEAL';
+UPDATE Defines SET Value = 2 WHERE Name = 'BARBARIAN_TRIBE_PLUNDER_HEAL_RANGE';
+-- The new improvement is of the kind that they pillaged, if that fits a tile of the city. 0 = always a random one that
+-- gives Food or Production.
+UPDATE Defines SET Value = 1 WHERE Name = 'BARBARIAN_TRIBE_PLUNDER_SAME_IMPROVEMENT';
 
 -- Ships. So many percent of the troops are ships if the king's city is on the coast: kings on land, and the two kings at sea.
 -- At sea only the ships go on campaigns, and the land units stay at home as guards.
@@ -99,6 +116,8 @@ WHERE c.Type IN ('UNITCLASS_CHARIOT_ARCHER', 'UNITCLASS_MEDIEVAL_CHARIOT', 'UNIT
 -- Home. So many units always stay by each city of the tribe, and fight enemies within the second distance of it.
 UPDATE Defines SET Value = 2 WHERE Name = 'BARBARIAN_TRIBE_GUARDS';
 UPDATE Defines SET Value = 5 WHERE Name = 'BARBARIAN_TRIBE_GUARD_RANGE';
+-- If it keeps the cities that it takes (Raging Barbarians), so many stay by each of those. BARBARIAN_TRIBE_GUARDS is for the king's own city.
+UPDATE Defines SET Value = 1 WHERE Name = 'BARBARIAN_TRIBE_HELD_GUARDS';
 -- While the king is at home he fights enemies this close to his city.
 UPDATE Defines SET Value = 3 WHERE Name = 'BARBARIAN_KING_LEASH';
 

@@ -135,6 +135,18 @@ Strong units are likelier anyway, so every tribe still has much heavy cavalry.
 
 **Warnings.** You are warned when a tribe sets out for one of your cities or for a city-state allied with you. Everyone who has explored the place hears when a king rises and when barbarians burn or hold a city. The player who lost the city always does.
 
+## Raging Barbarians
+
+With this game option a king builds an empire. Everything else stays as described above.
+
+- **He keeps every city that he takes**, of civilizations and of city-states. Each one trains troops for his tribe, up to the same limit for all of them together.
+- **The bonus comes from the cities that he holds:** +20% Combat Strength and +20 HP for each, up to 5. His own first city does not count. If he loses a city, the bonus shrinks.
+- **Whoever defeats him gets everything:** the king, his first city and every other city that he holds. Defeating him in battle or taking his first city both count. Any other city falls on its own. If a city-state defeats him, he is gone, and his cities stay barbarian without a king.
+- **Plunder feeds the tribe.** A unit that pillages an improvement or plunders a trade route regains 50 HP, its comrades within 2 tiles regain 25 HP each, and once per turn a city of the king, his first one before the others, gets an improvement (or a new tile, if it has none left to improve) and a Food or Production building.
+- One unit guards each captured city, and two still guard his first.
+- Original capitals and holy cities keep their rules: +50% against the founder of a capital, and the city of a city-state can be given back.
+- The cities come as conquests. They have resistance, lose half of their population, and cost happiness, all in the same turn.
+
 All numbers are in `SQL/Settings.sql` and `SQL/BarbarianKings.sql`.
 
 ## Build
@@ -279,5 +291,17 @@ python -m civ5_mod_builder --from "Barbarian King (v 1)/Barbarian King (v 1).civ
 强力单位本来就更常见，所以各部族仍有不少重骑兵。
 
 **消息**：部族向你的城市或你的盟友城邦出发时，你会收到警告。蛮王崛起、城市被蛮族焚毁或占领时，所有探索过该地的玩家都会收到消息，失去城市的一方必定收到。
+
+### 狂暴野蛮人
+
+开启该游戏选项后，蛮王会建立自己的帝国。其余规则不变。
+
+- **占据所有攻下的城市**，文明与城邦的城市都包括在内。每座城市都为部族训练部队，所有城市共用同一兵力上限。
+- **加成来自占据的城市**：每座+20%战斗力和+20最大生命值，最多计5座，蛮王自己的第一座城市不计入。失去城市时，加成随之减少。
+- **击败蛮王者接收一切**：蛮王本人、他的第一座城市，以及他占据的所有其他城市。在战斗中击败他，或攻占他的第一座城市，都算击败。攻占其他城市则只得到那一座。若蛮王被城邦击败，他会就此消失，他的城市仍归蛮族，但不再有蛮王。
+- **以战养战**：劫掠改良设施或贸易路线的单位恢复50点生命值，2格内的同部族单位各恢复25点；每回合一次，蛮王的城市（优先第一座）还会获得一处改良设施（若已无可改良的地块，则获得一个新地块）和一座食物或产能建筑。
+- 每座攻占的城市由一个单位留守，第一座城市仍由两个单位留守。
+- 原始首都和圣城保留原有规则：对首都的建立者战斗力+50%，城邦的城市可以归还。
+- 这些城市按征服处理：会陷入抵抗，人口减半，并在同一回合内一起增加不满。
 
 所有数值都在 `SQL/Settings.sql` 和 `SQL/BarbarianKings.sql` 中。

@@ -193,6 +193,9 @@
 		<Row Tag="TXT_KEY_NOTIFICATION_BARBARIAN_INVASION">
 			<Text>{1_King:textkey}率部族大軍殺向{2_City:textkey}！城破之日，便是焚城之時，唯有原始首都和聖城會被佔據。隨後，他們將撲向下一座城市。</Text>
 		</Row>
+		<Row Tag="TXT_KEY_NOTIFICATION_BARBARIAN_INVASION_KEEP">
+			<Text>{1_King:textkey}率領整個部族向{2_City:textkey}進軍！一旦破城，他們會將其佔據，再進攻下一座城市。</Text>
+		</Row>
 		<Row Tag="TXT_KEY_NOTIFICATION_SUMMARY_BARBARIAN_INVASION">
 			<Text>蠻族之王大軍壓境！</Text>
 		</Row>
@@ -211,6 +214,9 @@
 		<Row Tag="TXT_KEY_NOTIFICATION_BARBARIAN_CITY_HELD">
 			<Text>{1_King:textkey}佔領了{2_City:textkey}，並在城中練兵！若此城是某文明的原始首都，在它被奪回之前，他的部族對該文明+50%[ICON_STRENGTH]戰鬥力。</Text>
 		</Row>
+		<Row Tag="TXT_KEY_NOTIFICATION_BARBARIAN_CITY_KEPT">
+			<Text>{1_King:textkey}佔領了{2_City:textkey}，並在城中訓練部隊。他每佔據一座城市，部族便更強一分；擊敗他的人將接收所有這些城市。</Text>
+		</Row>
 		<Row Tag="TXT_KEY_NOTIFICATION_SUMMARY_BARBARIAN_CITY_HELD">
 			<Text>蠻族佔領了一座城市！</Text>
 		</Row>
@@ -223,8 +229,18 @@
 		<Row Tag="TXT_KEY_NOTIFICATION_BARBARIAN_KING_CAPTURED">
 			<Text>{1_King:textkey}失去了自己的城市，向您宣誓效忠！他從此為您而戰。</Text>
 		</Row>
+		<Row Tag="TXT_KEY_NOTIFICATION_BARBARIAN_EMPIRE_SURRENDERED">
+			<Text>你擊敗了{1_King:textkey}！他從此為你而戰，他的整個帝國也歸你所有：{2_City:textkey}，以及他攻佔的另外{3_Num}座城市。</Text>
+		</Row>
+		<Row Tag="TXT_KEY_NOTIFICATION_BARBARIAN_EMPIRE_CAPTURED">
+			<Text>你攻佔了{1_King:textkey}的城市。他從此為你而戰，帝國的其餘城市也歸你所有，共{2_Num}座。</Text>
+		</Row>
 		<Row Tag="TXT_KEY_NOTIFICATION_SUMMARY_BARBARIAN_KING_CAPTURED">
 			<Text>蠻族之王歸降！</Text>
 		</Row>
+		<!-- The game's own help text of the option Raging Barbarians -->
+		<Replace Tag="TXT_KEY_GAME_OPTION_RAGING_BARBARIANS_HELP">
+			<Text>蠻族營地會更早、更快地出兵。蠻王會佔據攻下的城市，而不再將其焚毀；擊敗蠻王者將接收他的整個帝國。</Text>
+		</Replace>
 	</Language_zh_Hant_HK>
 </GameData>
