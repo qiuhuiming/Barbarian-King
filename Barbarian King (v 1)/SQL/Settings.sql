@@ -112,6 +112,10 @@ UPDATE Defines SET Value = 70 WHERE Name = 'BARBARIAN_TRIBE_RETURN_PERCENT';
 UPDATE Defines SET Value = 50 WHERE Name = 'BARBARIAN_KING_RETREAT_PERCENT';
 UPDATE Defines SET Value = 75 WHERE Name = 'BARBARIAN_KING_HEALTH_PERCENT';
 
+-- Experience. 1 = wild kings gain experience in every fight and choose promotions, and keep both when they are won over.
+-- 0 = they gain none before that. Their troops and other barbarians never gain any.
+UPDATE Defines SET Value = 1 WHERE Name = 'BARBARIAN_KING_GAINS_EXPERIENCE';
+
 -- ==================== Campaigns ====================
 -- The king leads his troops against the cities of civilizations and city-states. They meet this far from a city, and once half of
 -- them or the king himself are there, they wait at most so many turns for the rest.
