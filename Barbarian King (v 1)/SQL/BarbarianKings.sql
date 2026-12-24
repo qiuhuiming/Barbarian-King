@@ -19,6 +19,13 @@ INSERT INTO IconTextureAtlases(Atlas, IconSize, Filename, IconsPerRow, IconsPerC
 ('SP_BARBARIAN_KING_ATLAS',  45, 'SPBarbarianKings45.dds',  8, 1),
 ('SP_BARBARIAN_KING_ATLAS',  32, 'SPBarbarianKings32.dds',  8, 1),
 ('SP_BARBARIAN_KING_FLAG_ATLAS', 32, 'SPBarbarianKingFlags.dds', 8, 1),
+('SP_BARBARIAN_KING_BURH_ATLAS', 256, 'SPBarbarianKingBurh256.dds', 1, 1),
+('SP_BARBARIAN_KING_BURH_ATLAS', 128, 'SPBarbarianKingBurh128.dds', 1, 1),
+('SP_BARBARIAN_KING_BURH_ATLAS',  80, 'SPBarbarianKingBurh80.dds',  1, 1),
+('SP_BARBARIAN_KING_BURH_ATLAS',  64, 'SPBarbarianKingBurh64.dds',  1, 1),
+('SP_BARBARIAN_KING_BURH_ATLAS',  45, 'SPBarbarianKingBurh45.dds',  1, 1),
+('SP_BARBARIAN_KING_BURH_ATLAS',  32, 'SPBarbarianKingBurh32.dds',  1, 1),
+('SP_BARBARIAN_KING_BURH_FLAG_ATLAS', 32, 'SPBarbarianKingBurhFlag.dds', 1, 1),
 ('SP_BARBARIAN_KING_PROMOTION_ATLAS', 256, 'SPBarbarianKingPromotions256.dds', 2, 1),
 ('SP_BARBARIAN_KING_PROMOTION_ATLAS',  64, 'SPBarbarianKingPromotions64.dds',  2, 1),
 ('SP_BARBARIAN_KING_PROMOTION_ATLAS',  45, 'SPBarbarianKingPromotions45.dds',  2, 1),
@@ -178,7 +185,7 @@ INSERT INTO Units(Type, Description, Civilopedia, Strategy, Help, Class, CombatC
     UnitArtInfo, UnitFlagIconOffset, UnitFlagAtlas, PortraitIndex, IconAtlas)
 SELECT 'UNIT_BARBARIAN_KING_BURH', 'TXT_KEY_UNIT_BARBARIAN_KING_BURH', 'TXT_KEY_UNIT_BARBARIAN_KING_BURH_TEXT', c.Strategy, c.Help, 'UNITCLASS_BARBARIAN_KING_BURH', c.CombatClass, c.Domain, c.DefaultUnitAI, 30, 30, c.Range, -1, c.Moves, c.Immobile, 3,
     c.MilitarySupport, c.MilitaryProduction, c.Mechanized, c.HurryCostModifier, -1, c.CombatLimit, c.XPValueAttack, c.XPValueDefense, 4, c.NoTroopConsume, c.BoundLandImprovement, c.BoundWaterImprovement, c.MoveRate, 1,
-    a.UnitArtInfo, a.UnitFlagIconOffset, a.UnitFlagAtlas, a.PortraitIndex, a.IconAtlas
+    a.UnitArtInfo, 0, 'SP_BARBARIAN_KING_BURH_FLAG_ATLAS', 0, 'SP_BARBARIAN_KING_BURH_ATLAS'
 FROM Units c JOIN Units a ON a.Type = 'UNIT_CATAPULT' WHERE c.Type = 'UNIT_CITADEL_EARLY';
 INSERT INTO Unit_AITypes(UnitType, UnitAIType)           SELECT 'UNIT_BARBARIAN_KING_BURH', UnitAIType    FROM Unit_AITypes        WHERE UnitType = 'UNIT_CITADEL_EARLY';
 INSERT INTO Unit_FreePromotions(UnitType, PromotionType) SELECT 'UNIT_BARBARIAN_KING_BURH', PromotionType FROM Unit_FreePromotions WHERE UnitType = 'UNIT_CITADEL_EARLY';
