@@ -8,49 +8,49 @@
 			<Text>蠻族之王無法訓練，只能在戰場上收服。[NEWLINE][NEWLINE][COLOR_UNIT_TEXT]崛起：[ENDCOLOR][NEWLINE][ICON_BULLET]從第5回合起（標準速度），蠻族營地可能變為由蠻王統治的城市。每位蠻王每場遊戲最多出現一次。[NEWLINE][ICON_BULLET]歸降之前，他的戰鬥力會隨蠻族科技提升，與蠻族已掌握的同類最強單位看齊。[NEWLINE][NEWLINE][COLOR_NEGATIVE_TEXT]部族：[ENDCOLOR][NEWLINE][ICON_BULLET]蠻王城市訓練的部隊組成他的部族，隨他出征。攻擊城市時+125%至+300%[ICON_STRENGTH]戰鬥力，視難度而定。[NEWLINE][ICON_BULLET]部族會焚毀攻佔的城市。每焚毀一座，全族永久+20%[ICON_STRENGTH]戰鬥力、+20最大生命值，最多5次。[NEWLINE][ICON_BULLET]原始首都和聖城無法焚毀，部族會將其佔領並就地練兵。佔據某文明的原始首都期間，對該文明+50%[ICON_STRENGTH]戰鬥力。[NEWLINE][NEWLINE][COLOR_POSITIVE_TEXT]收服：[ENDCOLOR][NEWLINE][ICON_BULLET]擊敗蠻王或攻佔他的城市，人與城都歸您所有。他的晉升全部保留，升級後也不會失去。[NEWLINE][NEWLINE][COLOR_MAGENTA]對抗戰術：[ENDCOLOR][NEWLINE][ICON_BULLET]趁早動手。部族兵力逐回合壯大，每焚毀一座城市還會變得更強。[NEWLINE][ICON_BULLET]部族的傷兵只有在蠻王身旁，或在部族城市之中及其相鄰地格，才能回復生命值。別讓他們退回去。[NEWLINE][ICON_BULLET]蠻王出征時，後方只留少數兵力守城。攻下他的城市，他也會隨之歸降。</Text>
 		</Row>
 		<Row Tag="TXT_KEY_UNIT_BARBARIAN_KING_VERCINGETORIX">
-			<Text>[COLOR_YELLOW]維欽托利[ENDCOLOR]</Text>
+			<Text>[ICON_PIRATE] [COLOR_NEGATIVE_TEXT]維欽托利[ENDCOLOR]</Text>
 		</Row>
 		<Row Tag="TXT_KEY_UNIT_BARBARIAN_KING_VERCINGETORIX_TEXT">
 			<Text>維欽托利出身高盧阿維爾尼部的貴族之家。西元前52年，這位年輕人登高一呼，高盧大半部落隨他起兵反抗凱撒。他堅壁清野，焚毀城鎮與莊稼，要讓羅馬軍團斷糧，又在格爾戈維亞城下擊退凱撒。同年，凱撒將他困在山城阿萊西亞，築起內外兩道工事，對內圍城，對外阻援。高盧援軍在外圈工事前潰敗，維欽托利為保全族人，出城請降。他被囚六年，西元前46年在凱撒的凱旋式上被押過羅馬街頭，隨後處死。</Text>
 		</Row>
 		<Row Tag="TXT_KEY_UNIT_BARBARIAN_KING_FRITIGERN">
-			<Text>[COLOR_YELLOW]弗里提根[ENDCOLOR]</Text>
+			<Text>[ICON_PIRATE] [COLOR_NEGATIVE_TEXT]弗里提根[ENDCOLOR]</Text>
 		</Row>
 		<Row Tag="TXT_KEY_UNIT_BARBARIAN_KING_FRITIGERN_TEXT">
 			<Text>西元376年，匈人西進，哥德人被逼到多瑙河邊，弗里提根率族人渡河，入羅馬帝國避難。羅馬軍官任由難民挨餓，又拿狗肉換他們的子女為奴，哥德人忍無可忍，舉兵反叛。378年8月9日，東羅馬皇帝瓦倫斯不等西羅馬援軍到來，便在阿德里安堡城外進攻哥德營地。兩軍酣戰之際，外出的哥德騎兵殺回戰場，直衝羅馬軍側翼。羅馬人一敗塗地，瓦倫斯與三分之二的將士戰死。</Text>
 		</Row>
 		<Row Tag="TXT_KEY_UNIT_BARBARIAN_KING_THEODORIC">
-			<Text>[COLOR_YELLOW]狄奧多里克大帝[ENDCOLOR]</Text>
+			<Text>[ICON_PIRATE] [COLOR_NEGATIVE_TEXT]狄奧多里克大帝[ENDCOLOR]</Text>
 		</Row>
 		<Row Tag="TXT_KEY_UNIT_BARBARIAN_KING_THEODORIC_TEXT">
 			<Text>狄奧多里克生於454年，少年時在君士坦丁堡為質十年，後來成為東哥德國王。488年，皇帝芝諾派他進軍義大利，討伐廢黜西羅馬末代皇帝的奧多亞塞。兩軍鏖戰四年，終於議和，約定共治。493年，狄奧多里克進入拉文納，不出數日便在宴席上殺死了對手。以血開場的統治，卻為義大利帶來了三十三年太平：他沿用羅馬的法律與官制，修復水道和城牆。</Text>
 		</Row>
 		<Row Tag="TXT_KEY_UNIT_BARBARIAN_KING_ARMINIUS">
-			<Text>[COLOR_YELLOW]阿米尼烏斯[ENDCOLOR]</Text>
+			<Text>[ICON_PIRATE] [COLOR_NEGATIVE_TEXT]阿米尼烏斯[ENDCOLOR]</Text>
 		</Row>
 		<Row Tag="TXT_KEY_UNIT_BARBARIAN_KING_ARMINIUS_TEXT">
 			<Text>阿米尼烏斯是切魯西部落首領之子，曾在羅馬軍中效力，獲授羅馬公民權與騎士身分，深得總督瓦魯斯信任。西元9年，他暗中聯合數個日耳曼部落，謊稱遠方有人作亂，誘使瓦魯斯改道。三個羅馬軍團走進條頓堡森林，在行軍途中連日遭到伏擊，全軍覆沒，瓦魯斯自盡。據說奧古斯都聞訊後哀呼：「瓦魯斯，還我軍團！」此後羅馬再也未能長久控制萊茵河以東。西元21年，阿米尼烏斯死於自己的親族之手。</Text>
 		</Row>
 		<Row Tag="TXT_KEY_UNIT_BARBARIAN_KING_ROLLO">
-			<Text>[COLOR_YELLOW]羅洛[ENDCOLOR]</Text>
+			<Text>[ICON_PIRATE] [COLOR_NEGATIVE_TEXT]羅洛[ENDCOLOR]</Text>
 		</Row>
 		<Row Tag="TXT_KEY_UNIT_BARBARIAN_KING_ROLLO_TEXT">
 			<Text>維京首領羅洛沿塞納河劫掠城鎮多年。911年，西法蘭克國王查爾斯三世在厄普特河畔聖克萊爾與他議和，割讓魯昂一帶的土地。羅洛則接受洗禮，為國王鎮守河口，抵禦其他維京人。傳說受封時他不肯親吻國王的腳，只派一名部下代勞，那人竟把國王的腳高高提起，將查爾斯掀了個四腳朝天。這片「北方人之地」後來得名諾曼第。1066年，羅洛的後裔征服者威廉奪取了英格蘭王位。</Text>
 		</Row>
 		<Row Tag="TXT_KEY_UNIT_BARBARIAN_KING_ALFRED">
-			<Text>[COLOR_YELLOW]阿爾弗雷德大帝[ENDCOLOR]</Text>
+			<Text>[ICON_PIRATE] [COLOR_NEGATIVE_TEXT]阿爾弗雷德大帝[ENDCOLOR]</Text>
 		</Row>
 		<Row Tag="TXT_KEY_UNIT_BARBARIAN_KING_ALFRED_TEXT">
 			<Text>871年阿爾弗雷德即位為威塞克斯國王時，英格蘭諸國正接連淪於丹麥人之手。878年冬，丹麥人奇襲奇彭納姆，他只帶少數隨從逃入阿塞爾內的沼澤。數月之後，他率軍重出，在愛丁頓大敗丹麥首領古思魯姆。為保衛王國，他新建和修繕了約三十座設防城鎮，稱為「堡寨」，境內百姓至多走上一天，便有堡寨可避。他還推動將典籍譯成英語，並親自執筆。</Text>
 		</Row>
 		<Row Tag="TXT_KEY_UNIT_BARBARIAN_KING_GENSERIC">
-			<Text>[COLOR_YELLOW]蓋薩里克[ENDCOLOR]</Text>
+			<Text>[ICON_PIRATE] [COLOR_NEGATIVE_TEXT]蓋薩里克[ENDCOLOR]</Text>
 		</Row>
 		<Row Tag="TXT_KEY_UNIT_BARBARIAN_KING_GENSERIC_TEXT">
 			<Text>蓋薩里克於428年成為汪達爾國王，次年便舉族渡海，從西班牙遷往北非。439年，他出其不意奪下迦太基及其港口，汪達爾艦隊從此橫行西地中海。455年，他在羅馬附近登陸，將這座城市洗劫了整整十四天，連皇后歐多克西婭和她的女兒們也一併擄走。468年，東西羅馬合派龐大艦隊前來征討。蓋薩里克假意求和，等到風向一轉，便放出火船，將停泊的敵艦燒成一片火海。</Text>
 		</Row>
 		<Row Tag="TXT_KEY_UNIT_BARBARIAN_KING_MODU">
-			<Text>[COLOR_YELLOW]冒頓單于[ENDCOLOR]</Text>
+			<Text>[ICON_PIRATE] [COLOR_NEGATIVE_TEXT]冒頓單于[ENDCOLOR]</Text>
 		</Row>
 		<Row Tag="TXT_KEY_UNIT_BARBARIAN_KING_MODU_TEXT">
 			<Text>冒頓造鳴鏑，教部下騎射，下令道：「鳴鏑所射而不悉射者，斬之。」他先射自己的良馬，又射自己的愛妻，左右有不敢射者，立斬。待到鳴鏑射向父親頭曼單于，再無一人遲疑。西元前209年，冒頓自立為單于，此後橫掃草原諸部，建立起強大的匈奴帝國。西元前200年，他以精騎將漢高祖圍困於白登山七日。自此漢朝以宗室女和親，歲奉絮繒酒食，以求邊境安寧。</Text>

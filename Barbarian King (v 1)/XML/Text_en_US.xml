@@ -8,49 +8,49 @@
 			<Text>No city can train a Barbarian King. You have to beat him first.[NEWLINE][NEWLINE][COLOR_UNIT_TEXT]His Rise:[ENDCOLOR][NEWLINE][ICON_BULLET]From turn 5 on (Standard speed), a Barbarian Encampment can turn into a city ruled by a King. Each King appears at most once per game.[NEWLINE][ICON_BULLET]As long as he is wild, he becomes as strong as the best unit of his kind that the Barbarians know.[NEWLINE][NEWLINE][COLOR_NEGATIVE_TEXT]His Tribe:[ENDCOLOR][NEWLINE][ICON_BULLET]The troops trained in his city follow him to war. Depending on the difficulty level, they have +125% to +300% [ICON_STRENGTH] Combat Strength when attacking cities.[NEWLINE][ICON_BULLET]They burn the cities they take. Each one gives the whole tribe +20% [ICON_STRENGTH] Combat Strength and +20 Max. HP for good, up to 5 times.[NEWLINE][ICON_BULLET]Original capitals and Holy Cities do not burn. The tribe holds them and trains troops there. While it holds the original capital of a civilization, it has +50% [ICON_STRENGTH] Combat Strength against that civilization.[NEWLINE][NEWLINE][COLOR_POSITIVE_TEXT]Your Prize:[ENDCOLOR][NEWLINE][ICON_BULLET]Defeat him or take his city, and both are yours. He keeps his promotions, even when upgraded.[NEWLINE][NEWLINE][COLOR_MAGENTA]Counter Tactics:[ENDCOLOR][NEWLINE][ICON_BULLET]Strike early. His tribe grows from turn to turn, and stronger with every city it burns.[NEWLINE][ICON_BULLET]His wounded heal only next to him and in or next to the tribe's cities. Kill them before they get back there.[NEWLINE][ICON_BULLET]When he marches out, only a few troops guard his home. Take that city, and he is yours as well.</Text>
 		</Row>
 		<Row Tag="TXT_KEY_UNIT_BARBARIAN_KING_VERCINGETORIX">
-			<Text>[COLOR_YELLOW]Vercingetorix[ENDCOLOR]</Text>
+			<Text>[ICON_PIRATE] [COLOR_NEGATIVE_TEXT]Vercingetorix[ENDCOLOR]</Text>
 		</Row>
 		<Row Tag="TXT_KEY_UNIT_BARBARIAN_KING_VERCINGETORIX_TEXT">
 			<Text>In 52 BC Vercingetorix, a young noble of the Arverni, raised most of Gaul against Julius Caesar. He burned towns and crops so that the legions would starve, and at Gergovia he threw Caesar back from the walls. That same year Caesar trapped him in the hill fort of Alesia, between one ring of siege works facing in and another facing out. A great Gallic army came to his relief and broke on the outer ring. Vercingetorix gave himself up to spare his people. He spent six years in chains, was led through Rome in Caesar's triumph of 46 BC, and was then put to death.</Text>
 		</Row>
 		<Row Tag="TXT_KEY_UNIT_BARBARIAN_KING_FRITIGERN">
-			<Text>[COLOR_YELLOW]Fritigern[ENDCOLOR]</Text>
+			<Text>[ICON_PIRATE] [COLOR_NEGATIVE_TEXT]Fritigern[ENDCOLOR]</Text>
 		</Row>
 		<Row Tag="TXT_KEY_UNIT_BARBARIAN_KING_FRITIGERN_TEXT">
 			<Text>In 376 the Huns drove the Goths to the Danube, and Fritigern led his people across into the Roman Empire. Roman officers let the refugees starve, then sold them dogs to eat and took their children as slaves in payment. The Goths rose in revolt. On 9 August 378 the eastern emperor Valens attacked their camp near Adrianople without waiting for the western army. In the thick of the battle the Gothic cavalry came back, struck the Roman flank and rode it down. Valens died with two thirds of his men.</Text>
 		</Row>
 		<Row Tag="TXT_KEY_UNIT_BARBARIAN_KING_THEODORIC">
-			<Text>[COLOR_YELLOW]Theodoric the Great[ENDCOLOR]</Text>
+			<Text>[ICON_PIRATE] [COLOR_NEGATIVE_TEXT]Theodoric the Great[ENDCOLOR]</Text>
 		</Row>
 		<Row Tag="TXT_KEY_UNIT_BARBARIAN_KING_THEODORIC_TEXT">
 			<Text>Born in 454, Theodoric spent ten years of his youth as a hostage in Constantinople before he became king of the Ostrogoths. In 488 the emperor Zeno sent him to Italy against Odoacer, who had deposed the last emperor of the West. After four years of war the two agreed to share power. Theodoric entered Ravenna in 493 and killed his rival at a banquet only days later. The rule that began with this murder gave Italy 33 years of peace. Theodoric kept Roman law and Roman offices, and he repaired the aqueducts and city walls.</Text>
 		</Row>
 		<Row Tag="TXT_KEY_UNIT_BARBARIAN_KING_ARMINIUS">
-			<Text>[COLOR_YELLOW]Arminius[ENDCOLOR]</Text>
+			<Text>[ICON_PIRATE] [COLOR_NEGATIVE_TEXT]Arminius[ENDCOLOR]</Text>
 		</Row>
 		<Row Tag="TXT_KEY_UNIT_BARBARIAN_KING_ARMINIUS_TEXT">
 			<Text>Arminius was a chieftain's son of the Cherusci who served in the Roman army and rose to Roman citizen and knight. The governor Varus trusted him. In AD 9 Arminius secretly united several Germanic tribes and lured Varus off his route with news of a distant uprising. In the Teutoburg Forest the tribes fell upon three legions on the march and destroyed them in a battle that lasted for days. Varus took his own life. "Varus, give me back my legions!" the emperor Augustus is said to have cried. Rome never again held the land east of the Rhine for long. In AD 21 Arminius was killed by his own kinsmen.</Text>
 		</Row>
 		<Row Tag="TXT_KEY_UNIT_BARBARIAN_KING_ROLLO">
-			<Text>[COLOR_YELLOW]Rollo[ENDCOLOR]</Text>
+			<Text>[ICON_PIRATE] [COLOR_NEGATIVE_TEXT]Rollo[ENDCOLOR]</Text>
 		</Row>
 		<Row Tag="TXT_KEY_UNIT_BARBARIAN_KING_ROLLO_TEXT">
 			<Text>For years the Viking leader Rollo raided the towns along the Seine. In 911 the West Frankish king, Charles the Simple, bought peace at Saint-Clair-sur-Epte: Rollo received the land around Rouen, was baptized, and in return guarded the mouth of the river against other Vikings. The story goes that he refused to kiss the king's foot and sent one of his warriors instead, who lifted the foot so high that Charles fell over backward. The land of the Northmen became Normandy, and in 1066 Rollo's descendant William the Conqueror took the crown of England.</Text>
 		</Row>
 		<Row Tag="TXT_KEY_UNIT_BARBARIAN_KING_ALFRED">
-			<Text>[COLOR_YELLOW]Alfred the Great[ENDCOLOR]</Text>
+			<Text>[ICON_PIRATE] [COLOR_NEGATIVE_TEXT]Alfred the Great[ENDCOLOR]</Text>
 		</Row>
 		<Row Tag="TXT_KEY_UNIT_BARBARIAN_KING_ALFRED_TEXT">
 			<Text>When Alfred became king of Wessex in 871, the Danes were conquering one English kingdom after another. In the winter of 878 they surprised him at Chippenham, and he fled into the marshes of Athelney with a handful of men. A few months later he came out with an army and beat the Danish leader Guthrum at Edington. He then had some thirty fortified towns built or repaired, the burhs, so that hardly anyone in Wessex lived more than a day's march from shelter. He also had books translated into English, some of them by his own hand.</Text>
 		</Row>
 		<Row Tag="TXT_KEY_UNIT_BARBARIAN_KING_GENSERIC">
-			<Text>[COLOR_YELLOW]Genseric[ENDCOLOR]</Text>
+			<Text>[ICON_PIRATE] [COLOR_NEGATIVE_TEXT]Genseric[ENDCOLOR]</Text>
 		</Row>
 		<Row Tag="TXT_KEY_UNIT_BARBARIAN_KING_GENSERIC_TEXT">
 			<Text>Genseric became king of the Vandals in 428. A year later he led his whole people across the sea from Spain to Africa, and in 439 he took Carthage and its harbor by surprise. From then on his fleet ruled the western Mediterranean. In 455 he landed near Rome and plundered the city for fourteen days. Among the spoils he carried home were the empress Eudoxia and her daughters. In 468 both Roman empires sent a huge fleet against him. Genseric asked for a truce, waited for the wind to turn, and drove fire ships into the anchored enemy.</Text>
 		</Row>
 		<Row Tag="TXT_KEY_UNIT_BARBARIAN_KING_MODU">
-			<Text>[COLOR_YELLOW]Modu Chanyu[ENDCOLOR]</Text>
+			<Text>[ICON_PIRATE] [COLOR_NEGATIVE_TEXT]Modu Chanyu[ENDCOLOR]</Text>
 		</Row>
 		<Row Tag="TXT_KEY_UNIT_BARBARIAN_KING_MODU_TEXT">
 			<Text>Modu made whistling arrows and gave his riders one law: whoever does not shoot where my arrow flies will lose his head. He shot at his own best horse, then at his favorite wife, and those who hesitated died. When he aimed at his father, the chanyu Touman, nobody hesitated. So in 209 BC Modu became lord of the Xiongnu. He subdued the peoples of the steppe, and in 200 BC his cavalry surrounded the first Han emperor at Baideng for seven days. After that the Han bought peace with princesses and yearly gifts.</Text>

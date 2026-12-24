@@ -8,49 +8,49 @@
 			<Text>蛮族之王无法训练，只能在战场上收服。[NEWLINE][NEWLINE][COLOR_UNIT_TEXT]崛起：[ENDCOLOR][NEWLINE][ICON_BULLET]从第5回合起（标准速度），蛮族营地可能变为由蛮王统治的城市。每位蛮王每局最多出现一次。[NEWLINE][ICON_BULLET]归降之前，他的战斗力会随蛮族科技提升，与蛮族已掌握的同类最强单位看齐。[NEWLINE][NEWLINE][COLOR_NEGATIVE_TEXT]部族：[ENDCOLOR][NEWLINE][ICON_BULLET]蛮王城市训练的部队组成他的部族，随他出征。攻击城市时+125%至+300%[ICON_STRENGTH]战斗力，视难度而定。[NEWLINE][ICON_BULLET]部族会焚毁攻占的城市。每焚毁一座，全族永久+20%[ICON_STRENGTH]战斗力、+20最大生命值，最多5次。[NEWLINE][ICON_BULLET]原始首都和圣城无法焚毁，部族会将其占领并就地练兵。占据某文明的原始首都期间，对该文明+50%[ICON_STRENGTH]战斗力。[NEWLINE][NEWLINE][COLOR_POSITIVE_TEXT]收服：[ENDCOLOR][NEWLINE][ICON_BULLET]击败蛮王或攻占他的城市，人与城都归你所有。他的晋升全部保留，升级后也不会失去。[NEWLINE][NEWLINE][COLOR_MAGENTA]对抗战术：[ENDCOLOR][NEWLINE][ICON_BULLET]趁早动手。部族兵力逐回合壮大，每焚毁一座城市还会变得更强。[NEWLINE][ICON_BULLET]部族的伤兵只有在蛮王身旁，或在部族城市之中及其相邻地格，才能回复生命值。别让他们退回去。[NEWLINE][ICON_BULLET]蛮王出征时，后方只留少数兵力守城。攻下他的城市，他也会随之归降。</Text>
 		</Row>
 		<Row Tag="TXT_KEY_UNIT_BARBARIAN_KING_VERCINGETORIX">
-			<Text>[COLOR_YELLOW]维钦托利[ENDCOLOR]</Text>
+			<Text>[ICON_PIRATE] [COLOR_NEGATIVE_TEXT]维钦托利[ENDCOLOR]</Text>
 		</Row>
 		<Row Tag="TXT_KEY_UNIT_BARBARIAN_KING_VERCINGETORIX_TEXT">
 			<Text>维钦托利出身高卢阿维尔尼部的贵族之家。公元前52年，这个年轻人振臂一呼，高卢大半部落随他起兵反抗恺撒。他坚壁清野，焚毁城镇与庄稼，要让罗马军团断粮，又在格尔戈维亚城下击退恺撒。同年，恺撒将他困在山城阿莱西亚，筑起内外两道工事，对内围城，对外打援。高卢援军在外圈工事前溃败，维钦托利为保全族人，出城请降。他身陷囹圄六年，公元前46年在恺撒的凯旋式上被押过罗马街头，随后处死。</Text>
 		</Row>
 		<Row Tag="TXT_KEY_UNIT_BARBARIAN_KING_FRITIGERN">
-			<Text>[COLOR_YELLOW]弗里提根[ENDCOLOR]</Text>
+			<Text>[ICON_PIRATE] [COLOR_NEGATIVE_TEXT]弗里提根[ENDCOLOR]</Text>
 		</Row>
 		<Row Tag="TXT_KEY_UNIT_BARBARIAN_KING_FRITIGERN_TEXT">
 			<Text>公元376年，匈人西进，哥特人被逼到多瑙河边，弗里提根率族人渡河，入罗马帝国避难。罗马军官任由难民挨饿，又拿狗肉换他们的子女为奴，哥特人忍无可忍，举兵反叛。378年8月9日，东罗马皇帝瓦伦斯不等西罗马援军到来，便在阿德里安堡城外进攻哥特营地。两军酣战之际，外出的哥特骑兵杀回战场，直冲罗马军侧翼。罗马人一败涂地，瓦伦斯与三分之二的将士战死。</Text>
 		</Row>
 		<Row Tag="TXT_KEY_UNIT_BARBARIAN_KING_THEODORIC">
-			<Text>[COLOR_YELLOW]狄奥多里克大帝[ENDCOLOR]</Text>
+			<Text>[ICON_PIRATE] [COLOR_NEGATIVE_TEXT]狄奥多里克大帝[ENDCOLOR]</Text>
 		</Row>
 		<Row Tag="TXT_KEY_UNIT_BARBARIAN_KING_THEODORIC_TEXT">
 			<Text>狄奥多里克生于454年，少年时在君士坦丁堡为质十年，后来成为东哥特国王。488年，皇帝芝诺派他进军意大利，讨伐废黜西罗马末帝的奥多亚塞。两军鏖战四年，终于议和，约定共治。493年，狄奥多里克进入拉文纳，不出数日便在宴席上杀死了对手。以血开场的统治，却为意大利带来了三十三年太平：他沿用罗马的法律与官制，修复水道和城墙。</Text>
 		</Row>
 		<Row Tag="TXT_KEY_UNIT_BARBARIAN_KING_ARMINIUS">
-			<Text>[COLOR_YELLOW]阿米尼乌斯[ENDCOLOR]</Text>
+			<Text>[ICON_PIRATE] [COLOR_NEGATIVE_TEXT]阿米尼乌斯[ENDCOLOR]</Text>
 		</Row>
 		<Row Tag="TXT_KEY_UNIT_BARBARIAN_KING_ARMINIUS_TEXT">
 			<Text>阿米尼乌斯是切鲁西部落首领之子，曾在罗马军中效力，获授罗马公民权与骑士身份，深得总督瓦鲁斯信任。公元9年，他暗中联合数个日耳曼部落，谎称远方有人作乱，诱使瓦鲁斯改道。三个罗马军团走进条顿堡森林，在行军途中连日遭到伏击，全军覆没，瓦鲁斯自尽。据说奥古斯都闻讯后哀呼：“瓦鲁斯，还我军团！”此后罗马再也未能长久控制莱茵河以东。公元21年，阿米尼乌斯死于自己的亲族之手。</Text>
 		</Row>
 		<Row Tag="TXT_KEY_UNIT_BARBARIAN_KING_ROLLO">
-			<Text>[COLOR_YELLOW]罗洛[ENDCOLOR]</Text>
+			<Text>[ICON_PIRATE] [COLOR_NEGATIVE_TEXT]罗洛[ENDCOLOR]</Text>
 		</Row>
 		<Row Tag="TXT_KEY_UNIT_BARBARIAN_KING_ROLLO_TEXT">
 			<Text>维京首领罗洛沿塞纳河劫掠城镇多年。911年，西法兰克国王查理三世在埃普特河畔圣克莱尔与他议和，割让鲁昂一带的土地。罗洛则接受洗礼，为国王镇守河口，抵御其他维京人。传说受封时他不肯亲吻国王的脚，只派一名部下代劳，那人竟把国王的脚高高提起，将查理掀了个仰面朝天。这片“北方人之地”后来得名诺曼底。1066年，罗洛的后裔征服者威廉夺取了英格兰王位。</Text>
 		</Row>
 		<Row Tag="TXT_KEY_UNIT_BARBARIAN_KING_ALFRED">
-			<Text>[COLOR_YELLOW]阿尔弗雷德大帝[ENDCOLOR]</Text>
+			<Text>[ICON_PIRATE] [COLOR_NEGATIVE_TEXT]阿尔弗雷德大帝[ENDCOLOR]</Text>
 		</Row>
 		<Row Tag="TXT_KEY_UNIT_BARBARIAN_KING_ALFRED_TEXT">
 			<Text>871年阿尔弗雷德即位为威塞克斯国王时，英格兰诸国正接连沦于丹麦人之手。878年冬，丹麦人奇袭奇彭纳姆，他只带少数随从逃入阿塞尔内的沼泽。数月之后，他率军重出，在爱丁顿大败丹麦首领古思鲁姆。为保卫王国，他新建和修缮了约三十座设防城镇，称为“堡寨”，境内百姓至多走上一天，便有堡寨可避。他还推动将典籍译成英语，并亲自执笔。</Text>
 		</Row>
 		<Row Tag="TXT_KEY_UNIT_BARBARIAN_KING_GENSERIC">
-			<Text>[COLOR_YELLOW]盖萨里克[ENDCOLOR]</Text>
+			<Text>[ICON_PIRATE] [COLOR_NEGATIVE_TEXT]盖萨里克[ENDCOLOR]</Text>
 		</Row>
 		<Row Tag="TXT_KEY_UNIT_BARBARIAN_KING_GENSERIC_TEXT">
 			<Text>盖萨里克于428年成为汪达尔国王，次年便举族渡海，从西班牙迁往北非。439年，他出其不意夺下迦太基及其港口，汪达尔舰队从此横行西地中海。455年，他在罗马附近登陆，将这座城市洗劫了整整十四天，连皇后欧多克西娅和她的女儿们也一并掳走。468年，东西罗马合派庞大舰队前来征讨。盖萨里克假意求和，等到风向一转，便放出火船，将停泊的敌舰烧成一片火海。</Text>
 		</Row>
 		<Row Tag="TXT_KEY_UNIT_BARBARIAN_KING_MODU">
-			<Text>[COLOR_YELLOW]冒顿单于[ENDCOLOR]</Text>
+			<Text>[ICON_PIRATE] [COLOR_NEGATIVE_TEXT]冒顿单于[ENDCOLOR]</Text>
 		</Row>
 		<Row Tag="TXT_KEY_UNIT_BARBARIAN_KING_MODU_TEXT">
 			<Text>冒顿造鸣镝，教部下骑射，下令道：“鸣镝所射而不悉射者，斩之。”他先射自己的良马，又射自己的爱妻，左右有不敢射者，立斩。待到鸣镝射向父亲头曼单于，再无一人迟疑。公元前209年，冒顿自立为单于，此后横扫草原诸部，建立起强大的匈奴帝国。公元前200年，他以精骑将汉高祖围困于白登山七日。自此汉朝以宗室女和亲，岁奉絮缯酒食，以求边境安宁。</Text>
