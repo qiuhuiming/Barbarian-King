@@ -12,6 +12,7 @@ The CIV5MPDLL build must include the promotion rework and its updated database s
 - **Raging Barbarians.** With this game option camps start earlier and send out units faster, and kings build empires instead of burning cities. See [Raging Barbarians](#raging-barbarians). The option no longer gives units +25% against barbarians.
 - **Barbarian Kings.** From turn 5 on at Standard speed, a camp can turn into a city ruled by a king, if he can reach a civilization or a city-state from there. Every camp tries on its own, so several kings rise early. Test games on Standard maps with city-states had on average 1 king by turn 10, 4 by turn 20, 6 by turn 30 and 7 by turn 40. The first turn and the chance follow the game speed like the cost of buildings.
 - **Tribes.** The troops trained in a king's city are his tribe and follow him alone. The city starts with Walls, Barracks and an Armory. It trains only military units, 3 times as fast as normal (+200%), and faster still in every later era (+100% each), because units cost more and more. At 20 troops, not counting the king, it orders no new units, and pillaging brings no more reinforcements. Barbarians from camps live as before.
+- **A race for his cities.** Computer players plan sieges of the cities that kings hold, as they do in a war against a civilization, and value a king's own city most. They need spare troops, only know the cities that they have found, keep guards at home, and put a war that goes badly first.
 - **Difficulty.** Kings keep up with the computer players: their cities get the same discount on units. Tribes are stronger against cities on every higher level, and larger from Emperor on. See [Difficulty](#difficulty).
 - **Invasions.** The king leads his tribe against the cities of civilizations, human or AI, and of city-states, and burns them down one after the other. With Raging Barbarians he keeps them.
 - **Win him over.** Defeat the king or take his city, and both are yours.
@@ -176,6 +177,7 @@ python -m civ5_mod_builder --from "Barbarian King (v 1)/Barbarian King (v 1).civ
 - **狂暴野蛮人**：开启该游戏选项后，营地会更早出现、更快出兵，蛮王不再焚城，而是建立自己的帝国。详见[狂暴野蛮人](#狂暴野蛮人)。该选项不再使单位对蛮族+25%战斗力。
 - **蛮族之王**：从第5回合起（标准速度），若附近有文明或城邦，蛮族营地可能变为由蛮王统治的城市。每个营地独立判定，因此前期就会出现多位蛮王：在有城邦的标准地图测试对局中，平均到第10回合约有1位，第20回合约4位，第30回合约6位，第40回合约7位。起始回合与概率像建筑花费一样随游戏速度变化。
 - **部族**：蛮王城市训练的部队组成他的部族，只听他号令。城市自带城墙、军营和军械所，只训练军事单位，训练速度+200%，此后每进入一个新时代再+100%，以跟上单位造价的上涨。部族兵力达到20个单位时（不含蛮王），城市暂停安排新的训练，劫掠也不再带来援军。营地的蛮族与部族无关，行为照旧。
+- **争夺蛮王城市**：AI 会像对其他文明作战时那样，有计划地围攻蛮王占据的城市，并最看重蛮王自己的城市。AI 只会在兵力有余时出征，只了解自己已发现的城市，会在本土留下守军，并优先应对不利的战争。
 - **难度**：蛮王与 AI 齐头并进，蛮王城市训练单位享有与 AI 相同的折扣。难度每高一级，部族攻城更强；“一方霸主”（Emperor）及以上难度，部族规模也更大。详见[难度](#难度)。
 - **入侵**：蛮王会亲率部族攻打文明和城邦的城市，并逐一焚毁，玩家与 AI 一视同仁。开启“狂暴野蛮人”时则会占据这些城市。
 - **收服蛮王**：击败蛮王或攻占他的城市，人与城都归你所有。

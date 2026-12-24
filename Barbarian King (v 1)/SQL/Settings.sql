@@ -177,3 +177,23 @@ UPDATE Defines SET Value = 10 WHERE Name = 'BARBARIAN_RAID_TURNS';
 UPDATE Defines SET Value = 50 WHERE Name = 'BARBARIAN_RAID_LOSS_PERCENT';
 -- The land around a city reaches this far. Defenders within it count, too.
 UPDATE Defines SET Value = 3 WHERE Name = 'BARBARIAN_RAID_DEFENSE_RANGE';
+
+-- ==================== Sieges by computer players ====================
+-- Computer players plan attacks on the cities that kings hold, with the same armies as in a war against a civilization. They only know
+-- the cities that they have found, and judge them by what they see. Their home defense and every guard of a city stay, and a war that
+-- goes badly comes first. 0 = their units only attack such a city when they happen to see it.
+UPDATE Defines SET Value = 1 WHERE Name = 'BARBARIAN_SIEGES';
+-- Tiles from one of their own cities to the target.
+UPDATE Defines SET Value = 20 WHERE Name = 'BARBARIAN_SIEGE_RANGE';
+-- They go if their army is this strong compared to what they see of the defense, in percent, and turn back below the second number.
+UPDATE Defines SET Value = 150 WHERE Name = 'BARBARIAN_SIEGE_STRENGTH_PERCENT';
+UPDATE Defines SET Value = 75 WHERE Name = 'BARBARIAN_SIEGE_RETREAT_PERCENT';
+-- An army that has not reached the city after so many turns goes home.
+UPDATE Defines SET Value = 30 WHERE Name = 'BARBARIAN_SIEGE_MAX_TURNS';
+-- What a city is worth to them, in percent of an ordinary one of its size: the king's own, and with Raging Barbarians so much more for
+-- each other city that he holds, because the victor gets them all.
+UPDATE Defines SET Value = 200 WHERE Name = 'BARBARIAN_SIEGE_KING_PERCENT';
+UPDATE Defines SET Value = 100 WHERE Name = 'BARBARIAN_SIEGE_EMPIRE_PERCENT';
+-- One that is this close to a city of theirs is a threat, and its value is multiplied by this percentage.
+UPDATE Defines SET Value = 8 WHERE Name = 'BARBARIAN_SIEGE_THREAT_RANGE';
+UPDATE Defines SET Value = 150 WHERE Name = 'BARBARIAN_SIEGE_THREAT_PERCENT';
