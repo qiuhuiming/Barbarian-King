@@ -5,7 +5,7 @@
 			<Text>Barbarian King</Text>
 		</Row>
 		<Row Tag="TXT_KEY_UNIT_BARBARIAN_KING_STRATEGY">
-			<Text>No city can train a Barbarian King. You have to beat him first.[NEWLINE][NEWLINE][COLOR_UNIT_TEXT]His Rise:[ENDCOLOR][NEWLINE][ICON_BULLET]From turn 5 on (Standard speed), a Barbarian Encampment can turn into a city ruled by a King. Each King appears at most once per game.[NEWLINE][ICON_BULLET]As long as he is wild, he becomes as strong as the best unit of his kind that the Barbarians know.[NEWLINE][NEWLINE][COLOR_NEGATIVE_TEXT]His Tribe:[ENDCOLOR][NEWLINE][ICON_BULLET]The troops trained in his city follow him to war. Depending on the difficulty level, they have +125% to +300% [ICON_STRENGTH] Combat Strength when attacking cities.[NEWLINE][ICON_BULLET]They burn the cities they take. Each one gives the whole tribe +20% [ICON_STRENGTH] Combat Strength and +20 Max. HP for good, up to 5 times.[NEWLINE][ICON_BULLET]Original capitals and Holy Cities do not burn. The tribe holds them and trains troops there. While it holds the original capital of a civilization, it has +50% [ICON_STRENGTH] Combat Strength against that civilization.[NEWLINE][NEWLINE][COLOR_POSITIVE_TEXT]Your Prize:[ENDCOLOR][NEWLINE][ICON_BULLET]Defeat him or take his city, and both are yours. He keeps his promotions, even when upgraded.[NEWLINE][NEWLINE][COLOR_MAGENTA]Counter Tactics:[ENDCOLOR][NEWLINE][ICON_BULLET]Strike early. His tribe grows from turn to turn, and stronger with every city it burns.[NEWLINE][ICON_BULLET]His wounded heal only next to him and in or next to the tribe's cities. Kill them before they get back there.[NEWLINE][ICON_BULLET]When he marches out, only a few troops guard his home. Take that city, and he is yours as well.</Text>
+			<Text>No city can train a Barbarian King. You have to beat him first.[NEWLINE][NEWLINE][COLOR_UNIT_TEXT]His Rise:[ENDCOLOR][NEWLINE][ICON_BULLET]From turn 5 on (Standard speed), a Barbarian Encampment can turn into a city ruled by a King. Each King appears at most once per game.[NEWLINE][ICON_BULLET]As long as he is wild, he becomes as strong and as fast as the best units of his kind that the Barbarians know. Fritigern and Arminius become tanks, and Kings at sea reach the ocean.[NEWLINE][ICON_BULLET]He gains experience in every fight and chooses promotions.[NEWLINE][NEWLINE][COLOR_NEGATIVE_TEXT]His Tribe:[ENDCOLOR][NEWLINE][ICON_BULLET]The troops trained in his city follow him to war. Depending on the difficulty level, they have +125% to +300% [ICON_STRENGTH] Combat Strength when attacking cities.[NEWLINE][ICON_BULLET]They burn the cities they take, except with Raging Barbarians. Each city burned gives the whole tribe +20% [ICON_STRENGTH] Combat Strength and +20 Max. HP for good, up to 5 times.[NEWLINE][ICON_BULLET]Original capitals and Holy Cities never burn. The tribe holds them and trains troops there. Holding an original capital gives it +50% [ICON_STRENGTH] Combat Strength against the civilization that founded it.[NEWLINE][NEWLINE][COLOR_YELLOW]With Raging Barbarians:[ENDCOLOR][NEWLINE][ICON_BULLET]The tribe holds every city it takes. Each one gives the bonus of a burned city, but only while it is held.[NEWLINE][ICON_BULLET]Plunder heals the tribe and builds up its cities.[NEWLINE][ICON_BULLET]Military units killed by the tribe join it with half of their HP.[NEWLINE][ICON_BULLET]Whoever wins the King gets all his cities.[NEWLINE][NEWLINE][COLOR_POSITIVE_TEXT]Your Prize:[ENDCOLOR][NEWLINE][ICON_BULLET]Defeat him or take his own city, and both are yours. He keeps his strength, Movement, experience and promotions, even when upgraded.[NEWLINE][NEWLINE][COLOR_MAGENTA]Counter Tactics:[ENDCOLOR][NEWLINE][ICON_BULLET]Strike early. His tribe grows from turn to turn, and with every city it takes.[NEWLINE][ICON_BULLET]His wounded heal next to him and in or next to the tribe's cities. Kill them before they get back there.[NEWLINE][ICON_BULLET]When he marches out, only a few troops guard his own city. Take it, and he is yours as well.</Text>
 		</Row>
 		<Row Tag="TXT_KEY_UNIT_BARBARIAN_KING_VERCINGETORIX">
 			<Text>[ICON_PIRATE] [COLOR_NEGATIVE_TEXT]Vercingetorix[ENDCOLOR]</Text>
@@ -71,7 +71,7 @@
 			<Text>Barbarian King</Text>
 		</Row>
 		<Row Tag="TXT_KEY_PROMOTION_BARBARIAN_KING_HELP">
-			<Text>[ICON_BULLET]+50% [ICON_STRENGTH] Combat Strength.[NEWLINE][ICON_BULLET]+50 Max. HP.[NEWLINE][ICON_BULLET]Never loses base [ICON_STRENGTH] Combat Strength when upgraded.[NEWLINE][ICON_BULLET]Never disbanded for lack of [ICON_GOLD] Gold.</Text>
+			<Text>[ICON_BULLET]+50% [ICON_STRENGTH] Combat Strength.[NEWLINE][ICON_BULLET]+50 Max. HP.[NEWLINE][ICON_BULLET]Never loses base [ICON_STRENGTH] Combat Strength or [ICON_MOVES] Movement when upgraded.[NEWLINE][ICON_BULLET]Never disbanded for lack of [ICON_GOLD] Gold.</Text>
 		</Row>
 		<Row Tag="TXT_KEY_PROMOTION_KING_VERCINGETORIX">
 			<Text>Defiance of Alesia</Text>
@@ -161,7 +161,7 @@
 			<Text>Whistling Arrows</Text>
 		</Row>
 		<Row Tag="TXT_KEY_PROMOTION_KING_MODU_HELP">
-			<Text>[ICON_BULLET]After every tile he moves, he shoots at a random adjacent enemy unit for 50% of his ranged damage.[NEWLINE][ICON_BULLET]These shots use up no attacks and have no limit per turn.</Text>
+			<Text>[ICON_BULLET]+30% [ICON_STRENGTH] Combat Strength, also for his ranged attacks.[NEWLINE][ICON_BULLET]After every tile he moves, he shoots at a random adjacent enemy unit for 50% of his ranged damage.[NEWLINE][ICON_BULLET]These shots use up no attacks and have no limit per turn.</Text>
 		</Row>
 		<Row Tag="TXT_KEY_PROMOTION_KING_BURH_COOLDOWN">
 			<Text>Burh Newly Built</Text>
@@ -194,7 +194,7 @@
 			<Text>{1_King:textkey} is marching on {2_City:textkey} with his tribe! If the city falls, they will burn it. Only an original capital or a Holy City is spared, and held. Then they will march on the next one.</Text>
 		</Row>
 		<Row Tag="TXT_KEY_NOTIFICATION_BARBARIAN_INVASION_KEEP">
-			<Text>{1_King:textkey} is marching on {2_City:textkey} with his whole tribe! They will keep the city if they take it, and then move on to the next one.</Text>
+			<Text>{1_King:textkey} is marching on {2_City:textkey} with his tribe! If the city falls, they will keep it and train troops there. Then they will march on the next one.</Text>
 		</Row>
 		<Row Tag="TXT_KEY_NOTIFICATION_SUMMARY_BARBARIAN_INVASION">
 			<Text>A Barbarian King is marching on your city!</Text>
@@ -215,7 +215,7 @@
 			<Text>{1_King:textkey} has taken {2_City:textkey} and trains his troops there! If this is the original capital of a civilization, his tribe has +50% [ICON_STRENGTH] Combat Strength against that civilization until the city is taken from him.</Text>
 		</Row>
 		<Row Tag="TXT_KEY_NOTIFICATION_BARBARIAN_CITY_KEPT">
-			<Text>{1_King:textkey} has taken {2_City:textkey} and now trains his troops there. Every city that he holds makes his tribe stronger. Whoever defeats him gets them all.</Text>
+			<Text>{1_King:textkey} has taken {2_City:textkey} and trains his troops there! Each captured city gives his tribe +20% [ICON_STRENGTH] Combat Strength and +20 Max. HP while he holds it, up to 5 times. Whoever defeats him gets them all.</Text>
 		</Row>
 		<Row Tag="TXT_KEY_NOTIFICATION_SUMMARY_BARBARIAN_CITY_HELD">
 			<Text>Barbarians have occupied a city!</Text>
@@ -230,23 +230,23 @@
 			<Text>{1_King:textkey} has lost his city and swears loyalty to you! He now fights in your army.</Text>
 		</Row>
 		<Row Tag="TXT_KEY_NOTIFICATION_BARBARIAN_EMPIRE_SURRENDERED">
-			<Text>You have defeated {1_King:textkey}! He now fights for you, and his whole empire is yours: {2_City:textkey}, and {3_Num} more that he had captured.</Text>
+			<Text>{1_King:textkey} is beaten and swears loyalty to you! He now fights in your army, and his whole empire is yours: {2_City:textkey} and {3_Num} more that he had captured.</Text>
 		</Row>
 		<Row Tag="TXT_KEY_NOTIFICATION_BARBARIAN_EMPIRE_CAPTURED">
-			<Text>You have taken the city of {1_King:textkey}. He now fights for you, and the rest of his empire is yours as well. Cities that he had captured: {2_Num}.</Text>
+			<Text>{1_King:textkey} has lost his city and swears loyalty to you! He now fights in your army, and the rest of his empire is yours as well. Cities that he had captured: {2_Num}.</Text>
 		</Row>
 		<Row Tag="TXT_KEY_NOTIFICATION_SUMMARY_BARBARIAN_KING_CAPTURED">
 			<Text>A Barbarian King has joined you!</Text>
 		</Row>
 		<Row Tag="TXT_KEY_NOTIFICATION_BARBARIAN_TURNCOAT">
-			<Text>Your {2_Unit:textkey} fell to the tribe of {1_King:textkey} and now fights for it. Other units that you lose to the tribe this turn may join it as well.</Text>
+			<Text>Your {2_Unit:textkey} fell to the tribe of {1_King:textkey} and now fights in its ranks! Other units that you lose to the tribe this turn may join it as well.</Text>
 		</Row>
 		<Row Tag="TXT_KEY_NOTIFICATION_SUMMARY_BARBARIAN_TURNCOAT">
 			<Text>Your fallen troops have joined the Barbarians!</Text>
 		</Row>
 		<!-- The game's own help text of the option Raging Barbarians -->
 		<Replace Tag="TXT_KEY_GAME_OPTION_RAGING_BARBARIANS_HELP">
-			<Text>Barbarian camps send out troops sooner and faster. Barbarian Kings keep the cities they capture instead of burning them, and whoever defeats a king takes his whole empire.</Text>
+			<Text>Barbarian camps send out troops sooner and faster. Barbarian Kings keep the cities they take, and whoever defeats a King takes his whole empire. Plunder heals a King's troops and builds up his cities. Military units killed by his tribe join it with half of their HP.</Text>
 		</Replace>
 	</Language_en_US>
 </GameData>

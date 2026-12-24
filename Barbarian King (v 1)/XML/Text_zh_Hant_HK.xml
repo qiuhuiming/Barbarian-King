@@ -5,7 +5,7 @@
 			<Text>蠻族之王</Text>
 		</Row>
 		<Row Tag="TXT_KEY_UNIT_BARBARIAN_KING_STRATEGY">
-			<Text>蠻族之王無法訓練，只能在戰場上收服。[NEWLINE][NEWLINE][COLOR_UNIT_TEXT]崛起：[ENDCOLOR][NEWLINE][ICON_BULLET]從第5回合起（標準速度），蠻族營地可能變為由蠻王統治的城市。每位蠻王每場遊戲最多出現一次。[NEWLINE][ICON_BULLET]歸降之前，他的戰鬥力會隨蠻族科技提升，與蠻族已掌握的同類最強單位看齊。[NEWLINE][NEWLINE][COLOR_NEGATIVE_TEXT]部族：[ENDCOLOR][NEWLINE][ICON_BULLET]蠻王城市訓練的部隊組成他的部族，隨他出征。攻擊城市時+125%至+300%[ICON_STRENGTH]戰鬥力，視難度而定。[NEWLINE][ICON_BULLET]部族會焚毀攻佔的城市。每焚毀一座，全族永久+20%[ICON_STRENGTH]戰鬥力、+20最大生命值，最多5次。[NEWLINE][ICON_BULLET]原始首都和聖城無法焚毀，部族會將其佔領並就地練兵。佔據某文明的原始首都期間，對該文明+50%[ICON_STRENGTH]戰鬥力。[NEWLINE][NEWLINE][COLOR_POSITIVE_TEXT]收服：[ENDCOLOR][NEWLINE][ICON_BULLET]擊敗蠻王或攻佔他的城市，人與城都歸您所有。他的晉升全部保留，升級後也不會失去。[NEWLINE][NEWLINE][COLOR_MAGENTA]對抗戰術：[ENDCOLOR][NEWLINE][ICON_BULLET]趁早動手。部族兵力逐回合壯大，每焚毀一座城市還會變得更強。[NEWLINE][ICON_BULLET]部族的傷兵只有在蠻王身旁，或在部族城市之中及其相鄰地格，才能回復生命值。別讓他們退回去。[NEWLINE][ICON_BULLET]蠻王出征時，後方只留少數兵力守城。攻下他的城市，他也會隨之歸降。</Text>
+			<Text>蠻族之王無法訓練，只能在戰場上收服。[NEWLINE][NEWLINE][COLOR_UNIT_TEXT]崛起：[ENDCOLOR][NEWLINE][ICON_BULLET]從第5回合起（標準速度），蠻族營地可能變為由蠻王統治的城市。每位蠻王每場遊戲最多出現一次。[NEWLINE][ICON_BULLET]歸降之前，他的戰鬥力和移動力會隨蠻族科技提升，與蠻族已掌握的同類最強單位看齊。弗里提根與阿米尼烏斯可成長為坦克，海上蠻王則能駛入遠洋。[NEWLINE][ICON_BULLET]他在每次戰鬥中獲得經驗，並選擇晉升。[NEWLINE][NEWLINE][COLOR_NEGATIVE_TEXT]部族：[ENDCOLOR][NEWLINE][ICON_BULLET]蠻王城市訓練的部隊組成他的部族，隨他出征。攻擊城市時+125%至+300%[ICON_STRENGTH]戰鬥力，視難度而定。[NEWLINE][ICON_BULLET]除非開啟「狂暴野蠻人」，部族會焚毀攻佔的城市。每焚毀一座，全族永久+20%[ICON_STRENGTH]戰鬥力、+20最大生命值，最多5次。[NEWLINE][ICON_BULLET]原始首都和聖城不會被焚毀，部族會將其佔領並就地練兵。佔據某文明的原始首都期間，對該文明+50%[ICON_STRENGTH]戰鬥力。[NEWLINE][NEWLINE][COLOR_YELLOW]開啟「狂暴野蠻人」時：[ENDCOLOR][NEWLINE][ICON_BULLET]部族會佔據攻下的每座城市。每座帶來與焚城相同的加成，但僅在佔據期間有效。[NEWLINE][ICON_BULLET]劫掠會治療部族，並建設部族的城市。[NEWLINE][ICON_BULLET]被部族擊殺的軍事單位會以一半生命值加入部族。[NEWLINE][ICON_BULLET]收服蠻王者將接收他的所有城市。[NEWLINE][NEWLINE][COLOR_POSITIVE_TEXT]收服：[ENDCOLOR][NEWLINE][ICON_BULLET]擊敗蠻王或攻佔他自己的城市，人與城都歸您所有。他的戰鬥力、移動力、經驗和晉升全部保留，升級後也不會失去。[NEWLINE][NEWLINE][COLOR_MAGENTA]對抗戰術：[ENDCOLOR][NEWLINE][ICON_BULLET]趁早動手。部族兵力逐回合壯大，每攻下一座城市還會變得更強。[NEWLINE][ICON_BULLET]部族的傷兵會在蠻王身旁，或在部族城市之中及其相鄰地格回復生命值。別讓他們退回去。[NEWLINE][ICON_BULLET]蠻王出征時，他自己的城市只留少數兵力防守。攻下它，他也會隨之歸降。</Text>
 		</Row>
 		<Row Tag="TXT_KEY_UNIT_BARBARIAN_KING_VERCINGETORIX">
 			<Text>[ICON_PIRATE] [COLOR_NEGATIVE_TEXT]維欽托利[ENDCOLOR]</Text>
@@ -71,7 +71,7 @@
 			<Text>蠻族之王</Text>
 		</Row>
 		<Row Tag="TXT_KEY_PROMOTION_BARBARIAN_KING_HELP">
-			<Text>[ICON_BULLET]+50%[ICON_STRENGTH]戰鬥力。[NEWLINE][ICON_BULLET]+50最大生命值。[NEWLINE][ICON_BULLET]升級時基礎[ICON_STRENGTH]戰鬥力不會降低。[NEWLINE][ICON_BULLET]不會因缺少[ICON_GOLD]金幣而被解散。</Text>
+			<Text>[ICON_BULLET]+50%[ICON_STRENGTH]戰鬥力。[NEWLINE][ICON_BULLET]+50最大生命值。[NEWLINE][ICON_BULLET]升級時基礎[ICON_STRENGTH]戰鬥力和[ICON_MOVES]移動力不會降低。[NEWLINE][ICON_BULLET]不會因缺少[ICON_GOLD]金幣而被解散。</Text>
 		</Row>
 		<Row Tag="TXT_KEY_PROMOTION_KING_VERCINGETORIX">
 			<Text>遇強則強</Text>
@@ -161,7 +161,7 @@
 			<Text>鳴鏑</Text>
 		</Row>
 		<Row Tag="TXT_KEY_PROMOTION_KING_MODU_HELP">
-			<Text>[ICON_BULLET]每移動一格，便隨機射擊一個相鄰敵方單位，造成遠程攻擊傷害的50%。[NEWLINE][ICON_BULLET]不消耗攻擊次數，每回合次數不限。</Text>
+			<Text>[ICON_BULLET]+30%[ICON_STRENGTH]戰鬥力，遠程攻擊同樣有效。[NEWLINE][ICON_BULLET]每移動一格，便隨機射擊一個相鄰敵方單位，造成遠程攻擊傷害的50%。[NEWLINE][ICON_BULLET]不消耗攻擊次數，每回合次數不限。</Text>
 		</Row>
 		<Row Tag="TXT_KEY_PROMOTION_KING_BURH_COOLDOWN">
 			<Text>堡寨初成</Text>
@@ -194,7 +194,7 @@
 			<Text>{1_King:textkey}率部族大軍殺向{2_City:textkey}！城破之日，便是焚城之時，唯有原始首都和聖城會被佔據。隨後，他們將撲向下一座城市。</Text>
 		</Row>
 		<Row Tag="TXT_KEY_NOTIFICATION_BARBARIAN_INVASION_KEEP">
-			<Text>{1_King:textkey}率領整個部族向{2_City:textkey}進軍！一旦破城，他們會將其佔據，再進攻下一座城市。</Text>
+			<Text>{1_King:textkey}率部族大軍殺向{2_City:textkey}！一旦城破，他們便會佔據此城，就地練兵。隨後，他們將撲向下一座城市。</Text>
 		</Row>
 		<Row Tag="TXT_KEY_NOTIFICATION_SUMMARY_BARBARIAN_INVASION">
 			<Text>蠻族之王大軍壓境！</Text>
@@ -215,7 +215,7 @@
 			<Text>{1_King:textkey}佔領了{2_City:textkey}，並在城中練兵！若此城是某文明的原始首都，在它被奪回之前，他的部族對該文明+50%[ICON_STRENGTH]戰鬥力。</Text>
 		</Row>
 		<Row Tag="TXT_KEY_NOTIFICATION_BARBARIAN_CITY_KEPT">
-			<Text>{1_King:textkey}佔領了{2_City:textkey}，並在城中訓練部隊。他每佔據一座城市，部族便更強一分；擊敗他的人將接收所有這些城市。</Text>
+			<Text>{1_King:textkey}佔領了{2_City:textkey}，並在城中練兵！每佔據一座攻下的城市，他的部族+20%[ICON_STRENGTH]戰鬥力、+20最大生命值，最多計5座，失去城市則失去加成。擊敗他的人將接收所有這些城市。</Text>
 		</Row>
 		<Row Tag="TXT_KEY_NOTIFICATION_SUMMARY_BARBARIAN_CITY_HELD">
 			<Text>蠻族佔領了一座城市！</Text>
@@ -230,23 +230,23 @@
 			<Text>{1_King:textkey}失去了自己的城市，向您宣誓效忠！他從此為您而戰。</Text>
 		</Row>
 		<Row Tag="TXT_KEY_NOTIFICATION_BARBARIAN_EMPIRE_SURRENDERED">
-			<Text>你擊敗了{1_King:textkey}！他從此為你而戰，他的整個帝國也歸你所有：{2_City:textkey}，以及他攻佔的另外{3_Num}座城市。</Text>
+			<Text>{1_King:textkey}兵敗歸降，向您宣誓效忠！他從此為您而戰，他的整個帝國也歸您所有：{2_City:textkey}，以及他攻佔的另外{3_Num}座城市。</Text>
 		</Row>
 		<Row Tag="TXT_KEY_NOTIFICATION_BARBARIAN_EMPIRE_CAPTURED">
-			<Text>你攻佔了{1_King:textkey}的城市。他從此為你而戰，帝國的其餘城市也歸你所有，共{2_Num}座。</Text>
+			<Text>{1_King:textkey}失去了自己的城市，向您宣誓效忠！他從此為您而戰，他攻佔的其餘{2_Num}座城市也歸您所有。</Text>
 		</Row>
 		<Row Tag="TXT_KEY_NOTIFICATION_SUMMARY_BARBARIAN_KING_CAPTURED">
 			<Text>蠻族之王歸降！</Text>
 		</Row>
 		<Row Tag="TXT_KEY_NOTIFICATION_BARBARIAN_TURNCOAT">
-			<Text>你的{2_Unit:textkey}敗於{1_King:textkey}的部族，如今為其而戰。本回合被該部族擊殺的其他單位也可能加入其中。</Text>
+			<Text>您的{2_Unit:textkey}敗於{1_King:textkey}的部族，轉而為其效力！本回合被該部族擊殺的其他單位也可能加入其中。</Text>
 		</Row>
 		<Row Tag="TXT_KEY_NOTIFICATION_SUMMARY_BARBARIAN_TURNCOAT">
-			<Text>你陣亡的部隊加入了蠻族！</Text>
+			<Text>您陣亡的部隊加入了蠻族！</Text>
 		</Row>
 		<!-- The game's own help text of the option Raging Barbarians -->
 		<Replace Tag="TXT_KEY_GAME_OPTION_RAGING_BARBARIANS_HELP">
-			<Text>蠻族營地會更早、更快地出兵。蠻王會佔據攻下的城市，而不再將其焚毀；擊敗蠻王者將接收他的整個帝國。</Text>
+			<Text>蠻族營地會更早、更快地出兵。蠻王會佔據攻下的城市，擊敗蠻王者將接收他的整個帝國。劫掠會治療蠻王的部隊，並建設他的城市。被他的部族擊殺的軍事單位會以一半生命值加入該部族。</Text>
 		</Replace>
 	</Language_zh_Hant_HK>
 </GameData>
