@@ -37,7 +37,8 @@ UPDATE Defines SET Value = 0 WHERE Name = 'BARBARIAN_RAGING_COMBAT_MODIFIER';
 -- Turns are for Standard speed, as above. Distances are in tiles.
 
 -- Strength. Combat Strength in percent when the tribe attacks a city. Unlike other barbarians it can take one.
--- The difficulty level adds to this number, see below: from 20 in total on Settler to 160 on Deity.
+-- The difficulty level adds to this number, see below: from 20 in total on Settler to 160 on Deity,
+-- and to no more than 80 against the cities of human players.
 UPDATE Defines SET Value = 0 WHERE Name = 'BARBARIAN_TRIBE_CITY_ATTACK_MODIFIER';
 -- Its ships and kings at sea get so many percent of all that: 0 = nothing on any level, 100 = as much as land units. City bonuses that
 -- belong to a unit itself, like those of promotions, stay.
@@ -68,6 +69,10 @@ BEGIN
 END;
 -- Count the levels that are there now: this changes nothing itself, but starts the first trigger.
 UPDATE HandicapInfos SET ID = ID WHERE Type = 'HANDICAP_DEITY';
+-- Computer players have bonuses of their own on higher levels that make up for this, and human players have none. So against a city of a
+-- human player the level adds no more than this one does, 80 on Prince: 20 to 80 up to Prince, and 80 on every level above it. Cities of
+-- computer players and city-states meet the full number. Any level can stand here by its Type. Without this statement all cities are treated alike.
+INSERT OR REPLACE INTO PostDefines(Name, "Key", "Table") VALUES('BARBARIAN_TRIBE_CITY_ATTACK_HUMAN_LEVEL', 'HANDICAP_PRINCE', 'HandicapInfos');
 -- It burns the cities that it takes. Each makes all its units stronger for good, also those that it trains later: Combat Strength in
 -- percent and HP. After so many cities there is no more to gain.
 UPDATE Defines SET Value = 10 WHERE Name = 'BARBARIAN_TRIBE_BURN_STRENGTH';
