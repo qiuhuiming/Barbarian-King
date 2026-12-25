@@ -74,7 +74,7 @@
 			<Text>[ICON_BULLET]+50% [ICON_STRENGTH] Combat Strength.[NEWLINE][ICON_BULLET]+50 Max. HP.[NEWLINE][ICON_BULLET]Never loses base [ICON_STRENGTH] Combat Strength or [ICON_MOVES] Movement when upgraded.[NEWLINE][ICON_BULLET]Never disbanded for lack of [ICON_GOLD] Gold.</Text>
 		</Row>
 		<Row Tag="TXT_KEY_PROMOTION_BARBARIAN_SEA_KING">
-			<Text>Barbarian Sea King</Text>
+			<Text>Barbarian King (Naval)</Text>
 		</Row>
 		<Row Tag="TXT_KEY_PROMOTION_BARBARIAN_SEA_KING_HELP">
 			<Text>[ICON_BULLET]+25% [ICON_STRENGTH] Combat Strength.[NEWLINE][ICON_BULLET]+50 Max. HP.[NEWLINE][ICON_BULLET]Never loses base [ICON_STRENGTH] Combat Strength or [ICON_MOVES] Movement when upgraded.[NEWLINE][ICON_BULLET]Never disbanded for lack of [ICON_GOLD] Gold.</Text>

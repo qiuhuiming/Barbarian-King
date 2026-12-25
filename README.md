@@ -33,7 +33,7 @@ Each king appears at most once per game, the two with ships only by the sea. As 
 
 All of them have two promotions in common:
 
-- *Barbarian King*: +50% Combat Strength and +50 HP. He never loses base Combat Strength or Movement when upgraded and is never disbanded for lack of gold. Rollo and Genseric have *Barbarian Sea King* instead: the same with +25% Combat Strength, because their ships are much stronger than the other kings from the start.
+- *Barbarian King*: +50% Combat Strength and +50 HP. He never loses base Combat Strength or Movement when upgraded and is never disbanded for lack of gold. Rollo and Genseric have *Barbarian King (Naval)* instead: the same with +25% Combat Strength, because their ships are much stronger than the other kings from the start.
 - *Quick Study*, from Super Power: doubles the experience he gains, also while he is wild.
 
 | King | Fights as | Ability |
@@ -184,7 +184,7 @@ python -m civ5_mod_builder --from "Barbarian King (v 1)/Barbarian King (v 1).civ
 - **入侵**：蛮王会亲率部族攻打文明和城邦的城市，并逐一焚毁，玩家与 AI 一视同仁。开启“狂暴野蛮人”时则会占据这些城市。
 - **收服蛮王**：击败蛮王或攻占他的城市，人与城都归你所有。
   - 归降时生命值为一半，下回合起可以行动。
-  - 战斗力、移动力、经验、等级和晋升全部保留，海上蛮王仍可驶入远洋。
+  - 战斗力、移动力、经验、等级和晋升全部保留，海军蛮王仍可驶入远洋。
   - 升级费用与普通单位相同。升级时基础战斗力和移动力不会降低，也会保留自己的名字。
   - 不会因缺少金钱而被解散。
   - 他的部族随之瓦解，残部变为普通蛮族。
@@ -192,7 +192,7 @@ python -m civ5_mod_builder --from "Barbarian King (v 1)/Barbarian King (v 1).civ
 
 ### 八位蛮王
 
-每位蛮王每局最多出现一次，两位海上蛮王只出现在海边。归降之前，他会不断成长：
+每位蛮王每局最多出现一次，两位海军蛮王只出现在海边。归降之前，他会不断成长：
 
 - **战斗力与移动力**：随蛮族科技提升，与蛮族已掌握的同类最强单位看齐。弗里提根与阿米尼乌斯可成长为坦克。
 - **远洋**：蛮族掌握护卫舰后，罗洛与盖萨里克便能驶入远洋。
@@ -200,7 +200,7 @@ python -m civ5_mod_builder --from "Barbarian King (v 1)/Barbarian King (v 1).civ
 
 所有蛮王都拥有两项晋升：
 
-- **蛮族之王**：+50%战斗力，+50最大生命值。升级时基础战斗力和移动力不会降低，不会因缺少金钱而被解散。罗洛和盖萨里克的战船起点远强于其他蛮王，因此改为**海上蛮王**：仅+25%战斗力，其余相同。
+- **蛮族之王**：+50%战斗力，+50最大生命值。升级时基础战斗力和移动力不会降低，不会因缺少金钱而被解散。罗洛和盖萨里克的战船起点远强于其他蛮王，因此改为**蛮族之王（海军）**：仅+25%战斗力，其余相同。
 - **快速学习**（来自超级强权）：获取经验速度加倍，归降之前同样有效。
 
 | 蛮王 | 兵种 | 特色晋升 |
@@ -251,7 +251,7 @@ python -m civ5_mod_builder --from "Barbarian King (v 1)/Barbarian King (v 1).civ
 
 如果其他模组在“超级大国”之上增加难度，部族兵力上限与“超级大国”相同，陆军攻击城市的战斗力每级再+20%：第九级为+180%，第十级为+200%。
 
-战船和海上蛮王在任何难度下都没有这项加成。
+战船和海军蛮王在任何难度下都没有这项加成。
 
 \* 与 AI 相同，此后每个时代再降低：小国寡民1%，地区势力2%，千乘之国5%，一方霸主7%，世界强权9%，超级大国10%。
 
@@ -271,7 +271,7 @@ python -m civ5_mod_builder --from "Barbarian King (v 1)/Barbarian King (v 1).civ
 
 **选择目标**：优先攻打连行军在内最快能拿下的城市。
 
-- 先找没有其他蛮王在攻打的城市；若另一位蛮王离那座城更远，则不必相让。实在没有其他目标时，两个部族会攻打同一座城市。陆上蛮王与海上蛮王分开计算。
+- 先找没有其他蛮王在攻打的城市；若另一位蛮王离那座城更远，则不必相让。实在没有其他目标时，两个部族会攻打同一座城市。陆上蛮王与海军蛮王分开计算。
 - 城邦更受青睐：行军加攻城共需9回合的城邦城市，与共需6回合的文明城市同样诱人。劫掠时同样偏向城邦。
 - 若20格内已没有文明或城邦，则扩大到40格，只选其他部族都没在攻打的对象。
 
@@ -279,7 +279,7 @@ python -m civ5_mod_builder --from "Barbarian King (v 1)/Barbarian King (v 1).civ
 
 **劫掠可能升级为入侵**：兵力一旦足够，劫掠便转为入侵。若兵力折损过半，或已无可劫掠之物，则提前收兵。
 
-**攻城**：“弹丸之地”难度下，部族的陆军攻击城市时+20%战斗力，难度每高一级再+20%，“超级大国”难度下为+160%。战船和海上蛮王没有这项加成。
+**攻城**：“弹丸之地”难度下，部族的陆军攻击城市时+20%战斗力，难度每高一级再+20%，“超级大国”难度下为+160%。战船和海军蛮王没有这项加成。
 
 1. 部队在距城市4格处会合。半数部队或蛮王到达后，最多再等3回合。
 2. 随后清除挡路的守军，兵力足够后一同攻城。城边有位置的单位先就位，其余的才去劫掠。
@@ -295,7 +295,7 @@ python -m civ5_mod_builder --from "Barbarian King (v 1)/Barbarian King (v 1).civ
 
 **战利品**：每攻下一座城市，部族免费获得一个军事单位，允许突破兵力上限（20个，“一方霸主”及以上难度更多）。未达上限时，劫掠改良设施或商路也能获得援军，每回合最多一个。
 
-**海上蛮王**：罗洛和盖萨里克的部队约四分之三是战船。他们率领舰队攻打沿海城市，劫掠渔船和海上商路，陆军则留守基地。
+**海军蛮王**：罗洛和盖萨里克的部队约四分之三是战船。他们率领舰队攻打沿海城市，劫掠渔船和海上商路，陆军则留守基地。
 
 **陆上蛮王**：其余蛮王若临海，战船约占四分之一。他们在陆上作战，只有当本大陆已无城市可攻、且蛮族已掌握海运能力时，才会率军渡海。
 
