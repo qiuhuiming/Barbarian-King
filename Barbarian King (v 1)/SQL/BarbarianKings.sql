@@ -135,13 +135,13 @@ INSERT INTO UnitPromotions_Features(PromotionType, FeatureType, IgnoreFeatureCos
 ('PROMOTION_KING_ARMINIUS', 'FEATURE_JUNGLE', 1, 25);
 
 -- Rollo raids two more improvements on a pillage or a city attack.
-UPDATE UnitPromotions SET MaxHitPointsChange = 100, CityAttack = 75, PillageExtraPlots = 2, CityAttackPillagePlots = 2
+UPDATE UnitPromotions SET MaxHitPointsChange = 50, CityAttack = 25, PillageExtraPlots = 2, CityAttackPillagePlots = 2
 WHERE Type = 'PROMOTION_KING_ROLLO';
 -- Alfred can shoot at his neighbors, and he builds burhs (see below)
 UPDATE UnitPromotions SET RangeChange = 1, RangedStrengthFromCombatPercent = 100, GarrisonedFortHeal = 50 WHERE Type = 'PROMOTION_KING_ALFRED';
 UPDATE UnitPromotions SET RemoveAfterXTurns = 5 WHERE Type = 'PROMOTION_KING_BURH_COOLDOWN';
 -- Any unit of Genseric's owner can take the city while the siege lasts.
-UPDATE UnitPromotions SET MaxHitPointsChange = 100, CityAttack = 75, CityAttackSiegeTurns = 2, SiegeCaptureRadius = 5, SiegeCaptureDamage = 30
+UPDATE UnitPromotions SET MaxHitPointsChange = 50, CityAttack = 25, CityAttackSiegeTurns = 2, SiegeCaptureRadius = 5, SiegeCaptureDamage = 30
 WHERE Type = 'PROMOTION_KING_GENSERIC';
 -- Modu shoots while he rides. CombatPercent makes him stronger than the other kings, hand to hand and with every arrow: it adds to the
 -- 50 of all kings above, so 30 here means 32 and 18 instead of 27 and 15 at the start. Change this number to tune him.

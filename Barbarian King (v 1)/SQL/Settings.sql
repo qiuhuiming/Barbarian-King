@@ -37,8 +37,11 @@ UPDATE Defines SET Value = 0 WHERE Name = 'BARBARIAN_RAGING_COMBAT_MODIFIER';
 -- Turns are for Standard speed, as above. Distances are in tiles.
 
 -- Strength. Combat Strength in percent when the tribe attacks a city. Unlike other barbarians it can take one.
--- The difficulty level adds to this number, see below: from 125 in total on Settler to 300 on Deity.
-UPDATE Defines SET Value = 100 WHERE Name = 'BARBARIAN_TRIBE_CITY_ATTACK_MODIFIER';
+-- The difficulty level adds to this number, see below: from 25 in total on Settler to 200 on Deity.
+UPDATE Defines SET Value = 0 WHERE Name = 'BARBARIAN_TRIBE_CITY_ATTACK_MODIFIER';
+-- Its ships and kings at sea get so many percent of all that: 0 = nothing on any level, 100 = as much as land units. City bonuses that
+-- belong to a unit itself, like those of Rollo and Genseric, stay.
+UPDATE Defines SET Value = 0 WHERE Name = 'BARBARIAN_TRIBE_CITY_ATTACK_SHIP_PERCENT';
 -- On the three highest levels the civilizations are stronger, and the tribes have more units: so many on top of BARBARIAN_TRIBE_MAX_UNITS.
 UPDATE HandicapInfos SET BarbarianTribeMaxUnitsChange = 5 WHERE Type = 'HANDICAP_EMPEROR';
 UPDATE HandicapInfos SET BarbarianTribeMaxUnitsChange = 10 WHERE Type = 'HANDICAP_IMMORTAL';
@@ -66,15 +69,15 @@ END;
 UPDATE HandicapInfos SET ID = ID WHERE Type = 'HANDICAP_DEITY';
 -- It burns the cities that it takes. Each makes all its units stronger for good, also those that it trains later: Combat Strength in
 -- percent and HP. After so many cities there is no more to gain.
-UPDATE Defines SET Value = 20 WHERE Name = 'BARBARIAN_TRIBE_BURN_STRENGTH';
-UPDATE Defines SET Value = 20 WHERE Name = 'BARBARIAN_TRIBE_BURN_HIT_POINTS';
+UPDATE Defines SET Value = 10 WHERE Name = 'BARBARIAN_TRIBE_BURN_STRENGTH';
+UPDATE Defines SET Value = 10 WHERE Name = 'BARBARIAN_TRIBE_BURN_HIT_POINTS';
 UPDATE Defines SET Value = 5 WHERE Name = 'BARBARIAN_TRIBE_BURN_MAX_LEVEL';
 -- With the game option Raging Barbarians it keeps every city that it takes instead, and trains troops there (0 = it burns them in every
 -- game). The three numbers above then count the cities that it holds, without the king's own, and the bonus shrinks when it loses one.
 -- Whoever defeats the king or takes his own city gets all of them.
 UPDATE Defines SET Value = 1 WHERE Name = 'BARBARIAN_TRIBE_RAGING_KEEPS_CITIES';
 -- It holds the original capital of a civilization and trains troops there as well. Combat Strength in percent against its founder meanwhile.
-UPDATE Defines SET Value = 50 WHERE Name = 'BARBARIAN_TRIBE_CAPITAL_MODIFIER';
+UPDATE Defines SET Value = 25 WHERE Name = 'BARBARIAN_TRIBE_CAPITAL_MODIFIER';
 -- Free units for each city that it takes, and for the first improvement or trade route that it pillages in a turn.
 UPDATE Defines SET Value = 1 WHERE Name = 'BARBARIAN_TRIBE_CITY_UNITS';
 UPDATE Defines SET Value = 1 WHERE Name = 'BARBARIAN_TRIBE_PILLAGE_UNITS';
@@ -119,9 +122,11 @@ UPDATE Defines SET Value = 5 WHERE Name = 'BARBARIAN_TRIBE_GUARD_RANGE';
 -- If it keeps the cities that it takes (Raging Barbarians), so many stay by each of those. BARBARIAN_TRIBE_GUARDS is for the king's own city.
 UPDATE Defines SET Value = 1 WHERE Name = 'BARBARIAN_TRIBE_HELD_GUARDS';
 -- Turncoats. With the game option Raging Barbarians a military unit of a civilization or a city-state that the tribe kills can join it: the
--- chance in percent (0 = never, 100 = always), and its HP in percent. It joins even if the tribe has all its units, and counts as one of them.
+-- chance in percent (0 = never, 100 = always), and its HP in percent. It counts as one of the tribe's units.
 UPDATE Defines SET Value = 50 WHERE Name = 'BARBARIAN_TRIBE_RAGING_TURNCOAT_CHANCE';
 UPDATE Defines SET Value = 50 WHERE Name = 'BARBARIAN_TRIBE_TURNCOAT_HEALTH_PERCENT';
+-- 1 = it only joins while the tribe is below its troop limit, also when several units fall in one turn. 0 = it joins even above it.
+UPDATE Defines SET Value = 1 WHERE Name = 'BARBARIAN_TRIBE_TURNCOAT_WITHIN_LIMIT';
 -- While the king is at home he fights enemies this close to his city.
 UPDATE Defines SET Value = 3 WHERE Name = 'BARBARIAN_KING_LEASH';
 

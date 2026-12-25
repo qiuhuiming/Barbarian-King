@@ -4,7 +4,7 @@ Eight kings rise from the barbarian camps, found cities and lead their tribes to
 
 An add-on for Super Power. It needs `(1) CIV5MPDLL` and `(2) Super Power`. Enable it to switch everything below on.
 
-The CIV5MPDLL build must include the promotion rework and its updated database schema. The DLL supplies the rules, and this mod sets the abilities, costs and rewards in SQL. It requires the tables UnitPromotions_KillRewards and BarbarianCity_PlunderBuildings, the promotion field KeepBaseCombatOnUpgrade, and the HandicapInfos fields BarbarianTribeMaxUnitsChange and BarbarianTribeCityAttackChange.
+The CIV5MPDLL build must include the promotion rework and its updated database schema. The DLL supplies the rules, and this mod sets the abilities, costs and rewards in SQL. It requires the tables UnitPromotions_KillRewards and BarbarianCity_PlunderBuildings, the promotion field KeepBaseCombatOnUpgrade, the HandicapInfos fields BarbarianTribeMaxUnitsChange and BarbarianTribeCityAttackChange, and the Defines BARBARIAN_TRIBE_CITY_ATTACK_SHIP_PERCENT and BARBARIAN_TRIBE_TURNCOAT_WITHIN_LIMIT.
 
 ## At a glance
 
@@ -13,7 +13,7 @@ The CIV5MPDLL build must include the promotion rework and its updated database s
 - **Barbarian Kings.** From turn 5 on at Standard speed, a camp can turn into a city ruled by a king, if he can reach a civilization or a city-state from there. Every camp tries on its own, so several kings rise early. Test games on Standard maps with city-states had on average 1 king by turn 10, 4 by turn 20, 6 by turn 30 and 7 by turn 40. The first turn and the chance follow the game speed like the cost of buildings.
 - **Tribes.** The troops trained in a king's city are his tribe and follow him alone. The city starts with Walls, Barracks and an Armory. It trains only military units, 3 times as fast as normal (+200%), and faster still in every later era (+100% each), because units cost more and more. At 20 troops, not counting the king, it orders no new units, and pillaging brings no more reinforcements. Barbarians from camps live as before.
 - **A race for his cities.** Computer players plan sieges of the cities that kings hold, as they do in a war against a civilization, and value a king's own city most. They only go over land, need spare troops, only know the cities that they have found, keep guards at home, and put a war that goes badly first.
-- **Difficulty.** Kings keep up with the computer players: their cities get the same discount on units. Tribes are stronger against cities on every higher level, and larger from Emperor on. See [Difficulty](#difficulty).
+- **Difficulty.** Kings keep up with the computer players: their cities get the same discount on units. Their land units are stronger against cities on every higher level, and tribes are larger from Emperor on. See [Difficulty](#difficulty).
 - **Invasions.** The king leads his tribe against the cities of civilizations, human or AI, and of city-states, and burns them down one after the other. With Raging Barbarians he keeps them.
 - **Win him over.** Defeat the king or take his city, and both are yours.
   - He joins you with half his HP and can act from the next turn on.
@@ -42,9 +42,9 @@ All of them have two promotions in common:
 | Fritigern of the Visigoths | Horseman | *Riders of Adrianople*: +1 Movement and 1 extra attack per turn. Can move after attacking, and attacking cities does not cost him all his Movement. Pillaging is free. Pillaging an improvement grants +100% Gold and heals 20 extra HP. |
 | Theodoric the Great of the Ostrogoths | Swordsman | *Heir of Rome*: learns a permanent tactic from each kind of unit he defeats, in attack or defense. See the table below. |
 | Arminius of the Cherusci | Horseman | *Ambush at Teutoburg*: invisible in forests and jungles, can spot invisible units, and ignores the movement cost of both. Hills and rivers still cost extra. His first attack each turn deals 25 extra damage if he attacks from either. |
-| Rollo of the Vikings | Trireme | *Raiders of the Seine*: +100 HP, and +75% Combat Strength when attacking cities. When he pillages an improvement or attacks a city, he also pillages up to 2 random improvements of that city. Each one grants Gold and heals 25 HP. |
+| Rollo of the Vikings | Trireme | *Raiders of the Seine*: +50 HP, and +25% Combat Strength when attacking cities. When he pillages an improvement or attacks a city, he also pillages up to 2 random improvements of that city. Each one grants Gold and heals 25 HP. |
 | Alfred the Great of the Saxons | Swordsman | *Burhs of Wessex*: ranged attacks at 1 tile, with Ranged Strength equal to his Combat Strength. Builds a burh every 5 turns. See below. |
-| Genseric of the Vandals | Trireme | *Sack of Rome*: +100 HP, and +75% Combat Strength when attacking cities. A city he damages is besieged for 2 turns: it is in Resistance and cannot heal. Each further hit starts the 2 turns again. If his side captures it during the siege, all military units of the former owner within 5 tiles take 30 damage, which can kill them. |
+| Genseric of the Vandals | Trireme | *Sack of Rome*: +50 HP, and +25% Combat Strength when attacking cities. A city he damages is besieged for 2 turns: it is in Resistance and cannot heal. Each further hit starts the 2 turns again. If his side captures it during the siege, all military units of the former owner within 5 tiles take 30 damage, which can kill them. |
 | Modu Chanyu of the Xiongnu | Chariot Archer | *Whistling Arrows*: +30% Combat Strength, also for his ranged attacks, and 6 Movement from the start. After every tile he moves, he shoots at a random adjacent enemy unit for 50% of his ranged damage. These shots use up no attacks and have no limit per turn. |
 
 ### Theodoric's tactics
@@ -71,18 +71,20 @@ The units are named after their Super Power promotions. Unique units count like 
 
 Super Power gives the levels new names. The table has both.
 
-| Level | In Super Power | Units cost the king's city | Troops of a tribe | Combat Strength against cities |
+| Level | In Super Power | Units cost the king's city | Troops of a tribe | Combat Strength of its land units against cities |
 |---|---|---|---|---|
-| Settler | Microstate | 100%* | 20 | +125% |
-| Chieftain | Small Powers | 100%* | 20 | +150% |
-| Warlord | Middle Powers | 100%* | 20 | +175% |
-| Prince | Rising Powers | 100%* | 20 | +200% |
-| King | Regional Powers | 100%* | 20 | +225% |
-| Emperor | Great Powers | 75%* | 25 | +250% |
-| Immortal | Potential Superpowers | 66%* | 30 | +275% |
-| Deity | Superpowers | 66%* | 40 | +300% |
+| Settler | Microstate | 100%* | 20 | +25% |
+| Chieftain | Small Powers | 100%* | 20 | +50% |
+| Warlord | Middle Powers | 100%* | 20 | +75% |
+| Prince | Rising Powers | 100%* | 20 | +100% |
+| King | Regional Powers | 100%* | 20 | +125% |
+| Emperor | Great Powers | 75%* | 25 | +150% |
+| Immortal | Potential Superpowers | 66%* | 30 | +175% |
+| Deity | Superpowers | 66%* | 40 | +200% |
 
-If another mod adds levels above Deity, their tribes are as large as on Deity, and each level adds 25% more Combat Strength against cities: +325% on the ninth level and +350% on the tenth.
+If another mod adds levels above Deity, their tribes are as large as on Deity, and each level adds 25% more Combat Strength against cities: +225% on the ninth level and +250% on the tenth.
+
+Ships and kings at sea do not get this bonus on any level. Rollo and Genseric keep the +25% of their own abilities.
 
 \* As for computer players, 1 to 10% less in every later era: 1% on Warlord, 2% on Prince, 5% on King, 7% on Emperor, 9% on Immortal and 10% on Deity.
 
@@ -110,7 +112,7 @@ Once per turn a king decides what his tribe does. Turns are for Standard speed.
 
 **A raid can grow into an invasion** as soon as the tribe is strong enough. It ends early when the raiders have lost half their strength or there is nothing left to pillage.
 
-**Sieges.** Tribes have +125% Combat Strength against cities on Settler, and 25% more on every higher level, up to +300% on Deity.
+**Sieges.** The land units of a tribe have +25% Combat Strength against cities on Settler, and 25% more on every higher level, up to +200% on Deity. Its ships and kings at sea do not.
 
 1. They meet 4 tiles away. Once half of them or the king are there, they wait at most 3 turns for latecomers.
 2. They clear the way to the city and storm it together once their blows are enough. Everyone who has a place beside the city takes it first, and only the others plunder.
@@ -119,8 +121,8 @@ Once per turn a king decides what his tribe does. Turns are for Standard speed.
 
 **What becomes of the cities:**
 
-- They burn, except with [Raging Barbarians](#raging-barbarians). Each one gives the whole tribe +20% Combat Strength and +20 HP for good, also the units that it trains later, up to 5 times. A king who changes sides loses this.
-- The original capital of a civilization cannot burn. The tribe holds it as a second base and trains troops there, too. Meanwhile it has +50% Combat Strength against that civilization and does not rest between two campaigns. Take the capital back, and the bonus is gone.
+- They burn, except with [Raging Barbarians](#raging-barbarians). Each one gives the whole tribe +10% Combat Strength and +10 HP for good, also the units that it trains later, up to 5 times. A king who changes sides loses this.
+- The original capital of a civilization cannot burn. The tribe holds it as a second base and trains troops there, too. Meanwhile it has +25% Combat Strength against that civilization and does not rest between two campaigns. Take the capital back, and the bonus is gone.
 - Holy cities, and all others that the game does not allow to be razed, are held as well, but without this bonus.
 - So is the capital of a city-state, which falls with it. Whoever frees the city can give it back to the city-state.
 
@@ -147,12 +149,12 @@ Strong units are likelier anyway, so every tribe still has much heavy cavalry.
 With this game option a king builds an empire. Everything else stays as described above, also how he gains strength and levels.
 
 - **He keeps every city that he takes**, of civilizations and of city-states. Each one trains troops for his tribe, up to the same limit for all of them together.
-- **The bonus comes from the cities that he holds:** +20% Combat Strength and +20 HP for each, up to 5. His own first city does not count. If he loses a city, the bonus shrinks.
+- **The bonus comes from the cities that he holds:** +10% Combat Strength and +10 HP for each, up to 5. His own first city does not count. If he loses a city, the bonus shrinks.
 - **Whoever defeats him gets everything:** the king, his first city and every other city that he holds. Defeating him in battle or taking his first city both count. Any other city falls on its own. If a city-state defeats him, he is gone, and his cities stay barbarian without a king.
 - **Plunder feeds the tribe.** A unit that pillages an improvement or plunders a trade route regains 50 HP, its comrades within 2 tiles regain 25 HP each, and once per turn a city of the king, his first one before the others, gets an improvement (or a new tile, if it has none left to improve) and a Food or Production building. This also works at the troop limit, but then brings no free unit.
-- **The fallen can join him.** A military unit that his tribe kills has a 50% chance to join it with half of its HP, even if the tribe is at its limit. It keeps its level and promotions. Aircraft, embarked and immobile units do not, and neither does a king you have won over.
+- **The fallen can join him.** A military unit that his tribe kills has a 50% chance to join it with half of its HP, as long as the tribe is below its limit. It keeps its level and promotions. Aircraft, embarked and immobile units do not, and neither does a king you have won over.
 - One unit guards each captured city, and two still guard his first.
-- Original capitals and holy cities keep their rules: +50% against the founder of a capital, and the city of a city-state can be given back.
+- Original capitals and holy cities keep their rules: +25% against the founder of a capital, and the city of a city-state can be given back.
 - The cities come as conquests. They have resistance, lose half of their population, and cost happiness, all in the same turn. The buildings that plunder can bring stay in them.
 
 All numbers are in `SQL/Settings.sql` and `SQL/BarbarianKings.sql`.
@@ -169,7 +171,7 @@ python -m civ5_mod_builder --from "Barbarian King (v 1)/Barbarian King (v 1).civ
 
 本模组是超级强权（Super Power）的附属模组，需要 `(1) CIV5MPDLL` 和 `(2) Super Power`，启用即可生效。
 
-请同时更新 CIV5MPDLL 和配套的数据库脚本，所用版本须包含晋升重做。DLL 提供通用规则，本模组通过 SQL 配置每位蛮王的技能、代价与奖励。需要 UnitPromotions_KillRewards 表和 BarbarianCity_PlunderBuildings 表、KeepBaseCombatOnUpgrade 晋升字段，以及 HandicapInfos 的 BarbarianTribeMaxUnitsChange 和 BarbarianTribeCityAttackChange 字段。
+请同时更新 CIV5MPDLL 和配套的数据库脚本，所用版本须包含晋升重做。DLL 提供通用规则，本模组通过 SQL 配置每位蛮王的技能、代价与奖励。需要 UnitPromotions_KillRewards 表和 BarbarianCity_PlunderBuildings 表、KeepBaseCombatOnUpgrade 晋升字段，HandicapInfos 的 BarbarianTribeMaxUnitsChange 和 BarbarianTribeCityAttackChange 字段，以及 BARBARIAN_TRIBE_CITY_ATTACK_SHIP_PERCENT 和 BARBARIAN_TRIBE_TURNCOAT_WITHIN_LIMIT 两项 Defines。
 
 ### 概览
 
@@ -178,7 +180,7 @@ python -m civ5_mod_builder --from "Barbarian King (v 1)/Barbarian King (v 1).civ
 - **蛮族之王**：从第5回合起（标准速度），若附近有文明或城邦，蛮族营地可能变为由蛮王统治的城市。每个营地独立判定，因此前期就会出现多位蛮王：在有城邦的标准地图测试对局中，平均到第10回合约有1位，第20回合约4位，第30回合约6位，第40回合约7位。起始回合与概率像建筑花费一样随游戏速度变化。
 - **部族**：蛮王城市训练的部队组成他的部族，只听他号令。城市自带城墙、军营和军械所，只训练军事单位，训练速度+200%，此后每进入一个新时代再+100%，以跟上单位造价的上涨。部族兵力达到20个单位时（不含蛮王），城市暂停安排新的训练，劫掠也不再带来援军。营地的蛮族与部族无关，行为照旧。
 - **争夺蛮王城市**：AI 会像对其他文明作战时那样，有计划地围攻蛮王占据的城市，并最看重蛮王自己的城市。AI 只从陆路进攻，且只会在兵力有余时出征，只了解自己已发现的城市，会在本土留下守军，并优先应对不利的战争。
-- **难度**：蛮王与 AI 齐头并进，蛮王城市训练单位享有与 AI 相同的折扣。难度每高一级，部族攻城更强；“一方霸主”（Emperor）及以上难度，部族规模也更大。详见[难度](#难度)。
+- **难度**：蛮王与 AI 齐头并进，蛮王城市训练单位享有与 AI 相同的折扣。难度每高一级，部族的陆军攻城更强；“一方霸主”（Emperor）及以上难度，部族规模也更大。详见[难度](#难度)。
 - **入侵**：蛮王会亲率部族攻打文明和城邦的城市，并逐一焚毁，玩家与 AI 一视同仁。开启“狂暴野蛮人”时则会占据这些城市。
 - **收服蛮王**：击败蛮王或攻占他的城市，人与城都归你所有。
   - 归降时生命值为一半，下回合起可以行动。
@@ -207,9 +209,9 @@ python -m civ5_mod_builder --from "Barbarian King (v 1)/Barbarian King (v 1).civ
 | 西哥特 · 弗里提根 | 骑手 | **阿德里安堡铁骑**：+1移动力，每回合可额外攻击1次。可攻击后移动，攻击城市不会失去所有移动力。劫掠不消耗移动力；劫掠改良设施时，金钱收益+100%，并额外回复20生命值。 |
 | 东哥特 · 狄奥多里克大帝 | 剑士 | **罗马继承者**：消灭各类单位后永久习得对应战术，进攻、防守均可。详见下表。 |
 | 切鲁西 · 阿米尼乌斯 | 骑手 | **条顿堡伏击**：在森林和丛林中隐形，能够发现隐形单位。移动时忽略森林和丛林的额外消耗，丘陵与河流的消耗不变。每回合首次攻击若从森林或丛林中发起，额外造成25点固定伤害。 |
-| 维京 · 罗洛 | 三列桨战船 | **塞纳河劫掠者**：+100最大生命值，攻击城市时+75%战斗力。劫掠改良设施或攻击城市时，再随机劫掠该城至多2处改良设施，每处均可获得金钱并回复25生命值。 |
+| 维京 · 罗洛 | 三列桨战船 | **塞纳河劫掠者**：+50最大生命值，攻击城市时+25%战斗力。劫掠改良设施或攻击城市时，再随机劫掠该城至多2处改良设施，每处均可获得金钱并回复25生命值。 |
 | 撒克逊 · 阿尔弗雷德大帝 | 剑士 | **威塞克斯堡寨**：可对1格内的目标进行远程攻击，远程战斗力等同于自身战斗力。每5回合可修建一座堡寨，详见下文。 |
-| 汪达尔 · 盖萨里克 | 三列桨战船 | **洗劫罗马**：+100最大生命值，攻击城市时+75%战斗力。对城市造成伤害后，使其被围2回合：陷入抵抗，且无法回复生命值，再次命中则重新计时。被围期间己方攻占该城，5格内原城主的所有军事单位受到30点固定伤害，可致死。 |
+| 汪达尔 · 盖萨里克 | 三列桨战船 | **洗劫罗马**：+50最大生命值，攻击城市时+25%战斗力。对城市造成伤害后，使其被围2回合：陷入抵抗，且无法回复生命值，再次命中则重新计时。被围期间己方攻占该城，5格内原城主的所有军事单位受到30点固定伤害，可致死。 |
 | 匈奴 · 冒顿单于 | 战车射手 | **鸣镝**：+30%战斗力，远程攻击同样有效；初始移动力为6。每移动一格，便随机射击一个相邻敌方单位，造成远程攻击伤害的50%。不消耗攻击次数，每回合次数不限。 |
 
 #### 狄奥多里克的七种战术
@@ -236,18 +238,20 @@ python -m civ5_mod_builder --from "Barbarian King (v 1)/Barbarian King (v 1).civ
 
 超级强权更改了难度名称，下表附上英文原名以便对照。
 
-| 难度 | 蛮王城市的单位造价 | 部族兵力上限 | 攻击城市的战斗力 |
+| 难度 | 蛮王城市的单位造价 | 部族兵力上限 | 陆军攻击城市的战斗力 |
 |---|---|---|---|
-| 弹丸之地（Settler） | 100%* | 20 | +125% |
-| 蕞尔小邦（Chieftain） | 100%* | 20 | +150% |
-| 小国寡民（Warlord） | 100%* | 20 | +175% |
-| 地区势力（Prince） | 100%* | 20 | +200% |
-| 千乘之国（King） | 100%* | 20 | +225% |
-| 一方霸主（Emperor） | 75%* | 25 | +250% |
-| 世界强权（Immortal） | 66%* | 30 | +275% |
-| 超级大国（Deity） | 66%* | 40 | +300% |
+| 弹丸之地（Settler） | 100%* | 20 | +25% |
+| 蕞尔小邦（Chieftain） | 100%* | 20 | +50% |
+| 小国寡民（Warlord） | 100%* | 20 | +75% |
+| 地区势力（Prince） | 100%* | 20 | +100% |
+| 千乘之国（King） | 100%* | 20 | +125% |
+| 一方霸主（Emperor） | 75%* | 25 | +150% |
+| 世界强权（Immortal） | 66%* | 30 | +175% |
+| 超级大国（Deity） | 66%* | 40 | +200% |
 
-如果其他模组在“超级大国”之上增加难度，部族兵力上限与“超级大国”相同，攻击城市的战斗力每级再+25%：第九级为+325%，第十级为+350%。
+如果其他模组在“超级大国”之上增加难度，部族兵力上限与“超级大国”相同，陆军攻击城市的战斗力每级再+25%：第九级为+225%，第十级为+250%。
+
+战船和海上蛮王在任何难度下都没有这项加成。罗洛和盖萨里克仍保有自身能力的+25%。
 
 \* 与 AI 相同，此后每个时代再降低：小国寡民1%，地区势力2%，千乘之国5%，一方霸主7%，世界强权9%，超级大国10%。
 
@@ -275,7 +279,7 @@ python -m civ5_mod_builder --from "Barbarian King (v 1)/Barbarian King (v 1).civ
 
 **劫掠可能升级为入侵**：兵力一旦足够，劫掠便转为入侵。若兵力折损过半，或已无可劫掠之物，则提前收兵。
 
-**攻城**：“弹丸之地”难度下，部族攻击城市时+125%战斗力，难度每高一级再+25%，“超级大国”难度下为+300%。
+**攻城**：“弹丸之地”难度下，部族的陆军攻击城市时+25%战斗力，难度每高一级再+25%，“超级大国”难度下为+200%。战船和海上蛮王没有这项加成。
 
 1. 部队在距城市4格处会合。半数部队或蛮王到达后，最多再等3回合。
 2. 随后清除挡路的守军，兵力足够后一同攻城。城边有位置的单位先就位，其余的才去劫掠。
@@ -284,8 +288,8 @@ python -m civ5_mod_builder --from "Barbarian King (v 1)/Barbarian King (v 1).civ
 
 **被攻下的城市**：
 
-- 焚毁（开启[狂暴野蛮人](#狂暴野蛮人)时除外）。每焚毁一座城市，全族永久获得+20%战斗力和+20最大生命值，之后训练的单位同样享有，最多5次。蛮王归降后不保留这一加成。
-- 文明的原始首都无法焚毁，由部族占领，作为第二座基地继续出兵。占领期间，该部族对这个文明+50%战斗力，并且不再休整，连续出征。夺回首都即可解除。
+- 焚毁（开启[狂暴野蛮人](#狂暴野蛮人)时除外）。每焚毁一座城市，全族永久获得+10%战斗力和+10最大生命值，之后训练的单位同样享有，最多5次。蛮王归降后不保留这一加成。
+- 文明的原始首都无法焚毁，由部族占领，作为第二座基地继续出兵。占领期间，该部族对这个文明+25%战斗力，并且不再休整，连续出征。夺回首都即可解除。
 - 圣城和其他按游戏规则无法焚毁的城市同样由部族占领，但没有这一加成。
 - 城邦的首都同样由部族占领，城邦随之覆灭。收复这座城市的文明可以将它归还给城邦。
 
@@ -312,12 +316,12 @@ python -m civ5_mod_builder --from "Barbarian King (v 1)/Barbarian King (v 1).civ
 开启该游戏选项后，蛮王会建立自己的帝国。其余规则不变，蛮王的成长与升级也与上文相同。
 
 - **占据所有攻下的城市**，文明与城邦的城市都包括在内。每座城市都为部族训练部队，所有城市共用同一兵力上限。
-- **加成来自占据的城市**：每座+20%战斗力和+20最大生命值，最多计5座，蛮王自己的第一座城市不计入。失去城市时，加成随之减少。
+- **加成来自占据的城市**：每座+10%战斗力和+10最大生命值，最多计5座，蛮王自己的第一座城市不计入。失去城市时，加成随之减少。
 - **击败蛮王者接收一切**：蛮王本人、他的第一座城市，以及他占据的所有其他城市。在战斗中击败他，或攻占他的第一座城市，都算击败。攻占其他城市则只得到那一座。若蛮王被城邦击败，他会就此消失，他的城市仍归蛮族，但不再有蛮王。
 - **以战养战**：劫掠改良设施或贸易路线的单位恢复50点生命值，2格内的同部族单位各恢复25点；每回合一次，蛮王的城市（优先第一座）还会获得一处改良设施（若已无可改良的地块，则获得一个新地块）和一座食物或产能建筑。达到兵力上限时同样有效，只是没有免费单位。
-- **败兵归附**：被部族击杀的军事单位有50%概率以一半生命值加入部族，并保留等级和晋升，部族已达兵力上限时亦然。空军、海运中的单位、无法移动的单位，以及已归降你的蛮王除外。
+- **败兵归附**：部族兵力未达上限时，被其击杀的军事单位有50%概率以一半生命值加入，并保留等级和晋升。空军、海运中的单位、无法移动的单位，以及已归降你的蛮王除外。
 - 每座攻占的城市由一个单位留守，第一座城市仍由两个单位留守。
-- 原始首都和圣城保留原有规则：对首都的建立者战斗力+50%，城邦的城市可以归还。
+- 原始首都和圣城保留原有规则：对首都的建立者战斗力+25%，城邦的城市可以归还。
 - 这些城市按征服处理：会陷入抵抗，人口减半，并在同一回合内一起增加不满。劫掠所能带来的建筑会保留下来。
 
 所有数值都在 `SQL/Settings.sql` 和 `SQL/BarbarianKings.sql` 中。
