@@ -37,23 +37,24 @@ UPDATE Defines SET Value = 0 WHERE Name = 'BARBARIAN_RAGING_COMBAT_MODIFIER';
 -- Turns are for Standard speed, as above. Distances are in tiles.
 
 -- Strength. Combat Strength in percent when the tribe attacks a city. Unlike other barbarians it can take one.
--- The difficulty level adds to this number, see below: from 25 in total on Settler to 200 on Deity.
+-- The difficulty level adds to this number, see below: from 20 in total on Settler to 160 on Deity.
 UPDATE Defines SET Value = 0 WHERE Name = 'BARBARIAN_TRIBE_CITY_ATTACK_MODIFIER';
 -- Its ships and kings at sea get so many percent of all that: 0 = nothing on any level, 100 = as much as land units. City bonuses that
--- belong to a unit itself, like those of Rollo and Genseric, stay.
+-- belong to a unit itself, like those of promotions, stay.
 UPDATE Defines SET Value = 0 WHERE Name = 'BARBARIAN_TRIBE_CITY_ATTACK_SHIP_PERCENT';
 -- On the three highest levels the civilizations are stronger, and the tribes have more units: so many on top of BARBARIAN_TRIBE_MAX_UNITS.
 UPDATE HandicapInfos SET BarbarianTribeMaxUnitsChange = 5 WHERE Type = 'HANDICAP_EMPEROR';
 UPDATE HandicapInfos SET BarbarianTribeMaxUnitsChange = 10 WHERE Type = 'HANDICAP_IMMORTAL';
 UPDATE HandicapInfos SET BarbarianTribeMaxUnitsChange = 20 WHERE Type = 'HANDICAP_DEITY';
--- Every level adds 25 to the Combat Strength against cities: 25 on Settler, the first, and 200 on Deity, the eighth. Other mods may add
--- levels above Deity: the ninth adds 225 and so on, and their tribes are as large as on Deity. Levels are counted in the order of
+-- Every level adds 20 to the Combat Strength against cities: 20 on Settler, the first, and 160 on Deity, the eighth. Other mods may add
+-- levels above Deity: the ninth adds 180 and so on, and their tribes are as large as on Deity. Levels are counted in the order of
 -- their IDs, without HANDICAP_AI_DEFAULT, which is no level that anybody plays. The triggers count again whenever a level is added
 -- or moved, so it does not matter which mod loads first.
 CREATE TRIGGER IF NOT EXISTS BarbarianKing_CountLevels
 AFTER UPDATE OF ID, Type ON HandicapInfos
 BEGIN
-	UPDATE HandicapInfos SET BarbarianTribeCityAttackChange = 25 *
+	UPDATE HandicapInfos SET BarbarianTribeCityAttackChange =
+		20 * -- PERCENT PER LEVEL, the one number to change: 20 means 20 to 160, and 15 would mean 15 to 120
 		(SELECT COUNT(*) FROM HandicapInfos AS Lower WHERE Lower.ID <= HandicapInfos.ID AND Lower.Type != 'HANDICAP_AI_DEFAULT')
 	WHERE Type != 'HANDICAP_AI_DEFAULT';
 	UPDATE HandicapInfos SET BarbarianTribeMaxUnitsChange =

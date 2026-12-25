@@ -55,7 +55,7 @@ INSERT INTO IconTextureAtlases(Atlas, IconSize, Filename, IconsPerRow, IconsPerC
 ('SP_BARBARIAN_KING_ABILITY_ATLAS',  16, 'SPBarbarianKingAbilities16.dds',  8, 2);
 
 -- ==================== Promotions ====================
--- Every king has the first one, his own ability and Super Power's Quick Study (see Unit_FreePromotions below). He keeps them when he is captured and when he is upgraded.
+-- Every king has the first one (at sea PROMOTION_BARBARIAN_SEA_KING), his own ability and Super Power's Quick Study (see Unit_FreePromotions below). He keeps them when he is captured and when he is upgraded.
 INSERT INTO UnitPromotions(Type, PortraitIndex, IconAtlas, LostWithUpgrade) VALUES
 ('PROMOTION_BARBARIAN_KING',       0, 'SP_BARBARIAN_KING_PROMOTION_ATLAS', 0),
 ('PROMOTION_KING_VERCINGETORIX',   0, 'SP_BARBARIAN_KING_ABILITY_ATLAS',   0),
@@ -77,6 +77,9 @@ INSERT INTO UnitPromotions(Type, PortraitIndex, IconAtlas, LostWithUpgrade) VALU
 ('PROMOTION_KING_THEODORIC_ARCHERY',  44, 'SP_PROMOTION_ATLAS', 0),
 ('PROMOTION_KING_THEODORIC_SIEGE',    45, 'SP_PROMOTION_ATLAS', 0),
 ('PROMOTION_KING_THEODORIC_SCOUT',    37, 'PROMOTION_ATLAS',    0);
+-- The two kings at sea have this one instead of PROMOTION_BARBARIAN_KING. It comes last, so that the IDs of the others stay as they were.
+INSERT INTO UnitPromotions(Type, PortraitIndex, IconAtlas, LostWithUpgrade) VALUES
+('PROMOTION_BARBARIAN_SEA_KING',   0, 'SP_BARBARIAN_KING_PROMOTION_ATLAS', 0);
 
 UPDATE UnitPromotions SET Description = 'TXT_KEY_' || Type, Help = 'TXT_KEY_' || Type || '_HELP', Sound = 'AS2D_IF_LEVELUP', CannotBeChosen = 1, PediaType = 'PEDIA_ATTRIBUTES', PediaEntry = 'TXT_KEY_' || Type
 WHERE IconAtlas IN ('SP_BARBARIAN_KING_PROMOTION_ATLAS', 'SP_BARBARIAN_KING_ABILITY_ATLAS')
@@ -84,6 +87,8 @@ WHERE IconAtlas IN ('SP_BARBARIAN_KING_PROMOTION_ATLAS', 'SP_BARBARIAN_KING_ABIL
 
 -- NoAutoDisband: only his owner can disband him, not an empty treasury or a computer player who tidies up
 UPDATE UnitPromotions SET CombatPercent = 50, MaxHitPointsChange = 50, NoAutoDisband = 1, KeepBaseCombatOnUpgrade = 1 WHERE Type = 'PROMOTION_BARBARIAN_KING';
+-- Kings at sea: only half the Combat Strength, because Super Power's Trireme already has 60 and the land units that kings begin as 18 to 26
+UPDATE UnitPromotions SET CombatPercent = 25, MaxHitPointsChange = 50, NoAutoDisband = 1, KeepBaseCombatOnUpgrade = 1 WHERE Type = 'PROMOTION_BARBARIAN_SEA_KING';
 -- Vercingetorix gains 10% of the strength of all enemies within 2 tiles
 UPDATE UnitPromotions SET NearbyEnemyStrengthPercent = 10, NearbyEnemyStrengthRange = 2 WHERE Type = 'PROMOTION_KING_VERCINGETORIX';
 -- Fritigern: LostAllMovesAttackCity is a counter, and -1 cancels the heavy cavalry's loss of all movement when it attacks a city
@@ -135,16 +140,16 @@ INSERT INTO UnitPromotions_Features(PromotionType, FeatureType, IgnoreFeatureCos
 ('PROMOTION_KING_ARMINIUS', 'FEATURE_JUNGLE', 1, 25);
 
 -- Rollo raids two more improvements on a pillage or a city attack.
-UPDATE UnitPromotions SET MaxHitPointsChange = 50, CityAttack = 25, PillageExtraPlots = 2, CityAttackPillagePlots = 2
+UPDATE UnitPromotions SET MaxHitPointsChange = 50, PillageExtraPlots = 2, CityAttackPillagePlots = 2
 WHERE Type = 'PROMOTION_KING_ROLLO';
 -- Alfred can shoot at his neighbors, and he builds burhs (see below)
 UPDATE UnitPromotions SET RangeChange = 1, RangedStrengthFromCombatPercent = 100, GarrisonedFortHeal = 50 WHERE Type = 'PROMOTION_KING_ALFRED';
 UPDATE UnitPromotions SET RemoveAfterXTurns = 5 WHERE Type = 'PROMOTION_KING_BURH_COOLDOWN';
 -- Any unit of Genseric's owner can take the city while the siege lasts.
-UPDATE UnitPromotions SET MaxHitPointsChange = 50, CityAttack = 25, CityAttackSiegeTurns = 2, SiegeCaptureRadius = 5, SiegeCaptureDamage = 30
+UPDATE UnitPromotions SET MaxHitPointsChange = 50, CityAttackSiegeTurns = 2, SiegeCaptureRadius = 5, SiegeCaptureDamage = 30
 WHERE Type = 'PROMOTION_KING_GENSERIC';
 -- Modu shoots while he rides. CombatPercent makes him stronger than the other kings, hand to hand and with every arrow: it adds to the
--- 50 of all kings above, so 30 here means 32 and 18 instead of 27 and 15 at the start. Change this number to tune him.
+-- 50 of the kings on land above, so 30 here means 32 and 18 instead of 27 and 15 at the start. Change this number to tune him.
 UPDATE UnitPromotions SET MoveShotDamagePercent = 50, CombatPercent = 30 WHERE Type = 'PROMOTION_KING_MODU';
 
 -- ==================== The kings ====================
@@ -184,7 +189,8 @@ INSERT INTO Unit_AITypes(UnitType, UnitAIType)          SELECT 'UNIT_BARBARIAN_K
 INSERT INTO Unit_Flavors(UnitType, FlavorType, Flavor)  SELECT 'UNIT_BARBARIAN_KING_' || k.King, t.FlavorType, t.Flavor FROM BarbarianKingSetup k JOIN Unit_Flavors t        ON t.UnitType = k.BaseUnit;
 INSERT INTO Unit_ClassUpgrades(UnitType, UnitClassType) SELECT 'UNIT_BARBARIAN_KING_' || k.King, t.UnitClassType        FROM BarbarianKingSetup k JOIN Unit_ClassUpgrades t  ON t.UnitType = k.BaseUnit;
 INSERT INTO Unit_FreePromotions(UnitType, PromotionType) SELECT 'UNIT_BARBARIAN_KING_' || k.King, t.PromotionType       FROM BarbarianKingSetup k JOIN Unit_FreePromotions t ON t.UnitType = k.BaseUnit;
-INSERT INTO Unit_FreePromotions(UnitType, PromotionType) SELECT 'UNIT_BARBARIAN_KING_' || King, 'PROMOTION_BARBARIAN_KING' FROM BarbarianKingSetup;
+INSERT INTO Unit_FreePromotions(UnitType, PromotionType) SELECT 'UNIT_BARBARIAN_KING_' || k.King, CASE u.Domain WHEN 'DOMAIN_SEA' THEN 'PROMOTION_BARBARIAN_SEA_KING' ELSE 'PROMOTION_BARBARIAN_KING' END
+FROM BarbarianKingSetup k JOIN Units u ON u.Type = k.BaseUnit;
 INSERT INTO Unit_FreePromotions(UnitType, PromotionType) SELECT 'UNIT_BARBARIAN_KING_' || King, 'PROMOTION_KING_' || King  FROM BarbarianKingSetup;
 -- Quick Study doubles the experience he gains, also while he is wild (BARBARIAN_KING_GAINS_EXPERIENCE).
 INSERT INTO Unit_FreePromotions(UnitType, PromotionType) SELECT 'UNIT_BARBARIAN_KING_' || King, 'PROMOTION_GAIN_EXPERIENCE' FROM BarbarianKingSetup;

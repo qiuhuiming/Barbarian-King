@@ -33,7 +33,7 @@ Each king appears at most once per game, the two with ships only by the sea. As 
 
 All of them have two promotions in common:
 
-- *Barbarian King*: +50% Combat Strength and +50 HP. He never loses base Combat Strength or Movement when upgraded and is never disbanded for lack of gold.
+- *Barbarian King*: +50% Combat Strength and +50 HP. He never loses base Combat Strength or Movement when upgraded and is never disbanded for lack of gold. Rollo and Genseric have *Barbarian Sea King* instead: the same with +25% Combat Strength, because their ships are much stronger than the other kings from the start.
 - *Quick Study*, from Super Power: doubles the experience he gains, also while he is wild.
 
 | King | Fights as | Ability |
@@ -42,9 +42,9 @@ All of them have two promotions in common:
 | Fritigern of the Visigoths | Horseman | *Riders of Adrianople*: +1 Movement and 1 extra attack per turn. Can move after attacking, and attacking cities does not cost him all his Movement. Pillaging is free. Pillaging an improvement grants +100% Gold and heals 20 extra HP. |
 | Theodoric the Great of the Ostrogoths | Swordsman | *Heir of Rome*: learns a permanent tactic from each kind of unit he defeats, in attack or defense. See the table below. |
 | Arminius of the Cherusci | Horseman | *Ambush at Teutoburg*: invisible in forests and jungles, can spot invisible units, and ignores the movement cost of both. Hills and rivers still cost extra. His first attack each turn deals 25 extra damage if he attacks from either. |
-| Rollo of the Vikings | Trireme | *Raiders of the Seine*: +50 HP, and +25% Combat Strength when attacking cities. When he pillages an improvement or attacks a city, he also pillages up to 2 random improvements of that city. Each one grants Gold and heals 25 HP. |
+| Rollo of the Vikings | Trireme | *Raiders of the Seine*: +50 HP. When he pillages an improvement or attacks a city, he also pillages up to 2 random improvements of that city. Each one grants Gold and heals 25 HP. |
 | Alfred the Great of the Saxons | Swordsman | *Burhs of Wessex*: ranged attacks at 1 tile, with Ranged Strength equal to his Combat Strength. Builds a burh every 5 turns. See below. |
-| Genseric of the Vandals | Trireme | *Sack of Rome*: +50 HP, and +25% Combat Strength when attacking cities. A city he damages is besieged for 2 turns: it is in Resistance and cannot heal. Each further hit starts the 2 turns again. If his side captures it during the siege, all military units of the former owner within 5 tiles take 30 damage, which can kill them. |
+| Genseric of the Vandals | Trireme | *Sack of Rome*: +50 HP. A city he damages is besieged for 2 turns: it is in Resistance and cannot heal. Each further hit starts the 2 turns again. If his side captures it during the siege, all military units of the former owner within 5 tiles take 30 damage, which can kill them. |
 | Modu Chanyu of the Xiongnu | Chariot Archer | *Whistling Arrows*: +30% Combat Strength, also for his ranged attacks, and 6 Movement from the start. After every tile he moves, he shoots at a random adjacent enemy unit for 50% of his ranged damage. These shots use up no attacks and have no limit per turn. |
 
 ### Theodoric's tactics
@@ -73,18 +73,18 @@ Super Power gives the levels new names. The table has both.
 
 | Level | In Super Power | Units cost the king's city | Troops of a tribe | Combat Strength of its land units against cities |
 |---|---|---|---|---|
-| Settler | Microstate | 100%* | 20 | +25% |
-| Chieftain | Small Powers | 100%* | 20 | +50% |
-| Warlord | Middle Powers | 100%* | 20 | +75% |
-| Prince | Rising Powers | 100%* | 20 | +100% |
-| King | Regional Powers | 100%* | 20 | +125% |
-| Emperor | Great Powers | 75%* | 25 | +150% |
-| Immortal | Potential Superpowers | 66%* | 30 | +175% |
-| Deity | Superpowers | 66%* | 40 | +200% |
+| Settler | Microstate | 100%* | 20 | +20% |
+| Chieftain | Small Powers | 100%* | 20 | +40% |
+| Warlord | Middle Powers | 100%* | 20 | +60% |
+| Prince | Rising Powers | 100%* | 20 | +80% |
+| King | Regional Powers | 100%* | 20 | +100% |
+| Emperor | Great Powers | 75%* | 25 | +120% |
+| Immortal | Potential Superpowers | 66%* | 30 | +140% |
+| Deity | Superpowers | 66%* | 40 | +160% |
 
-If another mod adds levels above Deity, their tribes are as large as on Deity, and each level adds 25% more Combat Strength against cities: +225% on the ninth level and +250% on the tenth.
+If another mod adds levels above Deity, their tribes are as large as on Deity, and each level adds 20% more Combat Strength against cities: +180% on the ninth level and +200% on the tenth.
 
-Ships and kings at sea do not get this bonus on any level. Rollo and Genseric keep the +25% of their own abilities.
+Ships and kings at sea do not get this bonus on any level.
 
 \* As for computer players, 1 to 10% less in every later era: 1% on Warlord, 2% on Prince, 5% on King, 7% on Emperor, 9% on Immortal and 10% on Deity.
 
@@ -112,7 +112,7 @@ Once per turn a king decides what his tribe does. Turns are for Standard speed.
 
 **A raid can grow into an invasion** as soon as the tribe is strong enough. It ends early when the raiders have lost half their strength or there is nothing left to pillage.
 
-**Sieges.** The land units of a tribe have +25% Combat Strength against cities on Settler, and 25% more on every higher level, up to +200% on Deity. Its ships and kings at sea do not.
+**Sieges.** The land units of a tribe have +20% Combat Strength against cities on Settler, and 20% more on every higher level, up to +160% on Deity. Its ships and kings at sea do not.
 
 1. They meet 4 tiles away. Once half of them or the king are there, they wait at most 3 turns for latecomers.
 2. They clear the way to the city and storm it together once their blows are enough. Everyone who has a place beside the city takes it first, and only the others plunder.
@@ -200,7 +200,7 @@ python -m civ5_mod_builder --from "Barbarian King (v 1)/Barbarian King (v 1).civ
 
 所有蛮王都拥有两项晋升：
 
-- **蛮族之王**：+50%战斗力，+50最大生命值。升级时基础战斗力和移动力不会降低，不会因缺少金钱而被解散。
+- **蛮族之王**：+50%战斗力，+50最大生命值。升级时基础战斗力和移动力不会降低，不会因缺少金钱而被解散。罗洛和盖萨里克的战船起点远强于其他蛮王，因此改为**海上蛮王**：仅+25%战斗力，其余相同。
 - **快速学习**（来自超级强权）：获取经验速度加倍，归降之前同样有效。
 
 | 蛮王 | 兵种 | 特色晋升 |
@@ -209,9 +209,9 @@ python -m civ5_mod_builder --from "Barbarian King (v 1)/Barbarian King (v 1).civ
 | 西哥特 · 弗里提根 | 骑手 | **阿德里安堡铁骑**：+1移动力，每回合可额外攻击1次。可攻击后移动，攻击城市不会失去所有移动力。劫掠不消耗移动力；劫掠改良设施时，金钱收益+100%，并额外回复20生命值。 |
 | 东哥特 · 狄奥多里克大帝 | 剑士 | **罗马继承者**：消灭各类单位后永久习得对应战术，进攻、防守均可。详见下表。 |
 | 切鲁西 · 阿米尼乌斯 | 骑手 | **条顿堡伏击**：在森林和丛林中隐形，能够发现隐形单位。移动时忽略森林和丛林的额外消耗，丘陵与河流的消耗不变。每回合首次攻击若从森林或丛林中发起，额外造成25点固定伤害。 |
-| 维京 · 罗洛 | 三列桨战船 | **塞纳河劫掠者**：+50最大生命值，攻击城市时+25%战斗力。劫掠改良设施或攻击城市时，再随机劫掠该城至多2处改良设施，每处均可获得金钱并回复25生命值。 |
+| 维京 · 罗洛 | 三列桨战船 | **塞纳河劫掠者**：+50最大生命值。劫掠改良设施或攻击城市时，再随机劫掠该城至多2处改良设施，每处均可获得金钱并回复25生命值。 |
 | 撒克逊 · 阿尔弗雷德大帝 | 剑士 | **威塞克斯堡寨**：可对1格内的目标进行远程攻击，远程战斗力等同于自身战斗力。每5回合可修建一座堡寨，详见下文。 |
-| 汪达尔 · 盖萨里克 | 三列桨战船 | **洗劫罗马**：+50最大生命值，攻击城市时+25%战斗力。对城市造成伤害后，使其被围2回合：陷入抵抗，且无法回复生命值，再次命中则重新计时。被围期间己方攻占该城，5格内原城主的所有军事单位受到30点固定伤害，可致死。 |
+| 汪达尔 · 盖萨里克 | 三列桨战船 | **洗劫罗马**：+50最大生命值。对城市造成伤害后，使其被围2回合：陷入抵抗，且无法回复生命值，再次命中则重新计时。被围期间己方攻占该城，5格内原城主的所有军事单位受到30点固定伤害，可致死。 |
 | 匈奴 · 冒顿单于 | 战车射手 | **鸣镝**：+30%战斗力，远程攻击同样有效；初始移动力为6。每移动一格，便随机射击一个相邻敌方单位，造成远程攻击伤害的50%。不消耗攻击次数，每回合次数不限。 |
 
 #### 狄奥多里克的七种战术
@@ -240,18 +240,18 @@ python -m civ5_mod_builder --from "Barbarian King (v 1)/Barbarian King (v 1).civ
 
 | 难度 | 蛮王城市的单位造价 | 部族兵力上限 | 陆军攻击城市的战斗力 |
 |---|---|---|---|
-| 弹丸之地（Settler） | 100%* | 20 | +25% |
-| 蕞尔小邦（Chieftain） | 100%* | 20 | +50% |
-| 小国寡民（Warlord） | 100%* | 20 | +75% |
-| 地区势力（Prince） | 100%* | 20 | +100% |
-| 千乘之国（King） | 100%* | 20 | +125% |
-| 一方霸主（Emperor） | 75%* | 25 | +150% |
-| 世界强权（Immortal） | 66%* | 30 | +175% |
-| 超级大国（Deity） | 66%* | 40 | +200% |
+| 弹丸之地（Settler） | 100%* | 20 | +20% |
+| 蕞尔小邦（Chieftain） | 100%* | 20 | +40% |
+| 小国寡民（Warlord） | 100%* | 20 | +60% |
+| 地区势力（Prince） | 100%* | 20 | +80% |
+| 千乘之国（King） | 100%* | 20 | +100% |
+| 一方霸主（Emperor） | 75%* | 25 | +120% |
+| 世界强权（Immortal） | 66%* | 30 | +140% |
+| 超级大国（Deity） | 66%* | 40 | +160% |
 
-如果其他模组在“超级大国”之上增加难度，部族兵力上限与“超级大国”相同，陆军攻击城市的战斗力每级再+25%：第九级为+225%，第十级为+250%。
+如果其他模组在“超级大国”之上增加难度，部族兵力上限与“超级大国”相同，陆军攻击城市的战斗力每级再+20%：第九级为+180%，第十级为+200%。
 
-战船和海上蛮王在任何难度下都没有这项加成。罗洛和盖萨里克仍保有自身能力的+25%。
+战船和海上蛮王在任何难度下都没有这项加成。
 
 \* 与 AI 相同，此后每个时代再降低：小国寡民1%，地区势力2%，千乘之国5%，一方霸主7%，世界强权9%，超级大国10%。
 
@@ -279,7 +279,7 @@ python -m civ5_mod_builder --from "Barbarian King (v 1)/Barbarian King (v 1).civ
 
 **劫掠可能升级为入侵**：兵力一旦足够，劫掠便转为入侵。若兵力折损过半，或已无可劫掠之物，则提前收兵。
 
-**攻城**：“弹丸之地”难度下，部族的陆军攻击城市时+25%战斗力，难度每高一级再+25%，“超级大国”难度下为+200%。战船和海上蛮王没有这项加成。
+**攻城**：“弹丸之地”难度下，部族的陆军攻击城市时+20%战斗力，难度每高一级再+20%，“超级大国”难度下为+160%。战船和海上蛮王没有这项加成。
 
 1. 部队在距城市4格处会合。半数部队或蛮王到达后，最多再等3回合。
 2. 随后清除挡路的守军，兵力足够后一同攻城。城边有位置的单位先就位，其余的才去劫掠。
