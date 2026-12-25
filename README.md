@@ -4,13 +4,13 @@ Eight kings rise from the barbarian camps, found cities and lead their tribes to
 
 An add-on for Super Power. It needs `(1) CIV5MPDLL` and `(2) Super Power`. Enable it to switch everything below on.
 
-The CIV5MPDLL build must include the promotion rework and its updated database schema. The DLL supplies the rules, and this mod sets the abilities, costs and rewards in SQL. It requires the tables UnitPromotions_KillRewards and BarbarianCity_PlunderBuildings, the promotion field KeepBaseCombatOnUpgrade, the HandicapInfos fields BarbarianTribeMaxUnitsChange and BarbarianTribeCityAttackChange, and the Defines BARBARIAN_TRIBE_CITY_ATTACK_SHIP_PERCENT, BARBARIAN_TRIBE_CITY_ATTACK_HUMAN_LEVEL, BARBARIAN_TRIBE_BURNED_CITY_UNITS, BARBARIAN_TRIBE_PILLAGE_TRAINING_PERCENT and BARBARIAN_TRIBE_RAGING_PILLAGE_TRAINING_PERCENT.
+The CIV5MPDLL build must include the promotion rework and its updated database schema. The DLL supplies the rules, and this mod sets the abilities, costs and rewards in SQL. It requires the tables UnitPromotions_KillRewards and BarbarianCity_PlunderBuildings, the promotion field KeepBaseCombatOnUpgrade, the HandicapInfos fields BarbarianTribeMaxUnitsChange and BarbarianTribeCityAttackChange, and the Defines BARBARIAN_CITY_MINIMUM_DISTANCE_CIVILIZATION, BARBARIAN_TRIBE_CITY_ATTACK_SHIP_PERCENT, BARBARIAN_TRIBE_CITY_ATTACK_HUMAN_LEVEL, BARBARIAN_TRIBE_BURNED_CITY_UNITS, BARBARIAN_TRIBE_PILLAGE_TRAINING_PERCENT and BARBARIAN_TRIBE_RAGING_PILLAGE_TRAINING_PERCENT.
 
 ## At a glance
 
 - **More barbarians.** There are more camps, they return faster, and each one sends out troops about twice as often. Computer players no longer have a bonus against barbarians (+60% in Super Power). Human players keep theirs on the two lowest levels.
 - **Raging Barbarians.** With this game option camps start earlier and send out units faster, and kings build empires instead of burning cities. See [Raging Barbarians](#raging-barbarians). The option no longer gives units +25% against barbarians.
-- **Barbarian Kings.** From turn 5 on at Standard speed, a camp can turn into a city ruled by a king, if he can reach a civilization or a city-state from there. Every camp tries on its own, so several kings rise early. Test games on Standard maps with city-states had on average 1 king by turn 10, 4 by turn 20, 6 by turn 30 and 7 by turn 40. The first turn and the chance follow the game speed like the cost of buildings.
+- **Barbarian Kings.** From turn 5 on at Standard speed, a camp can turn into a city ruled by a king, if he can reach a civilization or a city-state from there and the camp is at least 8 tiles from every city of a civilization, human or computer. City-states do not count, and if somebody settles closer to him later, nothing happens. Every camp tries on its own, so several kings rise early. Test games on Standard maps with city-states had on average 1 king by turn 10, 4 by turn 20, 6 by turn 30 and 7 by turn 40. The first turn and the chance follow the game speed like the cost of buildings.
 - **Tribes.** The troops trained in a king's city are his tribe and follow him alone. The city starts with Walls, Barracks and an Armory. It trains only military units, twice as fast as normal (+100%), and faster still in every later era (+100% each), because units cost more and more. At 20 troops, not counting the king, it orders no new units. Barbarians from camps live as before.
 - **A race for his cities.** Computer players plan sieges of the cities that kings hold, as they do in a war against a civilization, and value a king's own city most. They only go over land, need spare troops, only know the cities that they have found, keep guards at home, and put a war that goes badly first.
 - **Difficulty.** Kings keep up with the computer players: their cities get the same discount on units. Their land units are stronger against cities on every higher level, but against yours no more than on Prince, and tribes are larger from Emperor on. See [Difficulty](#difficulty).
@@ -158,7 +158,7 @@ With this game option a king builds an empire. Everything else stays as describe
 - **He keeps every city that he takes**, of civilizations and of city-states. Each one trains troops for his tribe, up to the same limit for all of them together.
 - **The bonus comes from the cities that he holds:** +10% Combat Strength and +10 HP for each, up to 5. His own first city does not count. If he loses a city, the bonus shrinks.
 - **Whoever defeats him gets everything:** the king, his first city and every other city that he holds. Defeating him in battle or taking his first city both count. Any other city falls on its own. If a city-state defeats him, he is gone, and his cities stay barbarian without a king.
-- **Plunder feeds the tribe.** A unit that pillages an improvement or plunders a trade route regains 50 HP, and once per turn a city of the king, his first one before the others, gets an improvement (or a new tile, if it has none left to improve) and a Food or Production building. This also works at the troop limit.
+- **Plunder feeds the tribe.** A unit that pillages an improvement or plunders a trade route regains 30 HP, and each other unit of the tribe within 2 tiles regains 5 HP. Once per turn a city of the king, his first one before the others, gets an improvement (or a new tile, if it has none left to improve) and a Food or Production building. This also works at the troop limit.
 - One unit guards each captured city, and two still guard his first.
 - Original capitals and holy cities keep their rules: +25% against the founder of a capital, and the city of a city-state can be given back.
 - The cities come as conquests. They have resistance, lose half of their population, and cost happiness, all in the same turn. The buildings that plunder can bring stay in them.
@@ -177,13 +177,13 @@ python -m civ5_mod_builder --from "Barbarian King (v 1)/Barbarian King (v 1).civ
 
 本模组是超级强权（Super Power）的附属模组，需要 `(1) CIV5MPDLL` 和 `(2) Super Power`，启用即可生效。
 
-请同时更新 CIV5MPDLL 和配套的数据库脚本，所用版本须包含晋升重做。DLL 提供通用规则，本模组通过 SQL 配置每位蛮王的技能、代价与奖励。需要 UnitPromotions_KillRewards 表和 BarbarianCity_PlunderBuildings 表、KeepBaseCombatOnUpgrade 晋升字段，HandicapInfos 的 BarbarianTribeMaxUnitsChange 和 BarbarianTribeCityAttackChange 字段，以及 BARBARIAN_TRIBE_CITY_ATTACK_SHIP_PERCENT、BARBARIAN_TRIBE_CITY_ATTACK_HUMAN_LEVEL、BARBARIAN_TRIBE_BURNED_CITY_UNITS、BARBARIAN_TRIBE_PILLAGE_TRAINING_PERCENT 和 BARBARIAN_TRIBE_RAGING_PILLAGE_TRAINING_PERCENT 五项 Defines。
+请同时更新 CIV5MPDLL 和配套的数据库脚本，所用版本须包含晋升重做。DLL 提供通用规则，本模组通过 SQL 配置每位蛮王的技能、代价与奖励。需要 UnitPromotions_KillRewards 表和 BarbarianCity_PlunderBuildings 表、KeepBaseCombatOnUpgrade 晋升字段，HandicapInfos 的 BarbarianTribeMaxUnitsChange 和 BarbarianTribeCityAttackChange 字段，以及 BARBARIAN_CITY_MINIMUM_DISTANCE_CIVILIZATION、BARBARIAN_TRIBE_CITY_ATTACK_SHIP_PERCENT、BARBARIAN_TRIBE_CITY_ATTACK_HUMAN_LEVEL、BARBARIAN_TRIBE_BURNED_CITY_UNITS、BARBARIAN_TRIBE_PILLAGE_TRAINING_PERCENT 和 BARBARIAN_TRIBE_RAGING_PILLAGE_TRAINING_PERCENT 六项 Defines。
 
 ### 概览
 
 - **更多蛮族**：营地更多，重生更快，每个营地的出兵频率约为原来的两倍。AI 不再拥有对蛮族的战斗加成（超级强权中为 +60%）；玩家在最低两档难度下的加成保留。
 - **狂暴野蛮人**：开启该游戏选项后，营地会更早出现、更快出兵，蛮王不再焚城，而是建立自己的帝国。详见[狂暴野蛮人](#狂暴野蛮人)。该选项不再使单位对蛮族+25%战斗力。
-- **蛮族之王**：从第5回合起（标准速度），若附近有文明或城邦，蛮族营地可能变为由蛮王统治的城市。每个营地独立判定，因此前期就会出现多位蛮王：在有城邦的标准地图测试对局中，平均到第10回合约有1位，第20回合约4位，第30回合约6位，第40回合约7位。起始回合与概率像建筑花费一样随游戏速度变化。
+- **蛮族之王**：从第5回合起（标准速度），若附近有文明或城邦，且营地距任何文明（玩家或 AI）的城市至少8格，蛮族营地可能变为由蛮王统治的城市。城邦不计入该距离；蛮王出现后再有人在近处建城，也不受影响。每个营地独立判定，因此前期就会出现多位蛮王：在有城邦的标准地图测试对局中，平均到第10回合约有1位，第20回合约4位，第30回合约6位，第40回合约7位。起始回合与概率像建筑花费一样随游戏速度变化。
 - **部族**：蛮王城市训练的部队组成他的部族，只听他号令。城市自带城墙、军营和军械所，只训练军事单位，训练速度+100%，此后每进入一个新时代再+100%，以跟上单位造价的上涨。部族兵力达到20个单位时（不含蛮王），城市暂停安排新的训练。营地的蛮族与部族无关，行为照旧。
 - **争夺蛮王城市**：AI 会像对其他文明作战时那样，有计划地围攻蛮王占据的城市，并最看重蛮王自己的城市。AI 只从陆路进攻，且只会在兵力有余时出征，只了解自己已发现的城市，会在本土留下守军，并优先应对不利的战争。
 - **难度**：蛮王与 AI 齐头并进，蛮王城市训练单位享有与 AI 相同的折扣。难度每高一级，部族的陆军攻城更强，但攻击人类玩家的城市时不超过“地区势力”（Prince）的水平；“一方霸主”（Emperor）及以上难度，部族规模也更大。详见[难度](#难度)。
@@ -331,7 +331,7 @@ python -m civ5_mod_builder --from "Barbarian King (v 1)/Barbarian King (v 1).civ
 - **占据所有攻下的城市**，文明与城邦的城市都包括在内。每座城市都为部族训练部队，所有城市共用同一兵力上限。
 - **加成来自占据的城市**：每座+10%战斗力和+10最大生命值，最多计5座，蛮王自己的第一座城市不计入。失去城市时，加成随之减少。
 - **击败蛮王者接收一切**：蛮王本人、他的第一座城市，以及他占据的所有其他城市。在战斗中击败他，或攻占他的第一座城市，都算击败。攻占其他城市则只得到那一座。若蛮王被城邦击败，他会就此消失，他的城市仍归蛮族，但不再有蛮王。
-- **以战养战**：劫掠改良设施或贸易路线的单位恢复50点生命值；每回合一次，蛮王的城市（优先第一座）还会获得一处改良设施（若已无可改良的地块，则获得一个新地块）和一座食物或产能建筑。达到兵力上限时同样有效。
+- **以战养战**：劫掠改良设施或贸易路线的单位恢复30点生命值，2格内的部族其他单位各恢复5点；每回合一次，蛮王的城市（优先第一座）还会获得一处改良设施（若已无可改良的地块，则获得一个新地块）和一座食物或产能建筑。达到兵力上限时同样有效。
 - 每座攻占的城市由一个单位留守，第一座城市仍由两个单位留守。
 - 原始首都和圣城保留原有规则：对首都的建立者战斗力+25%，城邦的城市可以归还。
 - 这些城市按征服处理：会陷入抵抗，人口减半，并在同一回合内一起增加不满。劫掠所能带来的建筑会保留下来。

@@ -16,6 +16,9 @@ UPDATE GameSpeeds SET BarbPercent = BarbPercent / 2;
 -- These are for Standard speed. Other speeds change them like the cost of buildings (GameSpeeds.ConstructPercent).
 UPDATE Defines SET Value = 5 WHERE Name = 'BARBARIAN_CITY_START_TURN';
 UPDATE Defines SET Value = 3 WHERE Name = 'BARBARIAN_CITY_CHANCE_PERCENT';
+-- A camp can only become his city if it is at least this many tiles from every city of a civilization, human or computer (0 = anywhere).
+-- City-states do not count. It matters only when he rises: nothing happens if somebody settles closer to him later.
+UPDATE Defines SET Value = 8 WHERE Name = 'BARBARIAN_CITY_MINIMUM_DISTANCE_CIVILIZATION';
 -- His city trains troops this much faster, in percent: 100 = twice as fast. The DLL's own number is 200.
 UPDATE Defines SET Value = 100 WHERE Name = 'BARBARIAN_CITY_UNIT_PRODUCTION_MODIFIER';
 -- So much more in every era after the first, on all levels, because units cost more and more. 0 = the bonus above is all there is.
@@ -94,15 +97,15 @@ UPDATE Defines SET Value = 0 WHERE Name = 'BARBARIAN_TRIBE_PILLAGE_UNITS';
 -- nobody, because the tribe has all its units, the next one gets it. The second number is for games with Raging Barbarians.
 UPDATE Defines SET Value = 30 WHERE Name = 'BARBARIAN_TRIBE_PILLAGE_TRAINING_PERCENT';
 UPDATE Defines SET Value = 100 WHERE Name = 'BARBARIAN_TRIBE_RAGING_PILLAGE_TRAINING_PERCENT';
--- With the game option Raging Barbarians plunder also heals whoever does it and builds up its king's cities, his own first (0 = never). The first
+-- With the game option Raging Barbarians plunder also heals the tribe and builds up its king's cities, his own first (0 = never). The first
 -- plunder of a turn repairs or improves a tile and adds a building for Food or Production (the list is in BarbarianKings.sql), even if
 -- the tribe is at its limit. When no tile is left to improve, the city claims one that nobody owns instead. Whoever
 -- defeats the king or takes his first city gets his cities with all the buildings of that list.
 UPDATE Defines SET Value = 1 WHERE Name = 'BARBARIAN_TRIBE_RAGING_PLUNDER';
 -- Every plunder heals: so many HP for the unit that plunders (25 is what every unit gets for an improvement, and the least that works
 -- here), so many for each other unit of its tribe (0 = none), and how many tiles away those may be. What a king's own ability heals comes on top.
-UPDATE Defines SET Value = 50 WHERE Name = 'BARBARIAN_TRIBE_PLUNDER_HEAL';
-UPDATE Defines SET Value = 0 WHERE Name = 'BARBARIAN_TRIBE_PLUNDER_TROOP_HEAL';
+UPDATE Defines SET Value = 30 WHERE Name = 'BARBARIAN_TRIBE_PLUNDER_HEAL';
+UPDATE Defines SET Value = 5 WHERE Name = 'BARBARIAN_TRIBE_PLUNDER_TROOP_HEAL';
 UPDATE Defines SET Value = 2 WHERE Name = 'BARBARIAN_TRIBE_PLUNDER_HEAL_RANGE';
 -- The new improvement is of the kind that they pillaged, if that fits a tile of the city. 0 = always a random one that
 -- gives Food or Production.
