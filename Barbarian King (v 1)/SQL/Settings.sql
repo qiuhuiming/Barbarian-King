@@ -37,8 +37,8 @@ UPDATE Defines SET Value = 0 WHERE Name = 'BARBARIAN_RAGING_COMBAT_MODIFIER';
 -- Turns are for Standard speed, as above. Distances are in tiles.
 
 -- Strength. Combat Strength in percent when the tribe attacks a city. Unlike other barbarians it can take one.
--- The difficulty level adds to this number, see below: from 20 in total on Settler to 160 on Deity,
--- and to no more than 80 against the cities of human players.
+-- The difficulty level adds to this number, see below: from 10 in total on Settler to 80 on Deity,
+-- and to no more than 40 against the cities of human players.
 UPDATE Defines SET Value = 0 WHERE Name = 'BARBARIAN_TRIBE_CITY_ATTACK_MODIFIER';
 -- Its ships and kings at sea get so many percent of all that: 0 = nothing on any level, 100 = as much as land units. City bonuses that
 -- belong to a unit itself, like those of promotions, stay.
@@ -47,15 +47,15 @@ UPDATE Defines SET Value = 0 WHERE Name = 'BARBARIAN_TRIBE_CITY_ATTACK_SHIP_PERC
 UPDATE HandicapInfos SET BarbarianTribeMaxUnitsChange = 5 WHERE Type = 'HANDICAP_EMPEROR';
 UPDATE HandicapInfos SET BarbarianTribeMaxUnitsChange = 10 WHERE Type = 'HANDICAP_IMMORTAL';
 UPDATE HandicapInfos SET BarbarianTribeMaxUnitsChange = 20 WHERE Type = 'HANDICAP_DEITY';
--- Every level adds 20 to the Combat Strength against cities: 20 on Settler, the first, and 160 on Deity, the eighth. Other mods may add
--- levels above Deity: the ninth adds 180 and so on, and their tribes are as large as on Deity. Levels are counted in the order of
+-- Every level adds 10 to the Combat Strength against cities: 10 on Settler, the first, and 80 on Deity, the eighth. Other mods may add
+-- levels above Deity: the ninth adds 90 and so on, and their tribes are as large as on Deity. Levels are counted in the order of
 -- their IDs, without HANDICAP_AI_DEFAULT, which is no level that anybody plays. The triggers count again whenever a level is added
 -- or moved, so it does not matter which mod loads first.
 CREATE TRIGGER IF NOT EXISTS BarbarianKing_CountLevels
 AFTER UPDATE OF ID, Type ON HandicapInfos
 BEGIN
 	UPDATE HandicapInfos SET BarbarianTribeCityAttackChange =
-		20 * -- PERCENT PER LEVEL, the one number to change: 20 means 20 to 160, and 15 would mean 15 to 120
+		10 * -- PERCENT PER LEVEL, the one number to change: 10 means 10 to 80, and 15 would mean 15 to 120
 		(SELECT COUNT(*) FROM HandicapInfos AS Lower WHERE Lower.ID <= HandicapInfos.ID AND Lower.Type != 'HANDICAP_AI_DEFAULT')
 	WHERE Type != 'HANDICAP_AI_DEFAULT';
 	UPDATE HandicapInfos SET BarbarianTribeMaxUnitsChange =
@@ -70,7 +70,7 @@ END;
 -- Count the levels that are there now: this changes nothing itself, but starts the first trigger.
 UPDATE HandicapInfos SET ID = ID WHERE Type = 'HANDICAP_DEITY';
 -- Computer players have bonuses of their own on higher levels that make up for this, and human players have none. So against a city of a
--- human player the level adds no more than this one does, 80 on Prince: 20 to 80 up to Prince, and 80 on every level above it. Cities of
+-- human player the level adds no more than this one does, 40 on Prince: 10 to 40 up to Prince, and 40 on every level above it. Cities of
 -- computer players and city-states meet the full number. Any level can stand here by its Type. Without this statement all cities are treated alike.
 INSERT OR REPLACE INTO PostDefines(Name, "Key", "Table") VALUES('BARBARIAN_TRIBE_CITY_ATTACK_HUMAN_LEVEL', 'HANDICAP_PRINCE', 'HandicapInfos');
 -- It burns the cities that it takes. Each makes all its units stronger for good, also those that it trains later: Combat Strength in
@@ -84,18 +84,24 @@ UPDATE Defines SET Value = 5 WHERE Name = 'BARBARIAN_TRIBE_BURN_MAX_LEVEL';
 UPDATE Defines SET Value = 1 WHERE Name = 'BARBARIAN_TRIBE_RAGING_KEEPS_CITIES';
 -- It holds the original capital of a civilization and trains troops there as well. Combat Strength in percent against its founder meanwhile.
 UPDATE Defines SET Value = 25 WHERE Name = 'BARBARIAN_TRIBE_CAPITAL_MODIFIER';
--- Free units for each city that it takes, and for the first improvement or trade route that it pillages in a turn.
+-- Free units for each city that it takes and holds, as its guard, for each that it burns, and for the first improvement or trade route
+-- that it pillages in a turn.
 UPDATE Defines SET Value = 1 WHERE Name = 'BARBARIAN_TRIBE_CITY_UNITS';
-UPDATE Defines SET Value = 1 WHERE Name = 'BARBARIAN_TRIBE_PILLAGE_UNITS';
--- With the game option Raging Barbarians plunder also heals a tribe and builds up its king's cities, his own first (0 = never). The first
+UPDATE Defines SET Value = 0 WHERE Name = 'BARBARIAN_TRIBE_BURNED_CITY_UNITS';
+UPDATE Defines SET Value = 0 WHERE Name = 'BARBARIAN_TRIBE_PILLAGE_UNITS';
+-- Instead, pillaging an improvement or a trade route brings the unit that the king's own city is training closer by this percentage of its
+-- cost (0 = never). That works once for every unit, however much they pillage. If the city trains nobody, because the tribe has all its
+-- units, the next one gets it.
+UPDATE Defines SET Value = 30 WHERE Name = 'BARBARIAN_TRIBE_PILLAGE_TRAINING_PERCENT';
+-- With the game option Raging Barbarians plunder also heals whoever does it and builds up its king's cities, his own first (0 = never). The first
 -- plunder of a turn repairs or improves a tile and adds a building for Food or Production (the list is in BarbarianKings.sql), even if
--- the tribe is at its limit and gets no unit. When no tile is left to improve, the city claims one that nobody owns instead. Whoever
+-- the tribe is at its limit. When no tile is left to improve, the city claims one that nobody owns instead. Whoever
 -- defeats the king or takes his first city gets his cities with all the buildings of that list.
 UPDATE Defines SET Value = 1 WHERE Name = 'BARBARIAN_TRIBE_RAGING_PLUNDER';
 -- Every plunder heals: so many HP for the unit that plunders (25 is what every unit gets for an improvement, and the least that works
--- here), so many for each other unit of its tribe, and how many tiles away those may be. What a king's own ability heals comes on top.
+-- here), so many for each other unit of its tribe (0 = none), and how many tiles away those may be. What a king's own ability heals comes on top.
 UPDATE Defines SET Value = 50 WHERE Name = 'BARBARIAN_TRIBE_PLUNDER_HEAL';
-UPDATE Defines SET Value = 25 WHERE Name = 'BARBARIAN_TRIBE_PLUNDER_TROOP_HEAL';
+UPDATE Defines SET Value = 0 WHERE Name = 'BARBARIAN_TRIBE_PLUNDER_TROOP_HEAL';
 UPDATE Defines SET Value = 2 WHERE Name = 'BARBARIAN_TRIBE_PLUNDER_HEAL_RANGE';
 -- The new improvement is of the kind that they pillaged, if that fits a tile of the city. 0 = always a random one that
 -- gives Food or Production.
