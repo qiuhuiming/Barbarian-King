@@ -16,8 +16,8 @@ UPDATE GameSpeeds SET BarbPercent = BarbPercent / 2;
 -- These are for Standard speed. Other speeds change them like the cost of buildings (GameSpeeds.ConstructPercent).
 UPDATE Defines SET Value = 5 WHERE Name = 'BARBARIAN_CITY_START_TURN';
 UPDATE Defines SET Value = 3 WHERE Name = 'BARBARIAN_CITY_CHANCE_PERCENT';
--- His city trains troops this much faster, in percent: 200 = 3 times as fast, the DLL's own number.
-UPDATE Defines SET Value = 200 WHERE Name = 'BARBARIAN_CITY_UNIT_PRODUCTION_MODIFIER';
+-- His city trains troops this much faster, in percent: 100 = twice as fast. The DLL's own number is 200.
+UPDATE Defines SET Value = 100 WHERE Name = 'BARBARIAN_CITY_UNIT_PRODUCTION_MODIFIER';
 -- So much more in every era after the first, on all levels, because units cost more and more. 0 = the bonus above is all there is.
 UPDATE Defines SET Value = 100 WHERE Name = 'BARBARIAN_CITY_UNIT_PRODUCTION_MODIFIER_PER_ERA';
 -- On top of this his city has the discount that computer players have on units on the difficulty level of the game (AITrainPercent and
@@ -89,10 +89,11 @@ UPDATE Defines SET Value = 25 WHERE Name = 'BARBARIAN_TRIBE_CAPITAL_MODIFIER';
 UPDATE Defines SET Value = 1 WHERE Name = 'BARBARIAN_TRIBE_CITY_UNITS';
 UPDATE Defines SET Value = 0 WHERE Name = 'BARBARIAN_TRIBE_BURNED_CITY_UNITS';
 UPDATE Defines SET Value = 0 WHERE Name = 'BARBARIAN_TRIBE_PILLAGE_UNITS';
--- Instead, pillaging an improvement or a trade route brings the unit that the king's own city is training closer by this percentage of its
--- cost (0 = never). That works once for every unit, however much they pillage. If the city trains nobody, because the tribe has all its
--- units, the next one gets it.
+-- Instead, the first improvement or trade route that it pillages in a turn brings the unit that the king's own city is training closer by
+-- this percentage of its cost (0 = never, 100 = it is ready on the city's next turn). That works once for every unit. If the city trains
+-- nobody, because the tribe has all its units, the next one gets it. The second number is for games with Raging Barbarians.
 UPDATE Defines SET Value = 30 WHERE Name = 'BARBARIAN_TRIBE_PILLAGE_TRAINING_PERCENT';
+UPDATE Defines SET Value = 100 WHERE Name = 'BARBARIAN_TRIBE_RAGING_PILLAGE_TRAINING_PERCENT';
 -- With the game option Raging Barbarians plunder also heals whoever does it and builds up its king's cities, his own first (0 = never). The first
 -- plunder of a turn repairs or improves a tile and adds a building for Food or Production (the list is in BarbarianKings.sql), even if
 -- the tribe is at its limit. When no tile is left to improve, the city claims one that nobody owns instead. Whoever
