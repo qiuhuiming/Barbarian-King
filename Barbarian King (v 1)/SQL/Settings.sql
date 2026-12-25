@@ -145,6 +145,11 @@ UPDATE Defines SET Value = 75 WHERE Name = 'BARBARIAN_KING_HEALTH_PERCENT';
 -- 0 = they gain none before that. Their troops and other barbarians never gain any.
 UPDATE Defines SET Value = 1 WHERE Name = 'BARBARIAN_KING_GAINS_EXPERIENCE';
 
+-- Land and cities. 1 = barbarians pay nothing for units, choose no pantheon or ideology, may enter their own land early, and are not
+-- killed with their last city. Capitals that they hold still count for a conquest victory. New barbarian units learn at the normal rate.
+-- 0 = the same, because the DLL always applies these rules in games with kings.
+UPDATE Defines SET Value = 1 WHERE Name = 'BARBARIAN_EMPIRE_RULES';
+
 -- ==================== Campaigns ====================
 -- The king leads his troops against the cities of civilizations and city-states. They meet this far from a city, and once half of
 -- them or the king himself are there, they wait at most so many turns for the rest.
