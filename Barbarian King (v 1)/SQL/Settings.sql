@@ -12,7 +12,7 @@ UPDATE Defines SET Value = 4 WHERE Name = 'BARBARIAN_CAMP_ODDS_OF_NEW_CAMP_SPAWN
 UPDATE GameSpeeds SET BarbPercent = BarbPercent / 2;
 
 -- Kings. The first turn with a king and his city, and the chance in percent that a camp becomes one, per camp and turn.
--- Every camp tries on its own, so several kings rise early: about 4 of 8 by turn 20 and 6 by turn 40 on a Standard map with city-states.
+-- Every camp tries on its own, so several kings rise early: about 5 of 8 by turn 20 and 7 by turn 40 on a Standard map with city-states.
 -- These are for Standard speed. Other speeds change them like the cost of buildings (GameSpeeds.ConstructPercent).
 UPDATE Defines SET Value = 5 WHERE Name = 'BARBARIAN_CITY_START_TURN';
 UPDATE Defines SET Value = 3 WHERE Name = 'BARBARIAN_CITY_CHANCE_PERCENT';
