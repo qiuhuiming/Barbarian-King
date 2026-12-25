@@ -4,13 +4,13 @@ Eight kings rise from the barbarian camps, found cities and lead their tribes to
 
 An add-on for Super Power. It needs `(1) CIV5MPDLL` and `(2) Super Power`. Enable it to switch everything below on.
 
-The CIV5MPDLL build must include the promotion rework and its updated database schema. The DLL supplies the rules, and this mod sets the abilities, costs and rewards in SQL. It requires the tables UnitPromotions_KillRewards and BarbarianCity_PlunderBuildings, the promotion field KeepBaseCombatOnUpgrade, the HandicapInfos fields BarbarianTribeMaxUnitsChange and BarbarianTribeCityAttackChange, and the Defines BARBARIAN_CITY_MINIMUM_DISTANCE_CIVILIZATION, BARBARIAN_TRIBE_CITY_ATTACK_SHIP_PERCENT, BARBARIAN_TRIBE_CITY_ATTACK_HUMAN_LEVEL, BARBARIAN_TRIBE_BURNED_CITY_UNITS, BARBARIAN_TRIBE_PILLAGE_TRAINING_PERCENT and BARBARIAN_TRIBE_RAGING_PILLAGE_TRAINING_PERCENT.
+The CIV5MPDLL build must include the promotion rework and its updated database schema. The DLL supplies the rules, and this mod sets the abilities, costs and rewards in SQL. It requires the tables UnitPromotions_KillRewards and BarbarianCity_PlunderBuildings, the promotion field KeepBaseCombatOnUpgrade, the HandicapInfos fields BarbarianTribeMaxUnitsChange and BarbarianTribeCityAttackChange, the Worlds field BarbarianKingCityDistance, and the Defines BARBARIAN_TRIBE_CITY_ATTACK_SHIP_PERCENT, BARBARIAN_TRIBE_CITY_ATTACK_HUMAN_LEVEL, BARBARIAN_TRIBE_BURNED_CITY_UNITS, BARBARIAN_TRIBE_PILLAGE_TRAINING_PERCENT and BARBARIAN_TRIBE_RAGING_PILLAGE_TRAINING_PERCENT.
 
 ## At a glance
 
 - **More barbarians.** There are more camps, they return faster, and each one sends out troops about twice as often. Computer players no longer have a bonus against barbarians (+60% in Super Power). Human players keep theirs on the two lowest levels.
 - **Raging Barbarians.** With this game option camps start earlier and send out units faster, and kings build empires instead of burning cities. See [Raging Barbarians](#raging-barbarians). The option no longer gives units +25% against barbarians.
-- **Barbarian Kings.** From turn 5 on at Standard speed, a camp can turn into a city ruled by a king, if he can reach a civilization or a city-state from there and the camp is at least 8 tiles from every city of a civilization, human or computer. City-states do not count, and if somebody settles closer to him later, nothing happens. Every camp tries on its own, so several kings rise early. Test games on Standard maps with city-states had on average 1 king by turn 10, 4 by turn 20, 6 by turn 30 and 7 by turn 40. The first turn and the chance follow the game speed like the cost of buildings.
+- **Barbarian Kings.** From turn 5 on at Standard speed, a camp can turn into a city ruled by a king, if he can reach a civilization or a city-state from there and the camp is far enough from every city of a civilization, human or computer: at least 8 tiles on Huge maps and 6 on smaller ones. City-states do not count, and if somebody settles closer to him later, nothing happens. You can change this distance for each map size, see [Distance of new kings](#distance-of-new-kings). Every camp tries on its own, so several kings rise early. Test games on Standard maps with city-states had on average 1 king by turn 10, 4 by turn 20, 6 by turn 30 and 7 by turn 40. The first turn and the chance follow the game speed like the cost of buildings.
 - **Tribes.** The troops trained in a king's city are his tribe and follow him alone. The city starts with Walls, Barracks and an Armory. It trains only military units, twice as fast as normal (+100%), and faster still in every later era (+100% each), because units cost more and more. At 20 troops, not counting the king, it orders no new units. Barbarians from camps live as before.
 - **A race for his cities.** Computer players plan sieges of the cities that kings hold, as they do in a war against a civilization, and value a king's own city most. They only go over land, need spare troops, only know the cities that they have found, keep guards at home, and put a war that goes badly first.
 - **Difficulty.** Kings keep up with the computer players: their cities get the same discount on units. Their land units are stronger against cities on every higher level, but against yours no more than on Prince, and tribes are larger from Emperor on. See [Difficulty](#difficulty).
@@ -46,6 +46,20 @@ All of them have two promotions in common:
 | Alfred the Great of the Saxons | Swordsman | *Burhs of Wessex*: ranged attacks at 1 tile, with Ranged Strength equal to his Combat Strength. Builds a burh every 5 turns. See below. |
 | Genseric of the Vandals | Trireme | *Sack of Rome*: +50 HP. A city he damages is besieged for 2 turns: it is in Resistance and cannot heal. Each further hit starts the 2 turns again. If his side captures it during the siege, all military units of the former owner within 5 tiles take 30 damage, which can kill them. |
 | Modu Chanyu of the Xiongnu | Chariot Archer | *Whistling Arrows*: +30% Combat Strength, also for his ranged attacks, and 6 Movement from the start. After every tile he moves, he shoots at a random adjacent enemy unit for 50% of his ranged damage. These shots use up no attacks and have no limit per turn. |
+
+### Distance of new kings
+
+A king never rises right beside a civilization. `SQL/Settings.sql` has one number for each map size: a camp can only become a king's city if it is at least this many tiles away from every city of a civilization, human or computer.
+
+| Map size | Tiles |
+|---|---|
+| Duel, Tiny, Small, Standard, Large | 6 |
+| Huge | 8 |
+
+- To change it, edit the number of the size in the lines `UPDATE Worlds SET BarbarianKingCityDistance = ...`. 0 = no distance, he can rise anywhere. A bigger number also means fewer kings. The number in the Civilopedia does not change with it.
+- City-states do not count.
+- Only the moment when he rises matters. Nothing happens if somebody settles closer to him later.
+- Map sizes that other mods add have the number of the next smaller size here: 8 if they are larger than Huge.
 
 ### Theodoric's tactics
 
@@ -177,13 +191,13 @@ python -m civ5_mod_builder --from "Barbarian King (v 1)/Barbarian King (v 1).civ
 
 本模组是超级强权（Super Power）的附属模组，需要 `(1) CIV5MPDLL` 和 `(2) Super Power`，启用即可生效。
 
-请同时更新 CIV5MPDLL 和配套的数据库脚本，所用版本须包含晋升重做。DLL 提供通用规则，本模组通过 SQL 配置每位蛮王的技能、代价与奖励。需要 UnitPromotions_KillRewards 表和 BarbarianCity_PlunderBuildings 表、KeepBaseCombatOnUpgrade 晋升字段，HandicapInfos 的 BarbarianTribeMaxUnitsChange 和 BarbarianTribeCityAttackChange 字段，以及 BARBARIAN_CITY_MINIMUM_DISTANCE_CIVILIZATION、BARBARIAN_TRIBE_CITY_ATTACK_SHIP_PERCENT、BARBARIAN_TRIBE_CITY_ATTACK_HUMAN_LEVEL、BARBARIAN_TRIBE_BURNED_CITY_UNITS、BARBARIAN_TRIBE_PILLAGE_TRAINING_PERCENT 和 BARBARIAN_TRIBE_RAGING_PILLAGE_TRAINING_PERCENT 六项 Defines。
+请同时更新 CIV5MPDLL 和配套的数据库脚本，所用版本须包含晋升重做。DLL 提供通用规则，本模组通过 SQL 配置每位蛮王的技能、代价与奖励。需要 UnitPromotions_KillRewards 表和 BarbarianCity_PlunderBuildings 表、KeepBaseCombatOnUpgrade 晋升字段，HandicapInfos 的 BarbarianTribeMaxUnitsChange 和 BarbarianTribeCityAttackChange 字段、Worlds 的 BarbarianKingCityDistance 字段，以及 BARBARIAN_TRIBE_CITY_ATTACK_SHIP_PERCENT、BARBARIAN_TRIBE_CITY_ATTACK_HUMAN_LEVEL、BARBARIAN_TRIBE_BURNED_CITY_UNITS、BARBARIAN_TRIBE_PILLAGE_TRAINING_PERCENT 和 BARBARIAN_TRIBE_RAGING_PILLAGE_TRAINING_PERCENT 五项 Defines。
 
 ### 概览
 
 - **更多蛮族**：营地更多，重生更快，每个营地的出兵频率约为原来的两倍。AI 不再拥有对蛮族的战斗加成（超级强权中为 +60%）；玩家在最低两档难度下的加成保留。
 - **狂暴野蛮人**：开启该游戏选项后，营地会更早出现、更快出兵，蛮王不再焚城，而是建立自己的帝国。详见[狂暴野蛮人](#狂暴野蛮人)。该选项不再使单位对蛮族+25%战斗力。
-- **蛮族之王**：从第5回合起（标准速度），若附近有文明或城邦，且营地距任何文明（玩家或 AI）的城市至少8格，蛮族营地可能变为由蛮王统治的城市。城邦不计入该距离；蛮王出现后再有人在近处建城，也不受影响。每个营地独立判定，因此前期就会出现多位蛮王：在有城邦的标准地图测试对局中，平均到第10回合约有1位，第20回合约4位，第30回合约6位，第40回合约7位。起始回合与概率像建筑花费一样随游戏速度变化。
+- **蛮族之王**：从第5回合起（标准速度），若附近有文明或城邦，且营地与任何文明（玩家或 AI）的城市距离足够远（极大地图至少8格，其他地图至少6格），蛮族营地可能变为由蛮王统治的城市。城邦不计入该距离；蛮王出现后再有人在近处建城，也不受影响。各地图尺寸的距离可以自行修改，见[新蛮王的距离](#新蛮王的距离)。每个营地独立判定，因此前期就会出现多位蛮王：在有城邦的标准地图测试对局中，平均到第10回合约有1位，第20回合约4位，第30回合约6位，第40回合约7位。起始回合与概率像建筑花费一样随游戏速度变化。
 - **部族**：蛮王城市训练的部队组成他的部族，只听他号令。城市自带城墙、军营和军械所，只训练军事单位，训练速度+100%，此后每进入一个新时代再+100%，以跟上单位造价的上涨。部族兵力达到20个单位时（不含蛮王），城市暂停安排新的训练。营地的蛮族与部族无关，行为照旧。
 - **争夺蛮王城市**：AI 会像对其他文明作战时那样，有计划地围攻蛮王占据的城市，并最看重蛮王自己的城市。AI 只从陆路进攻，且只会在兵力有余时出征，只了解自己已发现的城市，会在本土留下守军，并优先应对不利的战争。
 - **难度**：蛮王与 AI 齐头并进，蛮王城市训练单位享有与 AI 相同的折扣。难度每高一级，部族的陆军攻城更强，但攻击人类玩家的城市时不超过“地区势力”（Prince）的水平；“一方霸主”（Emperor）及以上难度，部族规模也更大。详见[难度](#难度)。
@@ -219,6 +233,20 @@ python -m civ5_mod_builder --from "Barbarian King (v 1)/Barbarian King (v 1).civ
 | 撒克逊 · 阿尔弗雷德大帝 | 剑士 | **威塞克斯堡寨**：可对1格内的目标进行远程攻击，远程战斗力等同于自身战斗力。每5回合可修建一座堡寨，详见下文。 |
 | 汪达尔 · 盖萨里克 | 三列桨战船 | **洗劫罗马**：+50最大生命值。对城市造成伤害后，使其被围2回合：陷入抵抗，且无法回复生命值，再次命中则重新计时。被围期间己方攻占该城，5格内原城主的所有军事单位受到30点固定伤害，可致死。 |
 | 匈奴 · 冒顿单于 | 战车射手 | **鸣镝**：+30%战斗力，远程攻击同样有效；初始移动力为6。每移动一格，便随机射击一个相邻敌方单位，造成远程攻击伤害的50%。不消耗攻击次数，每回合次数不限。 |
+
+#### 新蛮王的距离
+
+蛮王不会在文明的城市旁边崛起。`SQL/Settings.sql` 为每种地图尺寸各设一个数值：只有与所有文明（玩家或 AI）的城市相距至少这么多格，营地才可能变为蛮王的城市。
+
+| 地图尺寸 | 格数 |
+|---|---|
+| 擂台、极小、较小、标准、较大 | 6 |
+| 极大 | 8 |
+
+- 如需修改，请在 `UPDATE Worlds SET BarbarianKingCityDistance = ...` 各行中改动对应尺寸的数值。0 = 不限距离，可在任何地方崛起。数值越大，蛮王也越少。百科中的数字不会随之改变。
+- 城邦不计入。
+- 只在蛮王崛起的那一刻判定，之后有人在更近处建城也不受影响。
+- 其他模组新增的地图尺寸采用比它小的尺寸中最大一种的数值，因此大于“极大”的尺寸为8格。
 
 #### 狄奥多里克的七种战术
 

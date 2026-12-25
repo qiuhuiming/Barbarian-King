@@ -16,9 +16,16 @@ UPDATE GameSpeeds SET BarbPercent = BarbPercent / 2;
 -- These are for Standard speed. Other speeds change them like the cost of buildings (GameSpeeds.ConstructPercent).
 UPDATE Defines SET Value = 5 WHERE Name = 'BARBARIAN_CITY_START_TURN';
 UPDATE Defines SET Value = 3 WHERE Name = 'BARBARIAN_CITY_CHANCE_PERCENT';
--- A camp can only become his city if it is at least this many tiles from every city of a civilization, human or computer (0 = anywhere).
--- City-states do not count. It matters only when he rises: nothing happens if somebody settles closer to him later.
-UPDATE Defines SET Value = 8 WHERE Name = 'BARBARIAN_CITY_MINIMUM_DISTANCE_CIVILIZATION';
+-- How far from civilizations kings rise, one number for each map size. A camp can only become a king's city if it is at least this many
+-- tiles away from every city of a civilization, human or computer. City-states do not count. 0 = no distance, he can rise anywhere.
+-- It matters only when he rises: nothing happens if somebody settles closer to him later. A bigger number also means fewer kings.
+-- Map sizes of other mods have the number of the next smaller size here, so 8 if they are larger than Huge.
+UPDATE Worlds SET BarbarianKingCityDistance = 6 WHERE Type = 'WORLDSIZE_DUEL';
+UPDATE Worlds SET BarbarianKingCityDistance = 6 WHERE Type = 'WORLDSIZE_TINY';
+UPDATE Worlds SET BarbarianKingCityDistance = 6 WHERE Type = 'WORLDSIZE_SMALL';
+UPDATE Worlds SET BarbarianKingCityDistance = 6 WHERE Type = 'WORLDSIZE_STANDARD';
+UPDATE Worlds SET BarbarianKingCityDistance = 6 WHERE Type = 'WORLDSIZE_LARGE';
+UPDATE Worlds SET BarbarianKingCityDistance = 8 WHERE Type = 'WORLDSIZE_HUGE';
 -- His city trains troops this much faster, in percent: 100 = twice as fast. The DLL's own number is 200.
 UPDATE Defines SET Value = 100 WHERE Name = 'BARBARIAN_CITY_UNIT_PRODUCTION_MODIFIER';
 -- So much more in every era after the first, on all levels, because units cost more and more. 0 = the bonus above is all there is.
