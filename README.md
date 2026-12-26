@@ -2,11 +2,11 @@
 
 Eight kings rise from the barbarian camps, found cities and lead their tribes to war. Beat one, and he fights for you.
 
-An add-on for Super Power. It needs `(1) CIV5MPDLL` and `(2) Super Power`. Enable it to switch everything below on.
+An add-on for Super Power. It needs `(1) CIV5MPDLL` v72 or newer and `(2) Super Power` v11 or newer. Enable it to switch everything below on.
 
 Every rule with its number, default and reason is in [SPEC.md](SPEC.md).
 
-**Not playable with a released CIV5MPDLL yet:** the current rules need the DLL changes of [CIV5MPDLL pull request 94](https://github.com/YANYVDU/CIV5MPDLL/pull/94), which is still open.
+**Which CIV5MPDLL:** v72 built from its master with [pull request 94](https://github.com/YANYVDU/CIV5MPDLL/pull/94) in it, so from commit `f50b6c2c` or later. The first v72 (`20e7a40d`, "v72rel") is too old, although it has the same number. The game shows no error message with it, but it skips most of this mod's settings, and kings become much stronger than described here. Use the newest Super Power v11 as well: V11.1 or later.
 
 The CIV5MPDLL build must include the promotion rework and its updated database schema. The DLL supplies the rules, and this mod sets the abilities, costs and rewards in SQL. It requires the tables UnitPromotions_KillRewards and BarbarianCity_PlunderBuildings, the promotion field KeepBaseCombatOnUpgrade, the HandicapInfos fields BarbarianTribeMaxUnitsChange and BarbarianTribeCityAttackChange, the Worlds field BarbarianKingCityDistance, and the Defines BARBARIAN_TRIBE_CITY_ATTACK_SHIP_PERCENT, BARBARIAN_TRIBE_CITY_ATTACK_HUMAN_LEVEL, BARBARIAN_TRIBE_BURNED_CITY_UNITS, BARBARIAN_TRIBE_PILLAGE_TRAINING_PERCENT and BARBARIAN_TRIBE_RAGING_PILLAGE_TRAINING_PERCENT.
 
@@ -197,9 +197,9 @@ python -m civ5_mod_builder --from "Barbarian King (v 1)/Barbarian King (v 1).civ
 
 八位蛮王从蛮族营地中崛起，筑城称雄，率部族四处征战。击败他们，便能收归己用。
 
-本模组是超级强权（Super Power）的附属模组，需要 `(1) CIV5MPDLL` 和 `(2) Super Power`，启用即可生效。
+本模组是超级强权（Super Power）的附属模组，需要 `(1) CIV5MPDLL` v72 或更新版本，以及 `(2) Super Power` v11 或更新版本，启用即可生效。
 
-**目前还不能与已发布的 CIV5MPDLL 一起使用**：现有规则需要 [CIV5MPDLL 的 PR #94](https://github.com/YANYVDU/CIV5MPDLL/pull/94)，该 PR 尚未合并。
+**需要哪个 CIV5MPDLL**：从 master 构建、已包含 [PR #94](https://github.com/YANYVDU/CIV5MPDLL/pull/94) 的 v72，即提交 `f50b6c2c` 或更新的版本。最早的 v72（`20e7a40d`，“v72rel”）版本号相同，但缺少该 PR，不能使用：游戏不会报错，却会跳过本模组的大部分设置，蛮王会比本文所述强得多。超级强权也请使用最新的 v11，即 V11.1 或更新版本。
 
 请同时更新 CIV5MPDLL 和配套的数据库脚本，所用版本须包含晋升重做。DLL 提供通用规则，本模组通过 SQL 配置每位蛮王的技能、代价与奖励。需要 UnitPromotions_KillRewards 表和 BarbarianCity_PlunderBuildings 表、KeepBaseCombatOnUpgrade 晋升字段，HandicapInfos 的 BarbarianTribeMaxUnitsChange 和 BarbarianTribeCityAttackChange 字段、Worlds 的 BarbarianKingCityDistance 字段，以及 BARBARIAN_TRIBE_CITY_ATTACK_SHIP_PERCENT、BARBARIAN_TRIBE_CITY_ATTACK_HUMAN_LEVEL、BARBARIAN_TRIBE_BURNED_CITY_UNITS、BARBARIAN_TRIBE_PILLAGE_TRAINING_PERCENT 和 BARBARIAN_TRIBE_RAGING_PILLAGE_TRAINING_PERCENT 五项 Defines。
 

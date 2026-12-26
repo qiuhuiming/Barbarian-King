@@ -8,14 +8,14 @@
     <ModVersion>1</ModVersion>
     <Stability>Beta</Stability>
     <Teaser>More barbarians, and kings who rule their cities. For Super Power.</Teaser>
-    <Description>Adds more Barbarian Encampments that send out troops far more often, and eight Barbarian Kings, each with an ability of his own. Early in the game, an Encampment can turn into a city ruled by one of them. His tribe pillages the land, takes cities and burns them. With Raging Barbarians he keeps them and builds an empire. Defeat him or take his own city, and both are yours. More in the Civilopedia under Game Concepts, Ruins and Barbarians. Needs (1) CIV5MPDLL and (2) Super Power.[NEWLINE][NEWLINE]蛮族营地更多，出兵更频繁。游戏前期，蛮族营地就可能变为由蛮族之王统治的城市。共有八位蛮王，各有特色晋升。他们的部族四处劫掠，攻城焚城；开启“狂暴野蛮人”后，蛮王会占据攻下的城市，建立自己的帝国。击败蛮王或攻下他自己的城市，人与城都归你所有。详见百科“游戏概念”下的“遗迹和蛮族”。需要 (1) CIV5MPDLL 和 (2) Super Power。</Description>
+    <Description>Adds more Barbarian Encampments that send out troops far more often, and eight Barbarian Kings, each with an ability of his own. Early in the game, an Encampment can turn into a city ruled by one of them. His tribe pillages the land, takes cities and burns them. With Raging Barbarians he keeps them and builds an empire. Defeat him or take his own city, and both are yours. More in the Civilopedia under Game Concepts, Ruins and Barbarians. Needs (1) CIV5MPDLL v72 or newer and (2) Super Power v11 or newer.[NEWLINE][NEWLINE]蛮族营地更多，出兵更频繁。游戏前期，蛮族营地就可能变为由蛮族之王统治的城市。共有八位蛮王，各有特色晋升。他们的部族四处劫掠，攻城焚城；开启“狂暴野蛮人”后，蛮王会占据攻下的城市，建立自己的帝国。击败蛮王或攻下他自己的城市，人与城都归你所有。详见百科“游戏概念”下的“遗迹和蛮族”。需要 (1) CIV5MPDLL v72 或更新版本，以及 (2) Super Power v11 或更新版本。</Description>
     <Authors>Catgrep</Authors>
     <AffectsSavedGames>true</AffectsSavedGames>
     <MinCompatibleSaveVersion>0</MinCompatibleSaveVersion>
     <SupportsSinglePlayer>true</SupportsSinglePlayer>
     <SupportsMultiplayer>false</SupportsMultiplayer>
     <SupportsHotSeat>true</SupportsHotSeat>
-    <SupportsMac>true</SupportsMac>
+    <SupportsMac>false</SupportsMac>
     <AssemblyName>Barbarian King (v 1)</AssemblyName>
     <RootNamespace>Barbarian King (v 1)</RootNamespace>
     <ModDependencies>
@@ -23,7 +23,7 @@
         <Type>Mod</Type>
         <Name>(1) CIV5MPDLL</Name>
         <Id>a2969a0a-e4da-41cc-9e0b-19b29aa971d8</Id>
-        <MinVersion>70</MinVersion>
+        <MinVersion>72</MinVersion>
         <MaxVersion>999</MaxVersion>
       </Association>
       <Association>
