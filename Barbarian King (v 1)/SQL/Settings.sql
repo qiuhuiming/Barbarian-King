@@ -1,5 +1,6 @@
 -- ==================== Settings ====================
 -- How many barbarians there are and when kings appear. Every number can be changed on its own.
+-- The texts of the game and the Civilopedia name the numbers as they are here, and do not change with them.
 
 -- More camps. One camp for so many land tiles that no civilization can see: half of Super Power's number.
 UPDATE Worlds SET FogTilesPerBarbarianCamp = FogTilesPerBarbarianCamp / 2;
@@ -39,7 +40,7 @@ UPDATE Defines SET Value = 20 WHERE Name = 'BARBARIAN_TRIBE_MAX_UNITS';
 -- harmless. They have no bonus here. Human players keep theirs on the two lowest levels (HandicapInfos.BarbarianBonus).
 UPDATE HandicapInfos SET AIBarbarianBonus = 0;
 -- With the game option Raging Barbarians all units have +25% against barbarians in the original game, which would also weaken kings and
--- their tribes. Not here: the option only makes camps start earlier and send out units faster.
+-- their tribes. Not here: the option makes camps start earlier and send out units faster, and kings build empires (see Tribes below).
 UPDATE Defines SET Value = 0 WHERE Name = 'BARBARIAN_RAGING_COMBAT_MODIFIER';
 
 -- ==================== Tribes ====================
@@ -94,8 +95,8 @@ UPDATE Defines SET Value = 5 WHERE Name = 'BARBARIAN_TRIBE_BURN_MAX_LEVEL';
 UPDATE Defines SET Value = 1 WHERE Name = 'BARBARIAN_TRIBE_RAGING_KEEPS_CITIES';
 -- It holds the original capital of a civilization and trains troops there as well. Combat Strength in percent against its founder meanwhile.
 UPDATE Defines SET Value = 25 WHERE Name = 'BARBARIAN_TRIBE_CAPITAL_MODIFIER';
--- Free units for each city that it takes and holds, as its guard, for each that it burns, and for the first improvement or trade route
--- that it pillages in a turn.
+-- Free units for each city that it takes and holds, for each that it burns, and for the first improvement or trade route that it pillages
+-- in a turn. They appear in the king's own city.
 UPDATE Defines SET Value = 1 WHERE Name = 'BARBARIAN_TRIBE_CITY_UNITS';
 UPDATE Defines SET Value = 0 WHERE Name = 'BARBARIAN_TRIBE_BURNED_CITY_UNITS';
 UPDATE Defines SET Value = 0 WHERE Name = 'BARBARIAN_TRIBE_PILLAGE_UNITS';
@@ -148,6 +149,7 @@ UPDATE Defines SET Value = 1 WHERE Name = 'BARBARIAN_TRIBE_HELD_GUARDS';
 UPDATE Defines SET Value = 3 WHERE Name = 'BARBARIAN_KING_LEASH';
 
 -- Healing. HP that the tribe's units regain each turn in or next to one of its cities, and next to the king. They heal nowhere else.
+-- The king himself regains the second number everywhere.
 UPDATE Defines SET Value = 10 WHERE Name = 'BARBARIAN_KING_CITY_HEAL';
 UPDATE Defines SET Value = 10 WHERE Name = 'BARBARIAN_KING_TROOP_HEAL';
 -- Wounded units leave the front at this percentage of their HP, and return to it at the second one.

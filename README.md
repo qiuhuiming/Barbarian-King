@@ -21,6 +21,7 @@ The CIV5MPDLL build must include the promotion rework and its updated database s
   - Upgrades cost as much as for an ordinary unit. They never lower his base Combat Strength or Movement, and he keeps his name.
   - He is never disbanded for lack of gold.
   - His tribe falls apart, and its units become ordinary barbarians.
+  - Other cities that his tribe holds, such as an original capital, stay barbarian. With Raging Barbarians you get them all.
   - Only a civilization can win him. If a city-state kills him, he is gone, and his city fights on without him.
 
 ## The kings
@@ -135,7 +136,7 @@ Once per turn a king decides what his tribe does. Turns are for Standard speed.
 
 1. They meet 4 tiles away. Once half of them or the king are there, they wait at most 3 turns for latecomers.
 2. They clear the way to the city and storm it together once their blows are enough. Everyone who has a place beside the city takes it first, and only the others plunder.
-3. Wounded units fall back to the king. They regain 10 HP per turn next to him, also abroad, and in or next to a city of the tribe. Apart from what plunder heals, they regain HP nowhere else.
+3. Wounded units fall back to the king. They regain 10 HP per turn next to him, also abroad, and in or next to a city of the tribe. Apart from what pillaging heals, they regain HP nowhere else. The king himself regains 10 HP per turn everywhere.
 4. The king fights in the front line until he is down to half his HP, but keeps away from places where the enemies in sight could kill him in their next turn.
 
 **What becomes of the cities:**
@@ -145,7 +146,7 @@ Once per turn a king decides what his tribe does. Turns are for Standard speed.
 - Holy cities, and all others that the game does not allow to be razed, are held as well, but without this bonus.
 - So is the capital of a city-state, which falls with it. Whoever frees the city can give it back to the city-state.
 
-**Spoils.** A city that the tribe holds grants a free military unit as its guard, even if this takes the tribe above its limit (20 troops, more from Emperor on). A burned city grants none, and neither does pillaging.
+**Spoils.** For each city that the tribe takes and holds, a free military unit appears in the king's own city, even if this takes the tribe above its limit (20 troops, more from Emperor on). A burned city grants none, and neither does pillaging.
 
 **Pillaging speeds up training.** When the tribe pillages an improvement or a trade route, the unit that the king's own city is training gets 30% of its cost at once. Only the first pillaging of a turn counts, it works once for each unit, and never for anything but units. If the city trains nobody, because the tribe is at its limit, the next unit gets it. With Raging Barbarians it is 100% of the cost, so the unit is ready on the city's next turn.
 
@@ -172,12 +173,16 @@ With this game option a king builds an empire. Everything else stays as describe
 - **He keeps every city that he takes**, of civilizations and of city-states. Each one trains troops for his tribe, up to the same limit for all of them together.
 - **The bonus comes from the cities that he holds:** +10% Combat Strength and +10 HP for each, up to 5. His own first city does not count. If he loses a city, the bonus shrinks.
 - **Whoever defeats him gets everything:** the king, his first city and every other city that he holds. Defeating him in battle or taking his first city both count. Any other city falls on its own. If a city-state defeats him, he is gone, and his cities stay barbarian without a king.
-- **Plunder feeds the tribe.** A unit that pillages an improvement or plunders a trade route regains 30 HP, and each other unit of the tribe within 2 tiles regains 5 HP. Once per turn a city of the king, his first one before the others, gets an improvement (or a new tile, if it has none left to improve) and a Food or Production building. This also works at the troop limit.
+- **Pillaging feeds the tribe.** A unit that pillages an improvement or a trade route regains 30 HP, and each other unit of the tribe within 2 tiles regains 5 HP. Once per turn a city of the king, his first one before the others, gets an improvement (or a new tile, if it has none left to improve) and a Food or Production building. This also works at the troop limit.
 - One unit guards each captured city, and two still guard his first.
 - Original capitals and holy cities keep their rules: +25% against the founder of a capital, and the city of a city-state can be given back.
-- The cities come as conquests. They have resistance, lose half of their population, and cost happiness, all in the same turn. The buildings that plunder can bring stay in them.
+- The cities come as conquests. They have resistance, lose half of their population, and cost happiness, all in the same turn. The buildings that pillaging can bring stay in them.
 
-All numbers are in `SQL/Settings.sql` and `SQL/BarbarianKings.sql`.
+## In the game
+
+The Civilopedia explains the kings in six articles at the end of *Game Concepts*, *Ruins and Barbarians*. Each king has a page of his own under *Units*, in the Ancient Era.
+
+All numbers are in `SQL/Settings.sql` and `SQL/BarbarianKings.sql`. The texts in the game name the defaults and do not change when you edit them.
 
 ## Build
 
@@ -208,6 +213,7 @@ python -m civ5_mod_builder --from "Barbarian King (v 1)/Barbarian King (v 1).civ
   - 升级费用与普通单位相同。升级时基础战斗力和移动力不会降低，也会保留自己的名字。
   - 不会因缺少金钱而被解散。
   - 他的部族随之瓦解，残部变为普通蛮族。
+  - 部族占据的其他城市（如原始首都）仍归蛮族。开启“狂暴野蛮人”时则全部归你所有。
   - 只有文明能收服蛮王。若他死于城邦之手，便就此消失，他的城市会继续抵抗。
 
 ### 八位蛮王
@@ -322,7 +328,7 @@ python -m civ5_mod_builder --from "Barbarian King (v 1)/Barbarian King (v 1).civ
 
 1. 部队在距城市4格处会合。半数部队或蛮王到达后，最多再等3回合。
 2. 随后清除挡路的守军，兵力足够后一同攻城。城边有位置的单位先就位，其余的才去劫掠。
-3. 受伤的单位退到蛮王身边休整。蛮王身边（境外也有效）和部族城市内外一格，每回合回复10生命值；除劫掠带来的治疗外，其他地方无法回复。
+3. 受伤的单位退到蛮王身边休整。蛮王身边（境外也有效）和部族城市内外一格，每回合回复10生命值；除劫掠带来的治疗外，其他地方无法回复。蛮王本人在任何地方每回合都能回复10生命值。
 4. 蛮王亲自上阵，生命值降至一半才退下，但会避开可能在敌方下回合被击杀的位置。
 
 **被攻下的城市**：
@@ -332,7 +338,7 @@ python -m civ5_mod_builder --from "Barbarian King (v 1)/Barbarian King (v 1).civ
 - 圣城和其他按游戏规则无法焚毁的城市同样由部族占领，但没有这一加成。
 - 城邦的首都同样由部族占领，城邦随之覆灭。收复这座城市的文明可以将它归还给城邦。
 
-**战利品**：每占据一座城市，部族免费获得一个军事单位作为守军，允许突破兵力上限（20个，“一方霸主”及以上难度更多）。焚毁城市和劫掠都不会带来免费单位。
+**战利品**：部族每占据一座攻下的城市，蛮王自己的城市便免费获得一个军事单位，允许突破兵力上限（20个，“一方霸主”及以上难度更多）。焚毁城市和劫掠都不会带来免费单位。
 
 **劫掠加快训练**：部族劫掠改良设施或商路时，蛮王自己城市正在训练的单位立即获得相当于其造价30%的进度。每回合只计第一次劫掠，每个单位只限一次，且只对单位有效。若部族已达兵力上限、城市没有训练单位，则留给下一个单位。开启“狂暴野蛮人”时为造价的100%，单位在该城下一回合即可完成。
 
@@ -364,4 +370,8 @@ python -m civ5_mod_builder --from "Barbarian King (v 1)/Barbarian King (v 1).civ
 - 原始首都和圣城保留原有规则：对首都的建立者战斗力+25%，城邦的城市可以归还。
 - 这些城市按征服处理：会陷入抵抗，人口减半，并在同一回合内一起增加不满。劫掠所能带来的建筑会保留下来。
 
-所有数值都在 `SQL/Settings.sql` 和 `SQL/BarbarianKings.sql` 中。
+### 游戏内说明
+
+百科“游戏概念”的“遗迹和蛮族”末尾有六篇关于蛮王的条目。每位蛮王在“单位”的“远古时代”中另有自己的条目。
+
+所有数值都在 `SQL/Settings.sql` 和 `SQL/BarbarianKings.sql` 中。游戏内文字写的是默认数值，修改设置后不会随之改变。
