@@ -14,8 +14,8 @@ The CIV5MPDLL build must include the promotion rework and its updated database s
 
 - **More barbarians.** There are more camps, they return faster, and each one sends out troops about twice as often. Computer players no longer have a bonus against barbarians (+60% in Super Power). Human players keep theirs on the two lowest levels.
 - **Raging Barbarians.** With this game option camps start earlier and send out units faster, and kings build empires instead of burning cities. See [Raging Barbarians](#raging-barbarians). The option no longer gives units +25% against barbarians.
-- **Barbarian Kings.** From turn 5 on at Standard speed, a camp can turn into a city ruled by a king, if he can reach a civilization or a city-state from there and the camp is at least 6 tiles away from every city of a civilization, human or computer. City-states do not count, and if somebody settles closer to him later, nothing happens. You can change this distance for each map size, see [Distance of new kings](#distance-of-new-kings). Every camp tries on its own, so several kings rise early. Test games on Standard maps with city-states had on average 2 kings by turn 10, 5 by turn 20, 6 by turn 30 and 7 by turn 40. Smaller maps have fewer. The first turn and the chance follow the game speed like the cost of buildings.
-- **Tribes.** The troops trained in a king's city are his tribe and follow him alone. The city starts with Walls, Barracks and an Armory. It trains only military units, twice as fast as normal (+100%), and faster still in every later era (+100% each), because units cost more and more. At 20 troops, not counting the king, it orders no new units. Barbarians from camps live as before.
+- **Barbarian Kings.** From turn 5 on at Standard speed, a camp can turn into a city ruled by a king, if he can reach a civilization or a city-state from there and the camp is at least 6 tiles away from every city of a civilization, human or computer. City-states do not count, and if somebody settles closer to him later, nothing happens. You can change this distance for each map size, see [Distance of new kings](#distance-of-new-kings). Every camp tries on its own, so several kings rise early. Test games on Standard maps with city-states had on average 2 kings by turn 10, 4 by turn 20, 6 by turn 30 and between 7 and 8 by turn 40. Smaller maps have fewer. The first turn and the chance follow the game speed like the cost of buildings.
+- **Tribes.** The troops trained in a king's city are his tribe and follow him alone. The city starts with Walls, Barracks and an Armory. It trains only military units, twice as fast as normal (+100%), and faster still in every later era (+100% each), because units cost more and more. At 20 troops, not counting the king, it orders no new units. In a normal game every other city that the tribe holds can still bring it one unit above that. Barbarians from camps live as before.
 - **A race for his cities.** Computer players plan sieges of the cities that kings hold, as they do in a war against a civilization, and value a king's own city most. They only go over land, need spare troops, only know the cities that they have found, keep guards at home, and put a war that goes badly first.
 - **Difficulty.** Kings keep up with the computer players: their cities get the same discount on units. Their land units are stronger against cities on every higher level, but against yours no more than on Prince, and tribes are larger from Emperor on. See [Difficulty](#difficulty).
 - **Invasions.** The king leads his tribe against the cities of civilizations, human or AI, and of city-states, and burns them down one after the other. With Raging Barbarians he keeps them.
@@ -113,7 +113,7 @@ Ships and kings at sea do not get this bonus on any level.
 
 ## Tribes at war
 
-Once per turn a king decides what his tribe does. Turns are for Standard speed.
+Once per turn a king decides what his tribe does. Turns are for Standard speed. Only the turns of a siege are the same on every speed, because units do not move slower on slower speeds: the 8 turns in the table, and the 16 turns after which the tribe looks for another city.
 
 | | Gather | Raid | Invade |
 |---|---|---|---|
@@ -122,14 +122,14 @@ Once per turn a king decides what his tribe does. Turns are for Standard speed.
 | **Goal** | grow | pillage the land around a city | take city after city |
 | **Lasts** | until he can raid or invade | 10 turns | at least 20 turns, counted again from each city that falls |
 
-- **Guards.** Two units always stay at each city of the tribe.
+- **Guards.** Two units always stay at the king's own city. At a captured city that the tribe holds, up to two stay, but only if enough troops are near: they come from units within 3 tiles, and the army keeps at least 4.
 - **Rest.** After a campaign the tribe rests for 5 turns.
 
 **Which city?** The one that falls soonest, the march included.
 
 - He looks for a city that no other king is after, unless that king is further away from it. If there is none, two tribes go for the same city. Kings on land and kings at sea count separately.
 - City-states count for more: a city of theirs that takes 9 turns to reach and take counts like a civilization's that takes 6. Raiders prefer them, too.
-- If no civilization or city-state is within 20 tiles any more, he looks as far as 40 tiles, at one that no other tribe is after.
+- If no civilization or city-state is within 20 tiles any more, he looks as far as 40 tiles, but only at civilizations and city-states that no other tribe of his kind, on land or at sea, is after.
 
 **An invasion does not stop halfway.** It goes on with the next city of the same civilization. Losses or an attack on their home do not call the army back. New troops follow it in groups of 3. It ends early only when fewer than 3 units are left, when the king is beaten, or when there is no city left to go for.
 
@@ -137,7 +137,7 @@ Once per turn a king decides what his tribe does. Turns are for Standard speed.
 
 **Sieges.** The land units of a tribe have +10% Combat Strength against cities on Settler, and 10% more on every higher level, up to +80% on Deity, but never more than +40% against the cities of human players. Its ships and kings at sea do not.
 
-1. They meet 4 tiles away. Once half of them or the king are there, they wait at most 3 turns for latecomers.
+1. They meet 4 tiles away. Once half of them or the king are there, they wait at most 3 turns for latecomers. If half would be more, 8 units are enough for an invasion and 5 for a raid.
 2. They clear the way to the city and storm it together once their blows are enough. Everyone who has a place beside the city takes it first, and only the others plunder.
 3. Wounded units fall back to the king. They regain 10 HP per turn next to him, also abroad, and in or next to a city of the tribe. Apart from what pillaging heals, they regain HP nowhere else. The king himself regains 10 HP per turn everywhere.
 4. The king fights in the front line until he is down to half his HP, but keeps away from places where the enemies in sight could kill him in their next turn.
@@ -176,8 +176,8 @@ With this game option a king builds an empire. Everything else stays as describe
 - **He keeps every city that he takes**, of civilizations and of city-states. Each one trains troops for his tribe, up to the same limit for all of them together.
 - **The bonus comes from the cities that he holds:** +10% Combat Strength and +10 HP for each, up to 5. His own first city does not count. If he loses a city, the bonus shrinks.
 - **Whoever defeats him gets everything:** the king, his first city and every other city that he holds. Defeating him in battle or taking his first city both count. Any other city falls on its own. If a city-state defeats him, he is gone, and his cities stay barbarian without a king.
-- **Pillaging feeds the tribe.** A unit that pillages an improvement or a trade route regains 30 HP, and each other unit of the tribe within 2 tiles regains 5 HP. Once per turn a city of the king, his first one before the others, gets an improvement (or a new tile, if it has none left to improve) and a Food or Production building. This also works at the troop limit.
-- One unit guards each captured city, and two still guard his first.
+- **Pillaging feeds the tribe.** A unit that pillages an improvement or a trade route regains 30 HP, and each other unit of the tribe within 2 tiles regains 5 HP. Once per turn a city of the king, his first one before the others, gets a pillaged tile repaired. If there is none, it gets an improvement, or a new tile if no city has one left to improve. It also gets a Food or Production building. This also works at the troop limit.
+- One unit guards each captured city if enough troops are near, and two still guard his first.
 - Original capitals and holy cities keep their rules: +25% against the founder of a capital, and the city of a city-state can be given back.
 - The cities come as conquests. They have resistance, lose half of their population, and cost happiness, all in the same turn. The buildings that pillaging can bring stay in them.
 
@@ -207,8 +207,8 @@ python -m civ5_mod_builder --from "Barbarian King (v 1)/Barbarian King (v 1).civ
 
 - **更多蛮族**：营地更多，重生更快，每个营地的出兵频率约为原来的两倍。AI 不再拥有对蛮族的战斗加成（超级强权中为 +60%）；玩家在最低两档难度下的加成保留。
 - **狂暴野蛮人**：开启该游戏选项后，营地会更早出现、更快出兵，蛮王不再焚城，而是建立自己的帝国。详见[狂暴野蛮人](#狂暴野蛮人)。该选项不再使单位对蛮族+25%战斗力。
-- **蛮族之王**：从第5回合起（标准速度），若附近有文明或城邦，且营地与任何文明（玩家或 AI）的城市相距至少6格，蛮族营地可能变为由蛮王统治的城市。城邦不计入该距离；蛮王出现后再有人在近处建城，也不受影响。各地图尺寸的距离可以自行修改，见[新蛮王的距离](#新蛮王的距离)。每个营地独立判定，因此前期就会出现多位蛮王：在有城邦的标准地图测试对局中，平均到第10回合约有2位，第20回合约5位，第30回合约6位，第40回合约7位，地图较小时更少。起始回合与概率像建筑花费一样随游戏速度变化。
-- **部族**：蛮王城市训练的部队组成他的部族，只听他号令。城市自带城墙、军营和军械所，只训练军事单位，训练速度+100%，此后每进入一个新时代再+100%，以跟上单位造价的上涨。部族兵力达到20个单位时（不含蛮王），城市暂停安排新的训练。营地的蛮族与部族无关，行为照旧。
+- **蛮族之王**：从第5回合起（标准速度），若附近有文明或城邦，且营地与任何文明（玩家或 AI）的城市相距至少6格，蛮族营地可能变为由蛮王统治的城市。城邦不计入该距离；蛮王出现后再有人在近处建城，也不受影响。各地图尺寸的距离可以自行修改，见[新蛮王的距离](#新蛮王的距离)。每个营地独立判定，因此前期就会出现多位蛮王：在有城邦的标准地图测试对局中，平均到第10回合约有2位，第20回合约4位，第30回合约6位，第40回合7至8位，地图较小时更少。起始回合与概率像建筑花费一样随游戏速度变化。
+- **部族**：蛮王城市训练的部队组成他的部族，只听他号令。城市自带城墙、军营和军械所，只训练军事单位，训练速度+100%，此后每进入一个新时代再+100%，以跟上单位造价的上涨。部族兵力达到20个单位时（不含蛮王），城市暂停安排新的训练。未开启“狂暴野蛮人”时，部族占据的其他城市各自仍可能使兵力超出上限一个单位。营地的蛮族与部族无关，行为照旧。
 - **争夺蛮王城市**：AI 会像对其他文明作战时那样，有计划地围攻蛮王占据的城市，并最看重蛮王自己的城市。AI 只从陆路进攻，且只会在兵力有余时出征，只了解自己已发现的城市，会在本土留下守军，并优先应对不利的战争。
 - **难度**：蛮王与 AI 齐头并进，蛮王城市训练单位享有与 AI 相同的折扣。难度每高一级，部族的陆军攻城更强，但攻击人类玩家的城市时不超过“地区势力”（Prince）的水平；“一方霸主”（Emperor）及以上难度，部族规模也更大。详见[难度](#难度)。
 - **入侵**：蛮王会亲率部族攻打文明和城邦的城市，并逐一焚毁，玩家与 AI 一视同仁。开启“狂暴野蛮人”时则会占据这些城市。
@@ -306,7 +306,7 @@ python -m civ5_mod_builder --from "Barbarian King (v 1)/Barbarian King (v 1).civ
 
 ### 部族的战争
 
-蛮王每回合决定一次部族的行动。以下回合数以标准速度为准。
+蛮王每回合决定一次部族的行动。以下回合数以标准速度为准。只有攻城的回合数在任何速度下都相同，因为游戏速度变慢时，单位的移动并不会变慢：即表中的8回合，以及攻城满16回合后部族另寻目标的期限。
 
 | | 集结 | 劫掠 | 入侵 |
 |---|---|---|---|
@@ -315,14 +315,14 @@ python -m civ5_mod_builder --from "Barbarian King (v 1)/Barbarian King (v 1).civ
 | **目标** | 积蓄兵力 | 洗劫一座城市周边的土地 | 逐一攻占城市 |
 | **持续** | 直到可以劫掠或入侵 | 10回合 | 至少20回合，每攻下一座城市重新计算 |
 
-- **守军**：部族的每座城市始终留守两个单位。
+- **守军**：蛮王自己的城市始终留守两个单位。部族占据的城市最多留守两个单位，且仅在附近兵力充足时才会留守：守军来自3格内的单位，大军至少保留4个单位。
 - **休整**：每次出征结束后，部族休整5回合。
 
 **选择目标**：优先攻打连行军在内最快能拿下的城市。
 
 - 先找没有其他蛮王在攻打的城市；若另一位蛮王离那座城更远，则不必相让。实在没有其他目标时，两个部族会攻打同一座城市。陆上蛮王与海军蛮王分开计算。
 - 城邦更受青睐：行军加攻城共需9回合的城邦城市，与共需6回合的文明城市同样诱人。劫掠时同样偏向城邦。
-- 若20格内已没有文明或城邦，则扩大到40格，只选其他部族都没在攻打的对象。
+- 若20格内已没有文明或城邦，则扩大到40格，只选没有其他同类部族（陆上或海军）在攻打的文明或城邦。
 
 **入侵不会半途而废**：攻下一座，便转向同一文明的下一座。损失兵力或老家遇袭都不会让大军撤回，新兵每满3个便前往增援。只有剩余不足3个单位、蛮王战败，或再无城市可攻时，入侵才会提前结束。
 
@@ -330,7 +330,7 @@ python -m civ5_mod_builder --from "Barbarian King (v 1)/Barbarian King (v 1).civ
 
 **攻城**：“弹丸之地”难度下，部族的陆军攻击城市时+10%战斗力，难度每高一级再+10%，“超级大国”难度下为+80%，但攻击人类玩家的城市时最多+40%。战船和海军蛮王没有这项加成。
 
-1. 部队在距城市4格处会合。半数部队或蛮王到达后，最多再等3回合。
+1. 部队在距城市4格处会合。半数部队或蛮王到达后，最多再等3回合。若半数超过8个单位（入侵）或5个单位（劫掠），到达8个或5个即可。
 2. 随后清除挡路的守军，兵力足够后一同攻城。城边有位置的单位先就位，其余的才去劫掠。
 3. 受伤的单位退到蛮王身边休整。蛮王身边（境外也有效）和部族城市内外一格，每回合回复10生命值；除劫掠带来的治疗外，其他地方无法回复。蛮王本人在任何地方每回合都能回复10生命值。
 4. 蛮王亲自上阵，生命值降至一半才退下，但会避开可能在敌方下回合被击杀的位置。
@@ -369,8 +369,8 @@ python -m civ5_mod_builder --from "Barbarian King (v 1)/Barbarian King (v 1).civ
 - **占据所有攻下的城市**，文明与城邦的城市都包括在内。每座城市都为部族训练部队，所有城市共用同一兵力上限。
 - **加成来自占据的城市**：每座+10%战斗力和+10最大生命值，最多计5座，蛮王自己的第一座城市不计入。失去城市时，加成随之减少。
 - **击败蛮王者接收一切**：蛮王本人、他的第一座城市，以及他占据的所有其他城市。在战斗中击败他，或攻占他的第一座城市，都算击败。攻占其他城市则只得到那一座。若蛮王被城邦击败，他会就此消失，他的城市仍归蛮族，但不再有蛮王。
-- **以战养战**：劫掠改良设施或贸易路线的单位恢复30点生命值，2格内的部族其他单位各恢复5点；每回合一次，蛮王的城市（优先第一座）还会获得一处改良设施（若已无可改良的地块，则获得一个新地块）和一座食物或产能建筑。达到兵力上限时同样有效。
-- 每座攻占的城市由一个单位留守，第一座城市仍由两个单位留守。
+- **以战养战**：劫掠改良设施或贸易路线的单位恢复30点生命值，2格内的部族其他单位各恢复5点；每回合一次，蛮王的城市（优先第一座）会先修复一处被劫掠的地块；若没有，则获得一处改良设施；若所有城市都已无可改良的地块，则获得一个新地块。此外还会获得一座食物或产能建筑。达到兵力上限时同样有效。
+- 附近兵力充足时，每座攻占的城市由一个单位留守，第一座城市仍由两个单位留守。
 - 原始首都和圣城保留原有规则：对首都的建立者战斗力+25%，城邦的城市可以归还。
 - 这些城市按征服处理：会陷入抵抗，人口减半，并在同一回合内一起增加不满。劫掠所能带来的建筑会保留下来。
 

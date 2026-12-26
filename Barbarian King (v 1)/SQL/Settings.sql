@@ -13,7 +13,7 @@ UPDATE Defines SET Value = 4 WHERE Name = 'BARBARIAN_CAMP_ODDS_OF_NEW_CAMP_SPAWN
 UPDATE GameSpeeds SET BarbPercent = BarbPercent / 2;
 
 -- Kings. The first turn with a king and his city, and the chance in percent that a camp becomes one, per camp and turn.
--- Every camp tries on its own, so several kings rise early: about 5 of 8 by turn 20 and 7 by turn 40 on a Standard map with city-states.
+-- Every camp tries on its own, so several kings rise early: about 4 of 8 by turn 20 and 7 or 8 by turn 40 on a Standard map with city-states.
 -- These are for Standard speed. Other speeds change them like the cost of buildings (GameSpeeds.ConstructPercent).
 UPDATE Defines SET Value = 5 WHERE Name = 'BARBARIAN_CITY_START_TURN';
 UPDATE Defines SET Value = 3 WHERE Name = 'BARBARIAN_CITY_CHANCE_PERCENT';
@@ -47,7 +47,8 @@ UPDATE Defines SET Value = 0 WHERE Name = 'BARBARIAN_RAGING_COMBAT_MODIFIER';
 
 -- ==================== Tribes ====================
 -- The units that a king's city trains are his tribe, and follow nobody but him. Camps and their units have no part in it.
--- Turns are for Standard speed, as above. Distances are in tiles.
+-- Turns are for Standard speed, as above. Only the turns of sieges are the same on every speed (BARBARIAN_INVASION_SIEGE_TURNS and
+-- BARBARIAN_SIEGE_MAX_TURNS), because units do not move slower on slower speeds. Distances are in tiles.
 
 -- Strength. Combat Strength in percent when the tribe attacks a city. Unlike other barbarians it can take one.
 -- The difficulty level adds to this number, see below: from 10 in total on Settler to 80 on Deity,
@@ -142,10 +143,11 @@ INSERT INTO BarbarianKing_UnitClassWeights(KingType, UnitClassType, Percent)
 SELECT 'BARBARIAN_KING_MODU', c.Type, 200 FROM UnitClasses c
 WHERE c.Type IN ('UNITCLASS_CHARIOT_ARCHER', 'UNITCLASS_MEDIEVAL_CHARIOT', 'UNITCLASS_BOMBARD', 'UNITCLASS_CAVALRY');
 
--- Home. So many units always stay by each city of the tribe, and fight enemies within the second distance of it.
+-- Home. So many units always stay by the king's own city, and up to so many by a city that the tribe holds, if enough troops are near.
+-- They fight enemies within the second distance of it.
 UPDATE Defines SET Value = 2 WHERE Name = 'BARBARIAN_TRIBE_GUARDS';
 UPDATE Defines SET Value = 5 WHERE Name = 'BARBARIAN_TRIBE_GUARD_RANGE';
--- If it keeps the cities that it takes (Raging Barbarians), so many stay by each of those. BARBARIAN_TRIBE_GUARDS is for the king's own city.
+-- If it keeps the cities that it takes (Raging Barbarians), up to so many stay by each of those. BARBARIAN_TRIBE_GUARDS is for the king's own city.
 UPDATE Defines SET Value = 1 WHERE Name = 'BARBARIAN_TRIBE_HELD_GUARDS';
 -- While the king is at home he fights enemies this close to his city.
 UPDATE Defines SET Value = 3 WHERE Name = 'BARBARIAN_KING_LEASH';
