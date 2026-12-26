@@ -162,8 +162,4 @@
     也有自己的页面。
 
 
-完整规则与问题反馈：
-https://github.com/qiuhuiming/Barbarian-King
-
-作者：Catgrep
 祝你好运。蛮王已经在路上了。
