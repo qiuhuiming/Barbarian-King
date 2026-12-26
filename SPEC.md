@@ -18,7 +18,7 @@ The aims:
 ## How to use this file
 
 - **Numbers.** Every rule has a number, such as BK-12. A test can say "BK-12 fails". A number is never used again, also when its rule is gone. New rules get the next free number, in the section where they belong.
-- **Status.** *live* = the rule is in the code of the mod or the DLL. *decided* = the owner has decided it, but it is not built. Nothing is *decided* at the moment.
+- **Status.** *live* = the rule is in the code of the mod or the DLL. *decided* = the owner has decided it, but it is not built. At the moment only BK-188 is *decided*.
 - **What live does not mean.** The DLL part of the newest rules is in [CIV5MPDLL pull request 94](https://github.com/YANYVDU/CIV5MPDLL/pull/94), which is not merged. No released DLL has them yet.
 - **Setting.** The name to search for, and its file:
   - **S** = `Barbarian King (v 1)/SQL/Settings.sql`
@@ -52,7 +52,7 @@ Which turns follow the game speed is one rule for the whole mod:
 
 | No. | Rule | Default | Setting | Why | Status |
 |---|---|---|---|---|---|
-| BK-10 | These turns change with the speed, like the cost of buildings: first turn and chance of kings, pause, waiting at the meeting place, length of raids and invasions. All other turns in this file are the same on every speed. | Quick 50%, Standard 100%, Epic 115%, Marathon 150% | `ConstructPercent` SP | not recorded | live |
+| BK-10 | These turns change with the speed, like the cost of buildings: first turn and chance of kings, pause, waiting at the meeting place, length of raids and invasions. All other turns in this file are the same on every speed. | Quick 50%, Standard 100%, Epic 115%, Marathon 150% | `ConstructPercent` SP | Siege turns stay the same because units do not move slower on slower speeds | live |
 
 ## 2. How kings rise
 
@@ -71,7 +71,7 @@ Which turns follow the game speed is one rule for the whole mod:
 | BK-21 | With the game option No Barbarians there are no kings. | – | code | not recorded | live |
 | BK-22 | The new city has this population. | 3 | `BARBARIAN_CITY_POPULATION` S | not recorded | live |
 | BK-23 | The new city has Walls, Barracks and an Armory. | – | `BarbarianCity_FreeBuildings` K | not recorded | live |
-| BK-24 | The guard of the camp steps outside and becomes the first unit of the tribe. | – | code | The king takes his place in the city | live |
+| BK-24 | The guard of the camp steps outside and becomes the first unit of the tribe. | – | code | The king takes his place in the city. He is no free unit, because he is already on the map | live |
 | BK-25 | Nobody gets gold for a camp that becomes a city. | – | code | The camp was not cleared | live |
 
 ## 3. The king himself
@@ -145,7 +145,7 @@ These belong to BK-47. Each is a promotion `PROMOTION_KING_THEODORIC_...` in K.
 | BK-64 | His cities train faster than normal cities. | +100% = twice as fast | `BARBARIAN_CITY_UNIT_PRODUCTION_MODIFIER` S | +200% was too strong | live |
 | BK-65 | Every era after the first adds to BK-64. | +100% per era | `BARBARIAN_CITY_UNIT_PRODUCTION_MODIFIER_PER_ERA` S | Units cost more and more | live |
 | BK-66 | His cities also get the discount on units that AI civilizations have on the level of the game. | See [Difficulty](#12-difficulty-and-human-players) | `AITrainPercent`, `AIPerEraModifier` SP | Kings keep up with the AI | live |
-| BK-67 | At this many units, the king not counted, his cities start no new unit. A unit in training is still finished. | 20 | `BARBARIAN_TRIBE_MAX_UNITS` S | A low limit wastes the faster training | live |
+| BK-67 | At this many units, the king not counted, his cities start no new unit. A unit in training is still finished, so in normal games every held city can bring the tribe one unit above the limit. | 20 | `BARBARIAN_TRIBE_MAX_UNITS` S | A low limit wastes the faster training | live |
 | BK-68 | Strong units are likelier: the weight of a unit is its strength squared. | – | code | not recorded | live |
 | BK-69 | Kings on land train their own kind twice as often. Vercingetorix, Theodoric, Alfred: heavy infantry. Fritigern, Arminius: heavy cavalry. Modu: light cavalry. | 200% | `BarbarianKing_UnitClassWeights` S | not recorded | live |
 | BK-70 | If the city is on the coast, some of the troops of a king on land are ships. | 25% | `BARBARIAN_TRIBE_SHIP_PERCENT_LAND` S | Ships stay at home, and more would use up the limit | live |
@@ -180,7 +180,7 @@ Once per turn the king chooses: gather, raid or invade. "Free units" are those t
 
 | No. | Rule | Default | Setting | Why | Status |
 |---|---|---|---|---|---|
-| BK-85 | A tribe invades with enough free units if it expects to take a city soon. | 8 units, 8 turns | `BARBARIAN_INVASION_MIN_UNITS`, `BARBARIAN_INVASION_SIEGE_TURNS` S | not recorded | live |
+| BK-85 | A tribe invades with enough free units if it expects to take a city soon. | 8 units, 8 turns | `BARBARIAN_INVASION_MIN_UNITS`, `BARBARIAN_INVASION_SIEGE_TURNS` S | The 8 turns are the same on every speed, because units do not move slower on slower speeds | live |
 | BK-86 | The target is this close to a city of the tribe, or to the king while he is out. | 20 | `BARBARIAN_INVASION_RANGE` S | not recorded | live |
 | BK-87 | If no target is that close, the tribe looks further, but only at civilizations and city-states that no other tribe of its kind (land or sea) is after. | 40, 0 = stays at home | `BARBARIAN_INVASION_FAR_RANGE` S | Tribes do not all go after the same one | live |
 | BK-88 | The tribe chooses the city that falls soonest, the march included. | – | code | not recorded | live |
@@ -202,7 +202,7 @@ Once per turn the king chooses: gather, raid or invade. "Free units" are those t
 | BK-99 | The army marches together. Nobody runs far ahead. | at most 4 tiles | code | So that they arrive together | live |
 | BK-100 | The tribe storms the city together once its blows are enough to take it. Before that it strikes only where it is safe. | 110% of what the city has left | code | Some units do less damage than expected | live |
 | BK-101 | Whoever has a place beside the city takes it first. Only the others plunder. | – | code | not recorded | live |
-| BK-102 | A siege that takes too long is given up for another city. | 16 turns, twice BK-85 | `BARBARIAN_INVASION_SIEGE_TURNS` S | not recorded | live |
+| BK-102 | A siege that takes too long is given up for another city. | 16 turns, twice BK-85 | `BARBARIAN_INVASION_SIEGE_TURNS` S | The turns are the same on every speed, because units do not move slower on slower speeds | live |
 | BK-103 | Land units of a tribe, and kings on land, are stronger against cities. The bonus grows with every difficulty level. | +10% per level: Settler +10%, Deity +80% | `BarbarianTribeCityAttackChange` S | It rises smoothly and fits mods with more levels. Steeper steps were too strong | live |
 | BK-104 | There is no bonus on top of BK-103. | 0% | `BARBARIAN_TRIBE_CITY_ATTACK_MODIFIER` S | Kings were too strong against cities | live |
 | BK-105 | Ships and kings at sea have nothing of BK-103. | 0% | `BARBARIAN_TRIBE_CITY_ATTACK_SHIP_PERCENT` S | Ships start much stronger | live |
@@ -245,7 +245,7 @@ Raging games add to this, see [Raging Barbarians](#11-raging-barbarians).
 | BK-125 | While BK-124 holds, the tribe does not rest between campaigns. | – | code | not recorded | live |
 | BK-126 | Whoever frees the capital of a city-state can give it back. | – | code | not recorded | live |
 | BK-127 | Capitals that barbarians hold still count for the conquest victory. | 1 = on | `BARBARIAN_EMPIRE_RULES` S | not recorded | live |
-| BK-128 | Some of the army stays at a held city, if units are near and more than 4 are left to go on. | up to 2, in Raging games 1 | `BARBARIAN_TRIBE_GUARDS`, `BARBARIAN_TRIBE_HELD_GUARDS` S | not recorded | live |
+| BK-128 | Guards stay at a held city only if enough troops are near. The army gives up units only while it has more than 4. | up to 2, in Raging games 1, from units within 3 tiles | `BARBARIAN_TRIBE_GUARDS`, `BARBARIAN_TRIBE_HELD_GUARDS`, `BARBARIAN_RAID_DEFENSE_RANGE` S | not recorded | live |
 
 ## 11. Raging Barbarians
 
@@ -295,6 +295,7 @@ This is an option when you start a game. Everything else in this file stays the 
 | BK-145 | A civilization, human or AI, that beats the king in battle gets him and his own city. | – | code | He is a danger and a prize | live |
 | BK-146 | A civilization that takes his own city gets the king as well. | – | code | He is a danger and a prize | live |
 | BK-147 | In normal games the other cities of his tribe stay barbarian. | – | code | not recorded | live |
+| BK-188 | In normal games, too, whoever beats the king or takes his own city gets the original capitals of civilizations that his tribe holds. Once built, this replaces BK-147 for these cities. | – | not built | not recorded | decided |
 | BK-148 | In Raging games the victor gets all his cities. Taking a held city brings only that city. | – | code | The whole empire is the prize | live |
 | BK-149 | The cities come as conquests: resistance, loss of population and unhappiness. | – | code | not recorded | live |
 | BK-150 | In Raging games the buildings of BK-138 stay in the cities that the victor gets. | – | code | not recorded | live |
@@ -385,7 +386,7 @@ The owner said no to these. Do not bring them back.
 - The king heals 10 HP per turn everywhere, also in the middle of a siege.
 - The combat preview does not explain the bonuses of a tribe.
 - In normal games the other cities of a beaten king stay barbarian. They may stay so for long.
-- A tribe can have one unit more than its limit, because a unit in training is finished. In normal games a held city can add another.
+- In normal games a tribe can be above its limit, by one unit for every city it holds (BK-67).
 - The turns of a siege do not follow the game speed, but the rest and the length of raids and invasions do (BK-10).
 - AI civilizations do not sail against kings, so a king on an island is safe from them.
 - AI sieges start late, in tests around turn 65.
