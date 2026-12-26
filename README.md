@@ -147,7 +147,7 @@ Once per turn a king decides what his tribe does. Turns are for Standard speed.
 - Holy cities, and all others that the game does not allow to be razed, are held as well, but without this bonus.
 - So is the capital of a city-state, which falls with it. Whoever frees the city can give it back to the city-state.
 
-**Spoils.** For each city that the tribe takes and holds, a free military unit appears in the king's own city, even if this takes the tribe above its limit (20 troops, more from Emperor on). A burned city grants none, and neither does pillaging.
+**No free units.** The tribe gets no free unit for a city that it takes, whether it holds or burns it, and none for pillaging. This is the same with Raging Barbarians.
 
 **Pillaging speeds up training.** When the tribe pillages an improvement or a trade route, the unit that the king's own city is training gets 30% of its cost at once. Only the first pillaging of a turn counts, it works once for each unit, and never for anything but units. If the city trains nobody, because the tribe is at its limit, the next unit gets it. With Raging Barbarians it is 100% of the cost, so the unit is ready on the city's next turn.
 
@@ -340,7 +340,7 @@ python -m civ5_mod_builder --from "Barbarian King (v 1)/Barbarian King (v 1).civ
 - 圣城和其他按游戏规则无法焚毁的城市同样由部族占领，但没有这一加成。
 - 城邦的首都同样由部族占领，城邦随之覆灭。收复这座城市的文明可以将它归还给城邦。
 
-**战利品**：部族每占据一座攻下的城市，蛮王自己的城市便免费获得一个军事单位，允许突破兵力上限（20个，“一方霸主”及以上难度更多）。焚毁城市和劫掠都不会带来免费单位。
+**没有免费单位**：攻下城市后，无论占据还是焚毁，部族都不会获得免费单位。劫掠同样不会带来免费单位。开启“狂暴野蛮人”时也是如此。
 
 **劫掠加快训练**：部族劫掠改良设施或商路时，蛮王自己城市正在训练的单位立即获得相当于其造价30%的进度。每回合只计第一次劫掠，每个单位只限一次，且只对单位有效。若部族已达兵力上限、城市没有训练单位，则留给下一个单位。开启“狂暴野蛮人”时为造价的100%，单位在该城下一回合即可完成。
 

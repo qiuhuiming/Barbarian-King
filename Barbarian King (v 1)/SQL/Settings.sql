@@ -95,12 +95,12 @@ UPDATE Defines SET Value = 5 WHERE Name = 'BARBARIAN_TRIBE_BURN_MAX_LEVEL';
 UPDATE Defines SET Value = 1 WHERE Name = 'BARBARIAN_TRIBE_RAGING_KEEPS_CITIES';
 -- It holds the original capital of a civilization and trains troops there as well. Combat Strength in percent against its founder meanwhile.
 UPDATE Defines SET Value = 25 WHERE Name = 'BARBARIAN_TRIBE_CAPITAL_MODIFIER';
--- Free units for each city that it takes and holds, for each that it burns, and for the first improvement or trade route that it pillages
--- in a turn. They appear in the king's own city.
-UPDATE Defines SET Value = 1 WHERE Name = 'BARBARIAN_TRIBE_CITY_UNITS';
+-- No free units: not for a city that it takes and holds, not for one that it burns, and not for the first improvement or trade route that it
+-- pillages in a turn. With a higher number so many would appear in the king's own city each time.
+UPDATE Defines SET Value = 0 WHERE Name = 'BARBARIAN_TRIBE_CITY_UNITS';
 UPDATE Defines SET Value = 0 WHERE Name = 'BARBARIAN_TRIBE_BURNED_CITY_UNITS';
 UPDATE Defines SET Value = 0 WHERE Name = 'BARBARIAN_TRIBE_PILLAGE_UNITS';
--- Instead, the first improvement or trade route that it pillages in a turn brings the unit that the king's own city is training closer by
+-- But the first improvement or trade route that it pillages in a turn brings the unit that the king's own city is training closer by
 -- this percentage of its cost (0 = never, 100 = it is ready on the city's next turn). That works once for every unit. If the city trains
 -- nobody, because the tribe has all its units, the next one gets it. The second number is for games with Raging Barbarians.
 UPDATE Defines SET Value = 30 WHERE Name = 'BARBARIAN_TRIBE_PILLAGE_TRAINING_PERCENT';

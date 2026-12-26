@@ -276,7 +276,7 @@
 			<Text>被蛮王攻下的城市</Text>
 		</Row>
 		<Row Tag="TXT_KEY_CONCEPT_BARBARIAN_KINGS_CITIES_SUMMARY">
-			<Text>部族会焚毁攻下的城市。每焚毁一座，全族永久+10%[ICON_STRENGTH]战斗力、+10最大生命值，最多5次，之后训练的单位同样享有。开启“狂暴野蛮人”时，蛮王不再焚城，而是占据城市。[NEWLINE][NEWLINE]有些城市不会被焚毁，部族会将其占据并就地练兵：[NEWLINE][ICON_BULLET]文明的原始首都。占据期间，部族对该文明+25%[ICON_STRENGTH]战斗力，并且连续出征，不再休整。[NEWLINE][ICON_BULLET]圣城。[NEWLINE][ICON_BULLET]城邦的首都。城邦随之覆灭，但收复此城的文明可以将它归还给城邦。[NEWLINE][NEWLINE]每占据一座攻下的城市，部族获得一个免费单位。焚城和劫掠都不会带来免费单位。[NEWLINE][NEWLINE]未开启“狂暴野蛮人”时，击败蛮王并不能得到部族占据的其他城市。它们仍归蛮族，直到有人将其攻下。[NEWLINE][NEWLINE]以上数值均为本模组的默认设置，可以自行修改。</Text>
+			<Text>部族会焚毁攻下的城市。每焚毁一座，全族永久+10%[ICON_STRENGTH]战斗力、+10最大生命值，最多5次，之后训练的单位同样享有。开启“狂暴野蛮人”时，蛮王不再焚城，而是占据城市。[NEWLINE][NEWLINE]有些城市不会被焚毁，部族会将其占据并就地练兵：[NEWLINE][ICON_BULLET]文明的原始首都。占据期间，部族对该文明+25%[ICON_STRENGTH]战斗力，并且连续出征，不再休整。[NEWLINE][ICON_BULLET]圣城。[NEWLINE][ICON_BULLET]城邦的首都。城邦随之覆灭，但收复此城的文明可以将它归还给城邦。[NEWLINE][NEWLINE]攻下城市后，无论占据还是焚毁，部族都不会获得免费单位。劫掠同样不会带来免费单位。[NEWLINE][NEWLINE]未开启“狂暴野蛮人”时，击败蛮王并不能得到部族占据的其他城市。它们仍归蛮族，直到有人将其攻下。[NEWLINE][NEWLINE]以上数值均为本模组的默认设置，可以自行修改。</Text>
 		</Row>
 		<Row Tag="TXT_KEY_CONCEPT_BARBARIAN_KINGS_CITIES_ADVISOR_QUESTION">
 			<Text>蛮族之王如何处置攻下的城市？</Text>
