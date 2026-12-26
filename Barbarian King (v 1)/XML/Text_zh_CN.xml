@@ -5,7 +5,7 @@
 			<Text>蛮族之王</Text>
 		</Row>
 		<Row Tag="TXT_KEY_UNIT_BARBARIAN_KING_STRATEGY">
-			<Text>蛮族之王无法训练，只能在战场上收服。[NEWLINE][NEWLINE][COLOR_UNIT_TEXT]崛起：[ENDCOLOR][NEWLINE][ICON_BULLET]从第5回合起（标准速度），若与所有文明的城市相距至少6格（极大地图为8格，城邦不计），蛮族营地可能变为由蛮王统治的城市。每位蛮王每局最多出现一次。[NEWLINE][ICON_BULLET]归降之前，他的战斗力和移动力会随蛮族科技提升，与蛮族已掌握的同类最强单位看齐。弗里提根与阿米尼乌斯可成长为坦克，海军蛮王则能驶入远洋。[NEWLINE][ICON_BULLET]他在每次战斗中获得经验，并选择晋升。[NEWLINE][NEWLINE][COLOR_NEGATIVE_TEXT]部族：[ENDCOLOR][NEWLINE][ICON_BULLET]蛮王城市训练的部队组成他的部族，随他出征。陆军攻击城市时+10%至+80%[ICON_STRENGTH]战斗力，视难度而定；攻击人类玩家的城市时最多+40%。[NEWLINE][ICON_BULLET]劫掠可推进蛮王自己城市正在训练的单位，进度增加其造价的30%，每个单位限一次。[NEWLINE][ICON_BULLET]除非开启“狂暴野蛮人”，部族会焚毁攻占的城市。每焚毁一座，全族永久+10%[ICON_STRENGTH]战斗力、+10最大生命值，最多5次。[NEWLINE][ICON_BULLET]原始首都和圣城不会被焚毁，部族会将其占领并就地练兵。占据某文明的原始首都期间，对该文明+25%[ICON_STRENGTH]战斗力。[NEWLINE][NEWLINE][COLOR_YELLOW]开启“狂暴野蛮人”时：[ENDCOLOR][NEWLINE][ICON_BULLET]部族会占据攻下的每座城市。每座带来与焚城相同的加成，但仅在占据期间有效。[NEWLINE][ICON_BULLET]劫掠会为实施劫掠的单位回复30生命值，为2格内的部族其他单位各回复5生命值，并建设部族的城市。对训练的推进由造价的30%提高到100%，每回合限一次。[NEWLINE][ICON_BULLET]收服蛮王者将接收他的所有城市。[NEWLINE][NEWLINE][COLOR_POSITIVE_TEXT]收服：[ENDCOLOR][NEWLINE][ICON_BULLET]击败蛮王或攻占他自己的城市，人与城都归你所有。他的战斗力、移动力、经验和晋升全部保留，升级后也不会失去。[NEWLINE][NEWLINE][COLOR_MAGENTA]对抗战术：[ENDCOLOR][NEWLINE][ICON_BULLET]趁早动手。部族兵力逐回合壮大，每攻下一座城市还会变得更强。[NEWLINE][ICON_BULLET]部族的伤兵会在蛮王身旁，或在部族城市之中及其相邻地格回复生命值。别让他们退回去。[NEWLINE][ICON_BULLET]蛮王出征时，他自己的城市只留少数兵力防守。攻下它，他也会随之归降。</Text>
+			<Text>蛮族之王无法训练，只能在战场上收服。[NEWLINE][NEWLINE][COLOR_UNIT_TEXT]崛起：[ENDCOLOR][NEWLINE][ICON_BULLET]从第5回合起（标准速度），蛮族营地可能变为由蛮王统治的城市。营地须与所有文明的城市相距至少6格（极大地图为8格），城邦不计。每位蛮王每局最多出现一次。[NEWLINE][ICON_BULLET]归降之前，他的战斗力和移动力会随蛮族科技提升，与蛮族已掌握的同类最强单位看齐。弗里提根与阿米尼乌斯可成长为坦克，海军蛮王则能驶入远洋。[NEWLINE][ICON_BULLET]他在每次战斗中获得经验，并选择晋升。[NEWLINE][NEWLINE][COLOR_NEGATIVE_TEXT]部族：[ENDCOLOR][NEWLINE][ICON_BULLET]蛮王城市训练的部队组成他的部族，随他出征。他们先劫掠城市周边的土地，兵力足够时便会攻城。[NEWLINE][ICON_BULLET]陆军攻击城市时，难度每高一级+10%[ICON_STRENGTH]战斗力，最高+80%；攻击人类玩家的城市时最多+40%。战船和海军蛮王没有这项加成。[NEWLINE][ICON_BULLET]劫掠可加快训练：蛮王自己城市正在训练的单位立即获得相当于其造价30%的进度，每个单位限一次。[NEWLINE][ICON_BULLET]部族会焚毁攻下的城市。每焚毁一座，全族永久+10%[ICON_STRENGTH]战斗力、+10最大生命值，最多5次。[NEWLINE][ICON_BULLET]原始首都和圣城不会被焚毁，部族会将其占据并就地练兵。占据某文明的原始首都期间，对该文明+25%[ICON_STRENGTH]战斗力。[NEWLINE][NEWLINE][COLOR_YELLOW]开启“狂暴野蛮人”时：[ENDCOLOR][NEWLINE][ICON_BULLET]部族会占据攻下的每座城市。每座带来与焚城相同的加成，但仅在占据期间有效。[NEWLINE][ICON_BULLET]劫掠还会治疗部族、建设部族的城市，训练进度也由造价的30%提高到100%。[NEWLINE][ICON_BULLET]击败蛮王者将获得他的所有城市。[NEWLINE][NEWLINE][COLOR_POSITIVE_TEXT]收服：[ENDCOLOR][NEWLINE][ICON_BULLET]击败蛮王或攻下他自己的城市，人与城都归你所有。他的战斗力、移动力、经验和晋升全部保留，升级后也不会失去。[NEWLINE][ICON_BULLET]未开启“狂暴野蛮人”时，部族占据的其他城市仍归蛮族。[NEWLINE][NEWLINE][COLOR_MAGENTA]对抗战术：[ENDCOLOR][NEWLINE][ICON_BULLET]趁早动手。部族兵力逐回合壮大，每攻下一座城市还会变得更强。[NEWLINE][ICON_BULLET]部族的伤兵会在蛮王身旁，或在部族城市之中及其相邻地格回复HP。别让他们退回去。[NEWLINE][ICON_BULLET]蛮王出征时，他自己的城市只留少数兵力防守。攻下它，他也会随之归降。[NEWLINE][NEWLINE]详见百科“游戏概念”下“遗迹和蛮族”中的“蛮族之王”。以上数值均为本模组的默认设置。</Text>
 		</Row>
 		<Row Tag="TXT_KEY_UNIT_BARBARIAN_KING_VERCINGETORIX">
 			<Text>[ICON_PIRATE] [COLOR_NEGATIVE_TEXT]维钦托利[ENDCOLOR]</Text>
@@ -161,7 +161,7 @@
 			<Text>洗劫罗马</Text>
 		</Row>
 		<Row Tag="TXT_KEY_PROMOTION_KING_GENSERIC_HELP">
-			<Text>[ICON_BULLET]+50最大生命值。[NEWLINE][ICON_BULLET]对城市造成伤害后，使其[COLOR_POSITIVE_TEXT]被围[ENDCOLOR]2回合：陷入抵抗，且无法回复生命值。再次命中则重新计时。[NEWLINE][ICON_BULLET]被围期间，己方任意单位攻占该城，5格内原城主的所有军事单位受到30点固定伤害，可致死。</Text>
+			<Text>[ICON_BULLET]+50最大生命值。[NEWLINE][ICON_BULLET]对城市造成伤害后，使其[COLOR_POSITIVE_TEXT]被围[ENDCOLOR]2回合：陷入抵抗，且无法回复HP。再次命中则重新计时。[NEWLINE][ICON_BULLET]被围期间，己方任意单位攻下该城，5格内原城主的所有军事单位受到30点固定伤害，可致死。</Text>
 		</Row>
 		<Row Tag="TXT_KEY_PROMOTION_KING_MODU">
 			<Text>鸣镝</Text>
@@ -185,7 +185,7 @@
 			<Text>维京</Text>
 		</Row>
 		<Row Tag="TXT_KEY_NOTIFICATION_BARBARIAN_KING">
-			<Text>{1_King:textkey}统一蛮族各部，在{2_City:textkey}称王！他的部族很快就会杀向周边的城市。击败他或攻占他的城市，人与城都归你所有。</Text>
+			<Text>{1_King:textkey}统一蛮族各部，在{2_City:textkey}称王！他的部族很快就会杀向周边的城市。击败他或攻下他的城市，人与城都归你所有。</Text>
 		</Row>
 		<Row Tag="TXT_KEY_NOTIFICATION_SUMMARY_BARBARIAN_KING">
 			<Text>蛮族之王崛起！</Text>
@@ -212,22 +212,22 @@
 			<Text>蛮族之王杀向你的盟友！</Text>
 		</Row>
 		<Row Tag="TXT_KEY_NOTIFICATION_BARBARIAN_CITY_BURNED">
-			<Text>{1_King:textkey}一把大火，将{2_City:textkey}化为焦土！每焚毁一座城市，他的部族永久+10%[ICON_STRENGTH]战斗力、+10最大生命值，最多5次。</Text>
+			<Text>{1_King:textkey}一把大火，将{2_City:textkey}化为焦土！焚城会让他的部族永久变强。</Text>
 		</Row>
 		<Row Tag="TXT_KEY_NOTIFICATION_SUMMARY_BARBARIAN_CITY_BURNED">
 			<Text>蛮族焚毁了一座城市！</Text>
 		</Row>
 		<Row Tag="TXT_KEY_NOTIFICATION_BARBARIAN_CITY_HELD">
-			<Text>{1_King:textkey}占领了{2_City:textkey}，并在城中练兵！若此城是某文明的原始首都，在它被夺回之前，他的部族对该文明+25%[ICON_STRENGTH]战斗力。</Text>
+			<Text>{1_King:textkey}攻下了{2_City:textkey}，并在城中练兵！若此城是某文明的原始首都，在它被夺回之前，他的部族对该文明的[ICON_STRENGTH]战斗力更高。</Text>
 		</Row>
 		<Row Tag="TXT_KEY_NOTIFICATION_BARBARIAN_CITY_KEPT">
-			<Text>{1_King:textkey}占领了{2_City:textkey}，并在城中练兵！每占据一座攻下的城市，他的部族+10%[ICON_STRENGTH]战斗力、+10最大生命值，最多计5座，失去城市则失去加成。击败他的人将接收所有这些城市。</Text>
+			<Text>{1_King:textkey}攻下了{2_City:textkey}，并在城中练兵！他占据的城市会让部族变强。击败他的人将获得所有这些城市。</Text>
 		</Row>
 		<Row Tag="TXT_KEY_NOTIFICATION_SUMMARY_BARBARIAN_CITY_HELD">
-			<Text>蛮族占领了一座城市！</Text>
+			<Text>蛮族攻下了一座城市！</Text>
 		</Row>
 		<Row Tag="TXT_KEY_NOTIFICATION_BARBARIAN_CITY_STATE_HELD">
-			<Text>{1_King:textkey}占领了{2_City:textkey}，并在城中练兵！收复此城的文明可以将它归还给原来的城邦。</Text>
+			<Text>{1_King:textkey}攻下了{2_City:textkey}，并在城中练兵！收复此城的文明可以将它归还给原来的城邦。</Text>
 		</Row>
 		<Row Tag="TXT_KEY_NOTIFICATION_BARBARIAN_KING_SURRENDERED">
 			<Text>{1_King:textkey}兵败归降，向你宣誓效忠！他从此为你而战，他的城市{2_City:textkey}也归你所有。</Text>
@@ -236,17 +236,72 @@
 			<Text>{1_King:textkey}失去了自己的城市，向你宣誓效忠！他从此为你而战。</Text>
 		</Row>
 		<Row Tag="TXT_KEY_NOTIFICATION_BARBARIAN_EMPIRE_SURRENDERED">
-			<Text>{1_King:textkey}兵败归降，向你宣誓效忠！他从此为你而战，他的整个帝国也归你所有：{2_City:textkey}，以及他攻占的另外{3_Num}座城市。</Text>
+			<Text>{1_King:textkey}兵败归降，向你宣誓效忠！他从此为你而战，他的整个帝国也归你所有：{2_City:textkey}，以及他占据的另外{3_Num}座城市。</Text>
 		</Row>
 		<Row Tag="TXT_KEY_NOTIFICATION_BARBARIAN_EMPIRE_CAPTURED">
-			<Text>{1_King:textkey}失去了自己的城市，向你宣誓效忠！他从此为你而战，他攻占的其余{2_Num}座城市也归你所有。</Text>
+			<Text>{1_King:textkey}失去了自己的城市，向你宣誓效忠！他从此为你而战，他占据的其余{2_Num}座城市也归你所有。</Text>
 		</Row>
 		<Row Tag="TXT_KEY_NOTIFICATION_SUMMARY_BARBARIAN_KING_CAPTURED">
 			<Text>蛮族之王归降！</Text>
 		</Row>
+		<!-- Civilopedia: Game Concepts, Ruins and Barbarians. Each article has a title, its text and the question for the advisors -->
+		<Row Tag="TXT_KEY_CONCEPT_BARBARIAN_KINGS_DESCRIPTION">
+			<Text>蛮族之王</Text>
+		</Row>
+		<Row Tag="TXT_KEY_CONCEPT_BARBARIAN_KINGS_SUMMARY">
+			<Text>蛮族之王（简称蛮王）统一周边的蛮族部落，占城称王，练兵征战，文明与城邦都是他的目标。营地的蛮族攻破城市，只会抢走金钱；蛮王的部队则会真正攻下城市。[NEWLINE][NEWLINE]共有八位蛮王，每位每局最多出现一次，各有特色晋升：[NEWLINE][ICON_BULLET][COLOR_NEGATIVE_TEXT]维钦托利[ENDCOLOR]：身边的敌人越多，自身越强。[NEWLINE][ICON_BULLET][COLOR_NEGATIVE_TEXT]弗里提根[ENDCOLOR]：来去如风，每回合可攻击两次，沿途劫掠。[NEWLINE][ICON_BULLET][COLOR_NEGATIVE_TEXT]狄奥多里克大帝[ENDCOLOR]：每击败一类单位，便学会一种战术。[NEWLINE][ICON_BULLET][COLOR_NEGATIVE_TEXT]阿米尼乌斯[ENDCOLOR]：隐身于森林和丛林，伺机伏击。[NEWLINE][ICON_BULLET][COLOR_NEGATIVE_TEXT]罗洛[ENDCOLOR]（海军）：一次劫掠城市的多处改良设施。[NEWLINE][ICON_BULLET][COLOR_NEGATIVE_TEXT]阿尔弗雷德大帝[ENDCOLOR]：可远程攻击，并能修建堡寨，即带有守军的军事要塞。[NEWLINE][ICON_BULLET][COLOR_NEGATIVE_TEXT]盖萨里克[ENDCOLOR]（海军）：围困城市，使其无法回复HP。[NEWLINE][ICON_BULLET][COLOR_NEGATIVE_TEXT]冒顿单于[ENDCOLOR]：纵马驰骋，边走边射。[NEWLINE][NEWLINE]每位蛮王在“单位”分类的“远古时代”中都有自己的条目。[NEWLINE][NEWLINE]击败蛮王，人与城都归你所有。开启“没有野蛮人”选项后，蛮王不会出现。</Text>
+		</Row>
+		<Row Tag="TXT_KEY_CONCEPT_BARBARIAN_KINGS_ADVISOR_QUESTION">
+			<Text>什么是蛮族之王？</Text>
+		</Row>
+		<Row Tag="TXT_KEY_CONCEPT_BARBARIAN_KINGS_RISE_DESCRIPTION">
+			<Text>蛮王的崛起</Text>
+		</Row>
+		<Row Tag="TXT_KEY_CONCEPT_BARBARIAN_KINGS_RISE_SUMMARY">
+			<Text>从第5回合起，每个蛮族营地每回合都有小概率变为蛮王的城市。起始回合与概率以标准速度为准，随游戏速度变化。[NEWLINE][NEWLINE][COLOR_UNIT_TEXT]崛起之地：[ENDCOLOR][NEWLINE][ICON_BULLET]与所有文明的城市相距至少6格，极大地图为8格。城邦不计；蛮王崛起后再有人在近处建城，也不受影响。[NEWLINE][ICON_BULLET]附近须有他能够到达的文明或城邦。[NEWLINE][ICON_BULLET]海军蛮王只在海边崛起。[NEWLINE][NEWLINE][COLOR_UNIT_TEXT]成长：[ENDCOLOR][NEWLINE][ICON_BULLET]归降之前，他的战斗力和移动力会随蛮族科技提升，与蛮族已掌握的同类最强单位看齐。[NEWLINE][ICON_BULLET]他在每次战斗中获得经验，提升等级并选择晋升。其他蛮族不会获得经验。[NEWLINE][ICON_BULLET]蛮族拥有远洋战船后，海军蛮王也能驶入远洋。[NEWLINE][NEWLINE]蛮王的城市自带城墙、军营和军械所。蛮王崛起时，所有探索过该地的玩家都会收到消息。[NEWLINE][NEWLINE]蛮族营地只会出现在各文明视野之外。守住周边视野，尽早清除营地，蛮王便无从崛起。[NEWLINE][NEWLINE]以上数值均为本模组的默认设置，可以自行修改。</Text>
+		</Row>
+		<Row Tag="TXT_KEY_CONCEPT_BARBARIAN_KINGS_RISE_ADVISOR_QUESTION">
+			<Text>蛮族之王何时何地出现？</Text>
+		</Row>
+		<Row Tag="TXT_KEY_CONCEPT_BARBARIAN_KINGS_TRIBE_DESCRIPTION">
+			<Text>蛮王的部族</Text>
+		</Row>
+		<Row Tag="TXT_KEY_CONCEPT_BARBARIAN_KINGS_TRIBE_SUMMARY">
+			<Text>蛮王城市训练的部队组成他的部族，只听他号令。营地的蛮族不属于部族。[NEWLINE][NEWLINE][COLOR_UNIT_TEXT]练兵：[ENDCOLOR][NEWLINE][ICON_BULLET]蛮王的城市只训练军事单位，速度为正常的两倍，此后每进入一个新时代还会更快。[NEWLINE][ICON_BULLET]兵力达到20个单位时停止训练。在最高的三档难度下，部族规模更大。[NEWLINE][ICON_BULLET]部族劫掠改良设施或商路时，蛮王自己城市正在训练的单位立即获得相当于其造价30%的进度，每个单位限一次。[NEWLINE][NEWLINE][COLOR_UNIT_TEXT]征战：[ENDCOLOR][NEWLINE][ICON_BULLET]除守军外有5个单位时，蛮王会率众劫掠城市周边的土地。[NEWLINE][ICON_BULLET]达到8个单位时，他会进攻短期内能拿下的城市，得手后再扑向下一座。与文明相比，他更偏爱城邦。[NEWLINE][ICON_BULLET]他自己的城市始终留守两个单位。[NEWLINE][ICON_BULLET]海军蛮王主要训练战船，攻打沿海城市。[NEWLINE][ICON_BULLET]部族向你的城市或你的盟友城邦进发时，你会收到警告。[NEWLINE][NEWLINE][COLOR_UNIT_TEXT]攻城：[ENDCOLOR][NEWLINE][ICON_BULLET]部族的陆军和陆上蛮王攻击城市时，难度每高一级+10%[ICON_STRENGTH]战斗力：最低难度+10%，最高难度+80%。[NEWLINE][ICON_BULLET]攻击人类玩家的城市时，加成最多+40%。[NEWLINE][ICON_BULLET]战船和海军蛮王没有这项加成。[NEWLINE][NEWLINE][COLOR_UNIT_TEXT]疗伤：[ENDCOLOR][NEWLINE][ICON_BULLET]部族单位在蛮王身旁，或在部族城市之中及其相邻地格，每回合回复10HP，在其他地方不会自行回复。蛮王本人在任何地方都能回复。[NEWLINE][NEWLINE]以上数值均为本模组的默认设置，可以自行修改。</Text>
+		</Row>
+		<Row Tag="TXT_KEY_CONCEPT_BARBARIAN_KINGS_TRIBE_ADVISOR_QUESTION">
+			<Text>蛮族之王如何进攻？</Text>
+		</Row>
+		<Row Tag="TXT_KEY_CONCEPT_BARBARIAN_KINGS_CITIES_DESCRIPTION">
+			<Text>被蛮王攻下的城市</Text>
+		</Row>
+		<Row Tag="TXT_KEY_CONCEPT_BARBARIAN_KINGS_CITIES_SUMMARY">
+			<Text>部族会焚毁攻下的城市。每焚毁一座，全族永久+10%[ICON_STRENGTH]战斗力、+10最大生命值，最多5次，之后训练的单位同样享有。开启“狂暴野蛮人”时，蛮王不再焚城，而是占据城市。[NEWLINE][NEWLINE]有些城市不会被焚毁，部族会将其占据并就地练兵：[NEWLINE][ICON_BULLET]文明的原始首都。占据期间，部族对该文明+25%[ICON_STRENGTH]战斗力，并且连续出征，不再休整。[NEWLINE][ICON_BULLET]圣城。[NEWLINE][ICON_BULLET]城邦的首都。城邦随之覆灭，但收复此城的文明可以将它归还给城邦。[NEWLINE][NEWLINE]每占据一座攻下的城市，部族获得一个免费单位。焚城和劫掠都不会带来免费单位。[NEWLINE][NEWLINE]未开启“狂暴野蛮人”时，击败蛮王并不能得到部族占据的其他城市。它们仍归蛮族，直到有人将其攻下。[NEWLINE][NEWLINE]以上数值均为本模组的默认设置，可以自行修改。</Text>
+		</Row>
+		<Row Tag="TXT_KEY_CONCEPT_BARBARIAN_KINGS_CITIES_ADVISOR_QUESTION">
+			<Text>蛮族之王如何处置攻下的城市？</Text>
+		</Row>
+		<Row Tag="TXT_KEY_CONCEPT_BARBARIAN_KINGS_RAGING_DESCRIPTION">
+			<Text>蛮王与狂暴野蛮人</Text>
+		</Row>
+		<Row Tag="TXT_KEY_CONCEPT_BARBARIAN_KINGS_RAGING_SUMMARY">
+			<Text>开启游戏选项“狂暴野蛮人”后，蛮族营地会更早、更快地出兵，蛮王则会建立自己的帝国。[NEWLINE][NEWLINE][COLOR_UNIT_TEXT]蛮王的帝国：[ENDCOLOR][NEWLINE][ICON_BULLET]他不再焚城，而是占据攻下的每座城市，并就地练兵。所有城市共用同一兵力上限。[NEWLINE][ICON_BULLET]每占据一座城市，部族+10%[ICON_STRENGTH]战斗力、+10最大生命值，最多计5座。他自己的城市不计入。失去城市，也就失去相应的加成。[NEWLINE][ICON_BULLET]击败蛮王或攻下他自己的城市，即可获得他的所有城市。[NEWLINE][NEWLINE][COLOR_UNIT_TEXT]以战养战：[ENDCOLOR][NEWLINE][ICON_BULLET]劫掠改良设施或商路的单位回复30HP，2格内的部族其他单位各回复5HP。[NEWLINE][ICON_BULLET]每回合一次，蛮王的一座城市会获得一处改良设施或一个新地块，以及一座[ICON_FOOD]食物或[ICON_PRODUCTION]产能建筑。[NEWLINE][ICON_BULLET]蛮王自己城市正在训练的单位获得的进度由造价的30%提高到100%，下一回合即可完成。每个单位仍限一次。[NEWLINE][NEWLINE]与原版游戏不同，该选项不会提高你的单位对蛮族的[ICON_STRENGTH]战斗力。[NEWLINE][NEWLINE]以上数值均为本模组的默认设置，可以自行修改。</Text>
+		</Row>
+		<Row Tag="TXT_KEY_CONCEPT_BARBARIAN_KINGS_RAGING_ADVISOR_QUESTION">
+			<Text>“狂暴野蛮人”会给蛮族之王带来什么变化？</Text>
+		</Row>
+		<Row Tag="TXT_KEY_CONCEPT_BARBARIAN_KINGS_DEFEATING_DESCRIPTION">
+			<Text>对抗与收服蛮王</Text>
+		</Row>
+		<Row Tag="TXT_KEY_CONCEPT_BARBARIAN_KINGS_DEFEATING_SUMMARY">
+			<Text>[COLOR_UNIT_TEXT]如何抵御：[ENDCOLOR][NEWLINE][ICON_BULLET]尽早清除附近的蛮族营地，不给蛮王崛起的机会。[NEWLINE][ICON_BULLET]开局便要养兵。只靠城墙挡不住部族。[NEWLINE][ICON_BULLET]保护改良设施和商路。部族每次劫掠，都可能让下一支部队更快到来。[NEWLINE][ICON_BULLET]攻城之前，部族会在离城数格处会合。趁此机会用远程单位打击他们。[NEWLINE][ICON_BULLET]别让伤兵退回蛮王身旁或部族的城市。[NEWLINE][ICON_BULLET]蛮王亲自上阵，HP降至一半才会后撤，此时正是击败他的良机。[NEWLINE][ICON_BULLET]蛮王出征时，他自己的城市只留少数兵力防守。攻下它，战争便告结束。[NEWLINE][ICON_BULLET]AI文明也会围攻他的城市。谁先击败蛮王，谁才能收服他。[NEWLINE][NEWLINE][COLOR_POSITIVE_TEXT]收服蛮王：[ENDCOLOR][NEWLINE][ICON_BULLET]在战斗中击败蛮王，或攻下他自己的城市，人与城都归你所有。开启“狂暴野蛮人”时，他占据的其他城市也归你所有。这些城市按征服处理，会陷入抵抗并增加[ICON_HAPPINESS_4]不满。[NEWLINE][ICON_BULLET]他归降时HP为一半，你的下一回合即可行动。战斗力、移动力、等级、经验和晋升全部保留。[NEWLINE][ICON_BULLET]升级时基础[ICON_STRENGTH]战斗力和移动力不会降低，也不会因缺少[ICON_GOLD]金钱而被解散。[NEWLINE][ICON_BULLET]他的部族随之瓦解，残部变为普通蛮族。[NEWLINE][NEWLINE]只有文明能收服蛮王。若他败于城邦之手，便会就此消失，他的城市仍归蛮族。</Text>
+		</Row>
+		<Row Tag="TXT_KEY_CONCEPT_BARBARIAN_KINGS_DEFEATING_ADVISOR_QUESTION">
+			<Text>如何抵御蛮族之王？击败他有什么好处？</Text>
+		</Row>
 		<!-- The game's own help text of the option Raging Barbarians -->
 		<Replace Tag="TXT_KEY_GAME_OPTION_RAGING_BARBARIANS_HELP">
-			<Text>蛮族营地会更早、更快地出兵。蛮王会占据攻下的城市，击败蛮王者将接收他的整个帝国。劫掠会治疗实施劫掠的单位，附近的部族单位也会少量回复，并建设蛮王的城市。</Text>
+			<Text>蛮族营地会更早、更快地出兵。蛮王不再焚毁攻下的城市，而是将其占据；击败蛮王者将获得他的所有城市。劫掠会治疗蛮王的部队、建设他的城市，并进一步加快训练。</Text>
 		</Replace>
 	</Language_zh_CN>
 </GameData>

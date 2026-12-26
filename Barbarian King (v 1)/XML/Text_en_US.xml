@@ -5,7 +5,7 @@
 			<Text>Barbarian King</Text>
 		</Row>
 		<Row Tag="TXT_KEY_UNIT_BARBARIAN_KING_STRATEGY">
-			<Text>No city can train a Barbarian King. You have to beat him first.[NEWLINE][NEWLINE][COLOR_UNIT_TEXT]His Rise:[ENDCOLOR][NEWLINE][ICON_BULLET]From turn 5 on (Standard speed), a Barbarian Encampment can turn into a city ruled by a King, if it is at least 6 tiles (on Huge maps 8) away from every city of a civilization. City-States do not count. Each King appears at most once per game.[NEWLINE][ICON_BULLET]As long as he is wild, he becomes as strong and as fast as the best units of his kind that the Barbarians know. Fritigern and Arminius become tanks, and Kings at sea reach the ocean.[NEWLINE][ICON_BULLET]He gains experience in every fight and chooses promotions.[NEWLINE][NEWLINE][COLOR_NEGATIVE_TEXT]His Tribe:[ENDCOLOR][NEWLINE][ICON_BULLET]The troops trained in his city follow him to war. Depending on the difficulty level, their land units have +10% to +80% [ICON_STRENGTH] Combat Strength when attacking cities, but at most +40% against those of human players.[NEWLINE][ICON_BULLET]Pillaging speeds up the unit that his own city is training by 30% of its cost, once for each unit.[NEWLINE][ICON_BULLET]They burn the cities they take, except with Raging Barbarians. Each city burned gives the whole tribe +10% [ICON_STRENGTH] Combat Strength and +10 Max. HP for good, up to 5 times.[NEWLINE][ICON_BULLET]Original capitals and Holy Cities never burn. The tribe holds them and trains troops there. Holding an original capital gives it +25% [ICON_STRENGTH] Combat Strength against the civilization that founded it.[NEWLINE][NEWLINE][COLOR_YELLOW]With Raging Barbarians:[ENDCOLOR][NEWLINE][ICON_BULLET]The tribe holds every city it takes. Each one gives the bonus of a burned city, but only while it is held.[NEWLINE][ICON_BULLET]Plunder heals the unit that pillages by 30 HP and each other unit of the tribe within 2 tiles by 5 HP, and it builds up the tribe's cities. Once per turn it brings the unit in training 100% of its cost instead of 30%.[NEWLINE][ICON_BULLET]Whoever wins the King gets all his cities.[NEWLINE][NEWLINE][COLOR_POSITIVE_TEXT]Your Prize:[ENDCOLOR][NEWLINE][ICON_BULLET]Defeat him or take his own city, and both are yours. He keeps his strength, Movement, experience and promotions, even when upgraded.[NEWLINE][NEWLINE][COLOR_MAGENTA]Counter Tactics:[ENDCOLOR][NEWLINE][ICON_BULLET]Strike early. His tribe grows from turn to turn, and with every city it takes.[NEWLINE][ICON_BULLET]His wounded heal next to him and in or next to the tribe's cities. Kill them before they get back there.[NEWLINE][ICON_BULLET]When he marches out, only a few troops guard his own city. Take it, and he is yours as well.</Text>
+			<Text>No city can train a Barbarian King. You have to beat him first.[NEWLINE][NEWLINE][COLOR_UNIT_TEXT]His Rise:[ENDCOLOR][NEWLINE][ICON_BULLET]From turn 5 on (Standard speed), a Barbarian Encampment can turn into a city ruled by a King. It has to be at least 6 tiles (on Huge maps 8) away from every city of a civilization. City-States do not count. Each King appears at most once per game.[NEWLINE][ICON_BULLET]As long as he is wild, he becomes as strong and as fast as the best units of his kind that the Barbarians know. Fritigern and Arminius become tanks, and Kings at sea reach the ocean.[NEWLINE][ICON_BULLET]He gains experience in every fight and chooses promotions.[NEWLINE][NEWLINE][COLOR_NEGATIVE_TEXT]His Tribe:[ENDCOLOR][NEWLINE][ICON_BULLET]The troops trained in his city follow him to war. They pillage the land around cities, and once they are enough, they take the cities.[NEWLINE][ICON_BULLET]Its land units have +10% [ICON_STRENGTH] Combat Strength when attacking cities for each difficulty level, up to +80%, but at most +40% against the cities of human players. Ships and Kings at sea do not have this bonus.[NEWLINE][ICON_BULLET]Pillaging speeds up the unit that his own city is training by 30% of its cost, once for each unit.[NEWLINE][ICON_BULLET]The tribe burns the cities it takes. Each one gives all its units +10% [ICON_STRENGTH] Combat Strength and +10 Max. HP for good, up to 5 times.[NEWLINE][ICON_BULLET]Original capitals and Holy Cities never burn. The tribe holds them and trains troops there. Holding an original capital gives it +25% [ICON_STRENGTH] Combat Strength against the civilization that founded it.[NEWLINE][NEWLINE][COLOR_YELLOW]With Raging Barbarians:[ENDCOLOR][NEWLINE][ICON_BULLET]The tribe holds every city it takes. Each one gives the bonus of a burned city, but only while it is held.[NEWLINE][ICON_BULLET]Pillaging also heals the tribe and builds up its cities. It speeds up training by 100% of the cost instead of 30%.[NEWLINE][ICON_BULLET]Whoever defeats the King gets all his cities.[NEWLINE][NEWLINE][COLOR_POSITIVE_TEXT]Your Prize:[ENDCOLOR][NEWLINE][ICON_BULLET]Defeat him or take his own city, and both are yours. He keeps his strength, Movement, experience and promotions, even when upgraded.[NEWLINE][ICON_BULLET]Without Raging Barbarians, any other city that his tribe holds stays with the Barbarians.[NEWLINE][NEWLINE][COLOR_MAGENTA]Counter Tactics:[ENDCOLOR][NEWLINE][ICON_BULLET]Strike early. His tribe grows from turn to turn, and with every city it takes.[NEWLINE][ICON_BULLET]His wounded heal next to him and in or next to the tribe's cities. Kill them before they get back there.[NEWLINE][ICON_BULLET]When he marches out, only a few troops guard his own city. Take it, and he is yours as well.[NEWLINE][NEWLINE]More under Game Concepts, Ruins and Barbarians: Barbarian Kings. All numbers are the defaults of this mod.</Text>
 		</Row>
 		<Row Tag="TXT_KEY_UNIT_BARBARIAN_KING_VERCINGETORIX">
 			<Text>[ICON_PIRATE] [COLOR_NEGATIVE_TEXT]Vercingetorix[ENDCOLOR]</Text>
@@ -200,7 +200,7 @@
 			<Text>{1_King:textkey} is marching on {2_City:textkey} with his tribe! If the city falls, they will burn it. Only an original capital or a Holy City is spared, and held. Then they will march on the next one.</Text>
 		</Row>
 		<Row Tag="TXT_KEY_NOTIFICATION_BARBARIAN_INVASION_KEEP">
-			<Text>{1_King:textkey} is marching on {2_City:textkey} with his tribe! If the city falls, they will keep it and train troops there. Then they will march on the next one.</Text>
+			<Text>{1_King:textkey} is marching on {2_City:textkey} with his tribe! If the city falls, they will hold it and train troops there. Then they will march on the next one.</Text>
 		</Row>
 		<Row Tag="TXT_KEY_NOTIFICATION_SUMMARY_BARBARIAN_INVASION">
 			<Text>A Barbarian King is marching on your city!</Text>
@@ -212,19 +212,19 @@
 			<Text>A Barbarian King is marching on your ally!</Text>
 		</Row>
 		<Row Tag="TXT_KEY_NOTIFICATION_BARBARIAN_CITY_BURNED">
-			<Text>{1_King:textkey} has burned {2_City:textkey} to the ground! Each city burned gives his tribe +10% [ICON_STRENGTH] Combat Strength and +10 Max. HP for good, up to 5 times.</Text>
+			<Text>{1_King:textkey} has burned {2_City:textkey} to the ground! Burned cities make his tribe stronger for good.</Text>
 		</Row>
 		<Row Tag="TXT_KEY_NOTIFICATION_SUMMARY_BARBARIAN_CITY_BURNED">
 			<Text>Barbarians have burned a city!</Text>
 		</Row>
 		<Row Tag="TXT_KEY_NOTIFICATION_BARBARIAN_CITY_HELD">
-			<Text>{1_King:textkey} has taken {2_City:textkey} and trains his troops there! If this is the original capital of a civilization, his tribe has +25% [ICON_STRENGTH] Combat Strength against that civilization until the city is taken from him.</Text>
+			<Text>{1_King:textkey} has taken {2_City:textkey} and trains his troops there! If this is the original capital of a civilization, his tribe has more [ICON_STRENGTH] Combat Strength against that civilization until the city is taken from him.</Text>
 		</Row>
 		<Row Tag="TXT_KEY_NOTIFICATION_BARBARIAN_CITY_KEPT">
-			<Text>{1_King:textkey} has taken {2_City:textkey} and trains his troops there! Each captured city gives his tribe +10% [ICON_STRENGTH] Combat Strength and +10 Max. HP while he holds it, up to 5 times. Whoever defeats him gets them all.</Text>
+			<Text>{1_King:textkey} has taken {2_City:textkey} and trains his troops there! The cities that he holds make his tribe stronger. Whoever defeats him gets them all.</Text>
 		</Row>
 		<Row Tag="TXT_KEY_NOTIFICATION_SUMMARY_BARBARIAN_CITY_HELD">
-			<Text>Barbarians have occupied a city!</Text>
+			<Text>Barbarians have taken a city!</Text>
 		</Row>
 		<Row Tag="TXT_KEY_NOTIFICATION_BARBARIAN_CITY_STATE_HELD">
 			<Text>{1_King:textkey} has taken {2_City:textkey} and trains his troops there! Whoever frees the city can give it back to the City-State that founded it.</Text>
@@ -244,9 +244,64 @@
 		<Row Tag="TXT_KEY_NOTIFICATION_SUMMARY_BARBARIAN_KING_CAPTURED">
 			<Text>A Barbarian King has joined you!</Text>
 		</Row>
+		<!-- Civilopedia: Game Concepts, Ruins and Barbarians. Each article has a title, its text and the question for the advisors -->
+		<Row Tag="TXT_KEY_CONCEPT_BARBARIAN_KINGS_DESCRIPTION">
+			<Text>Barbarian Kings</Text>
+		</Row>
+		<Row Tag="TXT_KEY_CONCEPT_BARBARIAN_KINGS_SUMMARY">
+			<Text>A Barbarian King unites the tribes around him. He rules a city, trains an army there and leads it against civilizations and City-States. Barbarians from Encampments only steal Gold when they defeat a city. The troops of a King take it.[NEWLINE][NEWLINE]There are eight Kings. Each one appears at most once per game and has an ability of his own:[NEWLINE][ICON_BULLET][COLOR_NEGATIVE_TEXT]Vercingetorix[ENDCOLOR]: grows stronger with every enemy unit near him.[NEWLINE][ICON_BULLET][COLOR_NEGATIVE_TEXT]Fritigern[ENDCOLOR]: rides fast, attacks twice per turn and pillages on the way.[NEWLINE][ICON_BULLET][COLOR_NEGATIVE_TEXT]Theodoric the Great[ENDCOLOR]: learns a tactic from each kind of unit he defeats.[NEWLINE][ICON_BULLET][COLOR_NEGATIVE_TEXT]Arminius[ENDCOLOR]: is invisible in Forest and Jungle and strikes from there.[NEWLINE][ICON_BULLET][COLOR_NEGATIVE_TEXT]Rollo[ENDCOLOR], at sea: pillages several improvements of a city at once.[NEWLINE][ICON_BULLET][COLOR_NEGATIVE_TEXT]Alfred the Great[ENDCOLOR]: makes ranged attacks and builds Burhs, Citadels with a garrison of their own.[NEWLINE][ICON_BULLET][COLOR_NEGATIVE_TEXT]Genseric[ENDCOLOR], at sea: besieges cities, so that they cannot heal.[NEWLINE][ICON_BULLET][COLOR_NEGATIVE_TEXT]Modu Chanyu[ENDCOLOR]: shoots at enemies while he rides past them.[NEWLINE][NEWLINE]Each of them has a page of his own under Units, in the Ancient Era.[NEWLINE][NEWLINE]Defeat a King, and he and his city are yours. With the game option No Barbarians, no Kings appear.</Text>
+		</Row>
+		<Row Tag="TXT_KEY_CONCEPT_BARBARIAN_KINGS_ADVISOR_QUESTION">
+			<Text>What is a Barbarian King?</Text>
+		</Row>
+		<Row Tag="TXT_KEY_CONCEPT_BARBARIAN_KINGS_RISE_DESCRIPTION">
+			<Text>The Rise of a King</Text>
+		</Row>
+		<Row Tag="TXT_KEY_CONCEPT_BARBARIAN_KINGS_RISE_SUMMARY">
+			<Text>From turn 5 on, every Barbarian Encampment has a small chance each turn to turn into the city of a King. The turn and the chance are for Standard speed and change with the game speed.[NEWLINE][NEWLINE][COLOR_UNIT_TEXT]Where he rises:[ENDCOLOR][NEWLINE][ICON_BULLET]At least 6 tiles away from every city of a civilization, or 8 tiles on Huge maps. City-States do not count, and it does not matter if somebody settles closer to him later.[NEWLINE][ICON_BULLET]Only where he can reach a civilization or a City-State.[NEWLINE][ICON_BULLET]Kings at sea only rise on the coast.[NEWLINE][NEWLINE][COLOR_UNIT_TEXT]How he grows:[ENDCOLOR][NEWLINE][ICON_BULLET]As long as he is wild, he becomes as strong and as fast as the best units of his kind that the Barbarians know.[NEWLINE][ICON_BULLET]He gains experience in every fight, gains levels and chooses promotions. No other Barbarians do.[NEWLINE][ICON_BULLET]Kings at sea can enter the ocean as soon as the Barbarians have ships that can.[NEWLINE][NEWLINE]His city starts with Walls, Barracks and an Armory. Everyone who has explored the place is told when a King rises.[NEWLINE][NEWLINE]Encampments only appear where no civilization can see. Keep the land around you in sight and destroy Encampments early, and no King can rise there.[NEWLINE][NEWLINE]All numbers are the defaults of this mod and can be changed in its settings.</Text>
+		</Row>
+		<Row Tag="TXT_KEY_CONCEPT_BARBARIAN_KINGS_RISE_ADVISOR_QUESTION">
+			<Text>When and where do Barbarian Kings appear?</Text>
+		</Row>
+		<Row Tag="TXT_KEY_CONCEPT_BARBARIAN_KINGS_TRIBE_DESCRIPTION">
+			<Text>A King's Tribe</Text>
+		</Row>
+		<Row Tag="TXT_KEY_CONCEPT_BARBARIAN_KINGS_TRIBE_SUMMARY">
+			<Text>The troops that a King's city trains are his tribe. They follow him alone, and Barbarians from Encampments have no part in it.[NEWLINE][NEWLINE][COLOR_UNIT_TEXT]Training:[ENDCOLOR][NEWLINE][ICON_BULLET]His city trains nothing but military units, twice as fast as normal, and faster still in every later era.[NEWLINE][ICON_BULLET]It stops at 20 units. On the three highest difficulty levels a tribe can be larger.[NEWLINE][ICON_BULLET]When the tribe pillages an improvement or a trade route, the unit that his own city is training gets 30% of its cost at once. That works once for each unit.[NEWLINE][NEWLINE][COLOR_UNIT_TEXT]War:[ENDCOLOR][NEWLINE][ICON_BULLET]With 5 units besides the guards, the King leads a raid and pillages the land around a city.[NEWLINE][ICON_BULLET]With 8, he marches on a city that they can take soon, and then on the next one. City-States attract him more than civilizations.[NEWLINE][ICON_BULLET]Two units always stay to guard his own city.[NEWLINE][ICON_BULLET]Kings at sea train mostly ships and attack cities on the coast.[NEWLINE][ICON_BULLET]You are warned when a tribe sets out for one of your cities or for a City-State allied with you.[NEWLINE][NEWLINE][COLOR_UNIT_TEXT]Attacking cities:[ENDCOLOR][NEWLINE][ICON_BULLET]Land units of the tribe and Kings on land have +10% [ICON_STRENGTH] Combat Strength for each difficulty level: +10% on the lowest, +80% on the highest.[NEWLINE][ICON_BULLET]Against the cities of human players they never have more than +40%.[NEWLINE][ICON_BULLET]Ships and Kings at sea do not have this bonus.[NEWLINE][NEWLINE][COLOR_UNIT_TEXT]Healing:[ENDCOLOR][NEWLINE][ICON_BULLET]The tribe heals 10 HP per turn next to its King and in or next to its cities, and nowhere else on its own. The King himself heals everywhere.[NEWLINE][NEWLINE]All numbers are the defaults of this mod and can be changed in its settings.</Text>
+		</Row>
+		<Row Tag="TXT_KEY_CONCEPT_BARBARIAN_KINGS_TRIBE_ADVISOR_QUESTION">
+			<Text>How do Barbarian Kings attack?</Text>
+		</Row>
+		<Row Tag="TXT_KEY_CONCEPT_BARBARIAN_KINGS_CITIES_DESCRIPTION">
+			<Text>Cities Taken by a King</Text>
+		</Row>
+		<Row Tag="TXT_KEY_CONCEPT_BARBARIAN_KINGS_CITIES_SUMMARY">
+			<Text>A tribe burns the cities it takes. Each one gives all its units +10% [ICON_STRENGTH] Combat Strength and +10 Max. HP for good, up to 5 times. Units that are trained later have the bonus, too. With Raging Barbarians a King holds his cities instead.[NEWLINE][NEWLINE]Some cities never burn. The tribe holds them and trains troops there:[NEWLINE][ICON_BULLET]Original capitals of civilizations. While the tribe holds one, it has +25% [ICON_STRENGTH] Combat Strength against the civilization that founded it, and goes from one campaign to the next without rest.[NEWLINE][ICON_BULLET]Holy Cities.[NEWLINE][ICON_BULLET]The capitals of City-States. The City-State falls with its city, but whoever frees the city can give it back.[NEWLINE][NEWLINE]For each city that it takes and holds, the tribe gets one free unit. It gets none for burning or pillaging.[NEWLINE][NEWLINE]Without Raging Barbarians, the cities that a tribe holds do not go to whoever defeats the King. They stay with the Barbarians until somebody takes them.[NEWLINE][NEWLINE]All numbers are the defaults of this mod and can be changed in its settings.</Text>
+		</Row>
+		<Row Tag="TXT_KEY_CONCEPT_BARBARIAN_KINGS_CITIES_ADVISOR_QUESTION">
+			<Text>What do Barbarian Kings do with the cities they take?</Text>
+		</Row>
+		<Row Tag="TXT_KEY_CONCEPT_BARBARIAN_KINGS_RAGING_DESCRIPTION">
+			<Text>Kings with Raging Barbarians</Text>
+		</Row>
+		<Row Tag="TXT_KEY_CONCEPT_BARBARIAN_KINGS_RAGING_SUMMARY">
+			<Text>With the game option Raging Barbarians, Encampments send out troops sooner and faster, and Kings build empires.[NEWLINE][NEWLINE][COLOR_UNIT_TEXT]The empire of a King:[ENDCOLOR][NEWLINE][ICON_BULLET]He burns no cities. He holds every city he takes and trains troops there. The limit of units is for all his cities together.[NEWLINE][ICON_BULLET]Each city he holds gives his tribe +10% [ICON_STRENGTH] Combat Strength and +10 Max. HP, up to 5 cities. His own city does not count. If he loses a city, the tribe loses its bonus.[NEWLINE][ICON_BULLET]Whoever defeats him or takes his own city gets all his cities.[NEWLINE][NEWLINE][COLOR_UNIT_TEXT]Pillaging feeds the tribe:[ENDCOLOR][NEWLINE][ICON_BULLET]The unit that pillages an improvement or a trade route heals 30 HP, and each other unit of the tribe within 2 tiles heals 5 HP.[NEWLINE][ICON_BULLET]Once per turn, one of his cities gets an improvement or a new tile, and a building for [ICON_FOOD] Food or [ICON_PRODUCTION] Production.[NEWLINE][ICON_BULLET]The unit that his own city is training gets 100% of its cost instead of 30%, so it is ready on the next turn. That still works only once for each unit.[NEWLINE][NEWLINE]Unlike in the original game, this option does not give your units extra [ICON_STRENGTH] Combat Strength against Barbarians.[NEWLINE][NEWLINE]All numbers are the defaults of this mod and can be changed in its settings.</Text>
+		</Row>
+		<Row Tag="TXT_KEY_CONCEPT_BARBARIAN_KINGS_RAGING_ADVISOR_QUESTION">
+			<Text>What do Raging Barbarians change for Barbarian Kings?</Text>
+		</Row>
+		<Row Tag="TXT_KEY_CONCEPT_BARBARIAN_KINGS_DEFEATING_DESCRIPTION">
+			<Text>Defeating a King</Text>
+		</Row>
+		<Row Tag="TXT_KEY_CONCEPT_BARBARIAN_KINGS_DEFEATING_SUMMARY">
+			<Text>[COLOR_UNIT_TEXT]How to defend:[ENDCOLOR][NEWLINE][ICON_BULLET]Destroy Encampments near you before a King can rise there.[NEWLINE][ICON_BULLET]Keep an army from the start. Walls alone do not stop a tribe.[NEWLINE][ICON_BULLET]Protect your improvements and trade routes. Whatever the tribe pillages brings it new troops sooner.[NEWLINE][ICON_BULLET]The tribe gathers a few tiles from your city before it storms it. Strike there with ranged units.[NEWLINE][ICON_BULLET]Kill the wounded before they get back to their King or to one of their cities.[NEWLINE][ICON_BULLET]The King fights in the front line and falls back when he is down to half his HP. That is the moment to finish him.[NEWLINE][ICON_BULLET]When he marches out, only a few troops guard his own city. Take it, and the war is over.[NEWLINE][ICON_BULLET]AI civilizations besiege his city as well. Only the first to defeat him wins him.[NEWLINE][NEWLINE][COLOR_POSITIVE_TEXT]Your prize:[ENDCOLOR][NEWLINE][ICON_BULLET]Defeat the King in battle or take his own city, and both are yours. With Raging Barbarians you get all his other cities as well. They count as conquered, with Resistance and [ICON_HAPPINESS_4] Unhappiness.[NEWLINE][ICON_BULLET]He joins you with half his HP and can act on your next turn. He keeps his strength, Movement, level, experience and promotions.[NEWLINE][ICON_BULLET]Upgrading him never lowers his base [ICON_STRENGTH] Combat Strength or Movement. He is never disbanded for lack of [ICON_GOLD] Gold.[NEWLINE][ICON_BULLET]His tribe falls apart, and its units become ordinary Barbarians.[NEWLINE][NEWLINE]Only a civilization can win him over. If a City-State defeats him, he is gone for good, and his cities stay with the Barbarians.</Text>
+		</Row>
+		<Row Tag="TXT_KEY_CONCEPT_BARBARIAN_KINGS_DEFEATING_ADVISOR_QUESTION">
+			<Text>How do I defend against a Barbarian King, and what do I get for defeating him?</Text>
+		</Row>
 		<!-- The game's own help text of the option Raging Barbarians -->
 		<Replace Tag="TXT_KEY_GAME_OPTION_RAGING_BARBARIANS_HELP">
-			<Text>Barbarian camps send out troops sooner and faster. Barbarian Kings keep the cities they take, and whoever defeats a King takes his whole empire. Plunder heals the unit that pillages and, a little, the troops near it, and builds up the King's cities.</Text>
+			<Text>Barbarian Encampments send out troops sooner and faster. Barbarian Kings hold the cities they take instead of burning them, and whoever defeats a King gets all his cities. Pillaging heals a King's troops, builds up his cities and speeds up his training even more.</Text>
 		</Replace>
 	</Language_en_US>
 </GameData>

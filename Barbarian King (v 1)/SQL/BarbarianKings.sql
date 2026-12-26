@@ -227,6 +227,23 @@ FROM Builds WHERE Type = 'BUILD_CITADEL';
 INSERT INTO BuildFeatures(BuildType, FeatureType, PrereqTech, Remove) SELECT 'BUILD_KING_BURH', FeatureType, PrereqTech, Remove FROM BuildFeatures WHERE BuildType = 'BUILD_CITADEL';
 INSERT INTO Promotion_Builds(PromotionType, BuildType) VALUES ('PROMOTION_KING_ALFRED', 'BUILD_KING_BURH');
 
+-- ==================== Civilopedia ====================
+-- Articles about the kings, at the end of Game Concepts, Ruins and Barbarians, in this order. The numbers in their texts are those of
+-- Settings.sql. They do not change with it.
+CREATE TABLE BarbarianKingArticles(ID INTEGER PRIMARY KEY, Name TEXT);
+INSERT INTO BarbarianKingArticles(ID, Name) VALUES
+(1, 'KINGS'), (2, 'KINGS_RISE'), (3, 'KINGS_TRIBE'), (4, 'KINGS_CITIES'), (5, 'KINGS_RAGING'), (6, 'KINGS_DEFEATING');
+INSERT INTO Concepts(Type, Topic, Description, Summary, AdvisorQuestion, Advisor, CivilopediaHeaderType)
+SELECT 'CONCEPT_BARBARIAN_' || Name, 'TXT_KEY_TOPIC_BARBARIAN', 'TXT_KEY_CONCEPT_BARBARIAN_' || Name || '_DESCRIPTION', 'TXT_KEY_CONCEPT_BARBARIAN_' || Name || '_SUMMARY',
+    'TXT_KEY_CONCEPT_BARBARIAN_' || Name || '_ADVISOR_QUESTION', 'MILITARY', 'HEADER_RUBARB'
+FROM BarbarianKingArticles ORDER BY ID;
+-- Every article is related to the others, and the first one also to the game's own article about barbarians, both ways
+INSERT INTO Concepts_RelatedConcept(ConceptType, RelatedConcept)
+SELECT 'CONCEPT_BARBARIAN_' || a.Name, 'CONCEPT_BARBARIAN_' || b.Name FROM BarbarianKingArticles a, BarbarianKingArticles b WHERE a.ID != b.ID ORDER BY a.ID, b.ID;
+INSERT INTO Concepts_RelatedConcept(ConceptType, RelatedConcept) VALUES
+('CONCEPT_BARBARIAN_KINGS', 'CONCEPT_BARBARIANS'), ('CONCEPT_BARBARIANS', 'CONCEPT_BARBARIAN_KINGS');
+DROP TABLE BarbarianKingArticles;
+
 -- ==================== Models ====================
 -- The king stands at the head of his guards and falls last. His model has a single damage state.
 -- Use the combat actions and weapons of the matching animation rig even when his guards fight differently.
