@@ -69,7 +69,7 @@ Which turns follow the game speed is one rule for the whole mod:
 | BK-19 | Each king comes at most once per game. | – | code | not recorded | live |
 | BK-20 | Kings at sea rise only by the sea, and there each of them is twice as likely as a king on land. Kings on land can rise anywhere. | Weight inland and by the sea: land kings 100 and 50, sea kings 0 and 100 | `LandWeight`, `SeaWeight` K | not recorded | live |
 | BK-21 | With the game option No Barbarians there are no kings. | – | code | not recorded | live |
-| BK-22 | The new city has this population. | 3 | `BARBARIAN_CITY_POPULATION` D | not recorded | live |
+| BK-22 | The new city has this population. | 3 | `BARBARIAN_CITY_POPULATION` S | not recorded | live |
 | BK-23 | The new city has Walls, Barracks and an Armory. | – | `BarbarianCity_FreeBuildings` K | not recorded | live |
 | BK-24 | The guard of the camp steps outside and becomes the first unit of the tribe. | – | code | The king takes his place in the city | live |
 | BK-25 | Nobody gets gold for a camp that becomes a city. | – | code | The camp was not cleared | live |

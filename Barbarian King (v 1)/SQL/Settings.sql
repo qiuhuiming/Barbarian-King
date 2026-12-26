@@ -27,6 +27,8 @@ UPDATE Worlds SET BarbarianKingCityDistance = 6 WHERE Type = 'WORLDSIZE_SMALL';
 UPDATE Worlds SET BarbarianKingCityDistance = 6 WHERE Type = 'WORLDSIZE_STANDARD';
 UPDATE Worlds SET BarbarianKingCityDistance = 6 WHERE Type = 'WORLDSIZE_LARGE';
 UPDATE Worlds SET BarbarianKingCityDistance = 6 WHERE Type = 'WORLDSIZE_HUGE';
+-- The population that his city starts with. The DLL's own number is 3, too.
+UPDATE Defines SET Value = 3 WHERE Name = 'BARBARIAN_CITY_POPULATION';
 -- His city trains troops this much faster, in percent: 100 = twice as fast. The DLL's own number is 200.
 UPDATE Defines SET Value = 100 WHERE Name = 'BARBARIAN_CITY_UNIT_PRODUCTION_MODIFIER';
 -- So much more in every era after the first, on all levels, because units cost more and more. 0 = the bonus above is all there is.
