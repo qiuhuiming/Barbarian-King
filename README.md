@@ -195,6 +195,8 @@ python -m civ5_mod_builder --from "Barbarian King (v 1)/Barbarian King (v 1).civ
 
 ## 中文
 
+新玩家请先看 [README.txt](README.txt)：安装方法、主要特色和新手建议。
+
 八位蛮王从蛮族营地中崛起，筑城称雄，率部族四处征战。击败他们，便能收归己用。
 
 本模组是超级强权（Super Power）的附属模组，需要 `(1) CIV5MPDLL` v72 或更新版本，以及 `(2) Super Power` v11 或更新版本，启用即可生效。
