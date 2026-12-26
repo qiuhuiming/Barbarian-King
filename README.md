@@ -4,6 +4,8 @@ Eight kings rise from the barbarian camps, found cities and lead their tribes to
 
 An add-on for Super Power. It needs `(1) CIV5MPDLL` and `(2) Super Power`. Enable it to switch everything below on.
 
+Every rule with its number, default and reason is in [SPEC.md](SPEC.md).
+
 **Not playable with a released CIV5MPDLL yet:** the current rules need the DLL changes of [CIV5MPDLL pull request 94](https://github.com/YANYVDU/CIV5MPDLL/pull/94), which is still open.
 
 The CIV5MPDLL build must include the promotion rework and its updated database schema. The DLL supplies the rules, and this mod sets the abilities, costs and rewards in SQL. It requires the tables UnitPromotions_KillRewards and BarbarianCity_PlunderBuildings, the promotion field KeepBaseCombatOnUpgrade, the HandicapInfos fields BarbarianTribeMaxUnitsChange and BarbarianTribeCityAttackChange, the Worlds field BarbarianKingCityDistance, and the Defines BARBARIAN_TRIBE_CITY_ATTACK_SHIP_PERCENT, BARBARIAN_TRIBE_CITY_ATTACK_HUMAN_LEVEL, BARBARIAN_TRIBE_BURNED_CITY_UNITS, BARBARIAN_TRIBE_PILLAGE_TRAINING_PERCENT and BARBARIAN_TRIBE_RAGING_PILLAGE_TRAINING_PERCENT.
