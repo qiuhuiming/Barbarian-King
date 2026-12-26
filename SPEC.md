@@ -19,7 +19,7 @@ The aims:
 
 - **Numbers.** Every rule has a number, such as BK-12. A test can say "BK-12 fails". A number is never used again, also when its rule is gone. New rules get the next free number, in the section where they belong.
 - **Status.** *live* = the rule is in the code of the mod or the DLL. *decided* = the owner has decided it, but it is not built. At the moment only BK-188 is *decided*.
-- **Which DLL.** The rules need (1) CIV5MPDLL v72 or newer with [pull request 94](https://github.com/YANYVDU/CIV5MPDLL/pull/94) in it, so built from its master at commit `f50b6c2c` or later. The version number alone does not show this: `20e7a40d` ("v72rel") also says 72, but came before the pull request. With it the game skips most of `Settings.sql`.
+- **Which DLL.** The rules need CIV5MPDLL v72, build `d1043ccf` or newer. The version number alone does not show this: build `20e7a40d` ("v72rel") also says 72, but came before [pull request 94](https://github.com/YANYVDU/CIV5MPDLL/pull/94), which has the DLL part of the rules. With it the game skips most of `Settings.sql`.
 - **Setting.** The name to search for, and its file:
   - **S** = `Barbarian King (v 1)/SQL/Settings.sql`
   - **K** = `Barbarian King (v 1)/SQL/BarbarianKings.sql`
